@@ -8,6 +8,9 @@ This folder contains the full word-level transcripts (`.json` with per-word time
 - `DJI_20261228194847_0030_D` — Workout sets, Jason's yells, K Moolah motivation, "New Year's Revolution" thesis
 - `DJI_20261228200154_0031_D` — Footwork & quickness coaching, lunges, peak yell, "yo break is my turn" partner ethos *(carries 180° rotation metadata)*
 
+## v5
+For v5, use ../TIMELINE-v5.json and the aligned offsets in ../footage-4k/manifest.json (aligned_source_start_sec). chunk time = source time - aligned_source_start_sec. The notes below describe the earlier approximate mapping.
+
 ## How `footage-4k/*.mp4` Chunk Times Map to Source Times
 
 Each chunk in `footage-4k/` was stream-copied (`-c copy`) from the full 4K 59.94 fps master using:

@@ -41,7 +41,7 @@
   {
    "start": 30.0,
    "end": 39.28,
-   "text": "take the first left onto rice road focus on the beach this year has what the",
+   "text": "take the first left onto [road name muted] focus on the beach this year has what the",
    "no_speech_prob": 0.45888224244117737
   },
   {
@@ -504,15 +504,9 @@
   },
   {
    "start": 31.16,
-   "end": 31.42,
-   "word": " rice",
-   "p": 0.5993238091468811
-  },
-  {
-   "start": 31.42,
    "end": 31.8,
-   "word": " road",
-   "p": 0.9819728136062622
+   "word": " [road name muted]",
+   "p": 0.5993238091468811
   },
   {
    "start": 31.8,

@@ -1,0 +1,28 @@
+This v5 edit replaces the rushed v4 cut. First run: git pull origin gym-montage-cloud-edit
+
+If you are not already on that branch, check out gym-montage-cloud-edit and then pull it. Everything is in gym-montage-2026-12-28/. Read PACING-MAP-v5.md, TIMELINE-v5.json, BRIEF.md and REFERENCE-DISSECTION.md before cutting. Where older instructions conflict, this prompt and the v5 map and timeline win.
+
+Rebuild from scratch as a talk-led 16:9 video. The last cut felt extremely fast, forced and rushed. Use long holds and let every thought finish. Zero mid-word cuts, at the start or the end of any beat. Keep the natural pauses. Do not compress, speed up or drop any of the 18 beats. The planned runtime is 4:11.65 (251.65 s): 249.80 s plus the 1.85 s olaceo outro. Beat 2 now includes the full GPS moment in the car (0021, 25.10-70.05), with the road name muted. Beats 2 and 3 are continuous source footage; join them without a break.
+
+Use TIMELINE-v5.json for every beat: which chunk files to use and the in and out points inside each file. All 4K 59.94 footage is in footage-4k/ (48 earlier chunks and 41 new *_v5_* pieces). Joins between chunks inside a beat are only storage seams: make them invisible and inaudible, with no duplicated or missing frames and no audio clicks. 0025 and 0031 carry a 180 degree rotation tag; the output must be upright. Only adjust a cut if listening shows a word would be clipped, and then move the cut into silence before or after the complete thought. Pay particular attention to the end of beat 3 ("pause", 0021 out 92.20) and the start of beat 11 (0030 in 150.40).
+
+Do not add headlines, title strips, end cards or any other added elements. The only on-screen text is the captions and the real olaceo outro.
+
+Captions: use the weed-video style in captions/CAPTION-SPEC-weed.md and captions/engine.py. Small captions are white Inter Display Medium with a soft shadow and no outline, 1-3 words at a time, lowercase except names and "I", with cuss words uncensored. Captions must match the actual words spoken. Listen to the 4K audio. Where the transcript is doubtful and you cannot tell what was said, leave that part uncaptioned and list it for me. Do not guess.
+
+Grade the car brighter from the 4K masters: P50 about 35-55, natural skin, no green cast at all. The gym reveal (beats 5 and 6, 0025) must be clearly visible throughout; do not leave it dark or black. 0025 and 0031 must be upright.
+
+Sound effects: use only real sounds from sfx/sfx-library/. Use nothing from sfx/rajbanik-sfx/. v4 used two sounds from rajbanik-sfx; replace both with real sfx/sfx-library/ sounds or leave them out. Keep SFX sparse. No synthetic or AI-generated sounds. Captions are always silent.
+
+Music: SADE by ffawty feat. Loe Shimmy (music/SADE-ffawty-loe-shimmy.mp3) throughout. It goes full only at the yell peak (beat 12, 0031 312.90-319.60, edit 3:01.10-3:07.80) and stays ducked under the voice everywhere else. Fade it into the outro. Keep all the loud yelling and screaming, without clipping.
+
+Privacy: the spoken road name stays muted at 0021 source 28.66-29.36 and 31.10-31.84. Both are already silenced in footage-4k/0021_v5_06.mp4 (chunk 1.13-1.83 and 3.57-4.31). Do not restore, write or caption the road name. At 0021 about 0:12-0:16, the phone map must be blurred or framed out if it is readable; keep the audio continuous there. Never use 0025 0:37-0:40, because of the license plate. Blur any other readable license plate or GPS location.
+
+End with the real olaceo outro, outro/outro_4k_x265.mov. Write olaceo in lowercase.
+
+Before delivering, watch and listen through the final video in order: complete thoughts, zero mid-word cuts, lip sync, captions, grade, upright footage, reveal, music and privacy.
+
+Edit and render entirely here in this cloud chat. Deliver two files attached in this chat:
+1. The 4K 59.94 fps master: 3840x2160, 60000/1001 fps, high quality.
+2. A 1080p preview: 1920x1080, 59.94 fps.
+If a file is too large for the chat, attach the 1080p preview and tell me how to download the full 4K master directly from the cloud session. Do NOT commit or push either rendered video to the repo. This repo is public. Do not post or publish anything.

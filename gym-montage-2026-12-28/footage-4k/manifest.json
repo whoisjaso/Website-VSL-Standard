@@ -8,7 +8,9 @@
       "requested_start_sec": 0,
       "requested_end_sec": 3.62,
       "bytes": 50065831,
-      "probed_duration_sec": 3.626667
+      "probed_duration_sec": 3.626667,
+      "aligned_source_start_sec": 0.0,
+      "aligned_source_end_sec": 3.62
     },
     {
       "filename": "0021_c02.mp4",
@@ -17,7 +19,9 @@
       "requested_start_sec": 4.72,
       "requested_end_sec": 7.32,
       "bytes": 38936126,
-      "probed_duration_sec": 2.819483
+      "probed_duration_sec": 2.819483,
+      "aligned_source_start_sec": 4.72,
+      "aligned_source_end_sec": 7.324
     },
     {
       "filename": "0021_c03.mp4",
@@ -26,7 +30,9 @@
       "requested_start_sec": 49.3,
       "requested_end_sec": 52.98,
       "bytes": 54281110,
-      "probed_duration_sec": 3.937267
+      "probed_duration_sec": 3.937267,
+      "aligned_source_start_sec": 49.3,
+      "aligned_source_end_sec": 52.986
     },
     {
       "filename": "0021_c04.mp4",
@@ -35,7 +41,9 @@
       "requested_start_sec": 73.42,
       "requested_end_sec": 77.23,
       "bytes": 57622025,
-      "probed_duration_sec": 4.170833
+      "probed_duration_sec": 4.170833,
+      "aligned_source_start_sec": 73.42,
+      "aligned_source_end_sec": 77.244
     },
     {
       "filename": "0021_c05.mp4",
@@ -44,7 +52,9 @@
       "requested_start_sec": 76.64,
       "requested_end_sec": 80.45,
       "bytes": 53612571,
-      "probed_duration_sec": 3.887217
+      "probed_duration_sec": 3.887217,
+      "aligned_source_start_sec": 76.64,
+      "aligned_source_end_sec": 80.464
     },
     {
       "filename": "0021_c06.mp4",
@@ -53,7 +63,9 @@
       "requested_start_sec": 85.3,
       "requested_end_sec": 89.19,
       "bytes": 56959272,
-      "probed_duration_sec": 4.120783
+      "probed_duration_sec": 4.120783,
+      "aligned_source_start_sec": 85.3,
+      "aligned_source_end_sec": 89.195
     },
     {
       "filename": "0021_c07.mp4",
@@ -62,7 +74,9 @@
       "requested_start_sec": 88.59,
       "requested_end_sec": 92.48,
       "bytes": 53838575,
-      "probed_duration_sec": 3.9039
+      "probed_duration_sec": 3.9039,
+      "aligned_source_start_sec": 88.59,
+      "aligned_source_end_sec": 92.48
     },
     {
       "filename": "0021_c08.mp4",
@@ -71,7 +85,9 @@
       "requested_start_sec": 98.34,
       "requested_end_sec": 102.14,
       "bytes": 56065976,
-      "probed_duration_sec": 4.05405
+      "probed_duration_sec": 4.05405,
+      "aligned_source_start_sec": 98.34,
+      "aligned_source_end_sec": 102.144
     },
     {
       "filename": "0025_c01.mp4",
@@ -80,7 +96,9 @@
       "requested_start_sec": 19.95,
       "requested_end_sec": 24.2,
       "bytes": 64743707,
-      "probed_duration_sec": 4.688017
+      "probed_duration_sec": 4.688017,
+      "aligned_source_start_sec": 19.95,
+      "aligned_source_end_sec": 24.208
     },
     {
       "filename": "0025_c02.mp4",
@@ -89,7 +107,9 @@
       "requested_start_sec": 24.7,
       "requested_end_sec": 30.62,
       "bytes": 84518730,
-      "probed_duration_sec": 6.1061
+      "probed_duration_sec": 6.1061,
+      "aligned_source_start_sec": 24.7,
+      "aligned_source_end_sec": 30.631
     },
     {
       "filename": "0025_c03.mp4",
@@ -98,7 +118,9 @@
       "requested_start_sec": 58.98,
       "requested_end_sec": 62.77,
       "bytes": 58437209,
-      "probed_duration_sec": 4.220883
+      "probed_duration_sec": 4.220883,
+      "aligned_source_start_sec": 58.98,
+      "aligned_source_end_sec": 62.779
     },
     {
       "filename": "0025_c04.mp4",
@@ -107,7 +129,9 @@
       "requested_start_sec": 62.17,
       "requested_end_sec": 65.95,
       "bytes": 53865624,
-      "probed_duration_sec": 3.9039
+      "probed_duration_sec": 3.9039,
+      "aligned_source_start_sec": 62.17,
+      "aligned_source_end_sec": 65.963
     },
     {
       "filename": "0025_c05.mp4",
@@ -116,7 +140,9 @@
       "requested_start_sec": 66.55,
       "requested_end_sec": 70.98,
       "bytes": 67940238,
-      "probed_duration_sec": 4.921583
+      "probed_duration_sec": 4.921583,
+      "aligned_source_start_sec": 66.55,
+      "aligned_source_end_sec": 70.988
     },
     {
       "filename": "0025_c06.mp4",
@@ -125,7 +151,9 @@
       "requested_start_sec": 70.39,
       "requested_end_sec": 74.82,
       "bytes": 65866191,
-      "probed_duration_sec": 4.75475
+      "probed_duration_sec": 4.75475,
+      "aligned_source_start_sec": 70.39,
+      "aligned_source_end_sec": 74.825
     },
     {
       "filename": "0025_c07.mp4",
@@ -134,7 +162,9 @@
       "requested_start_sec": 77.3,
       "requested_end_sec": 80.16,
       "bytes": 43209297,
-      "probed_duration_sec": 3.086417
+      "probed_duration_sec": 3.086417,
+      "aligned_source_start_sec": 77.3,
+      "aligned_source_end_sec": 80.163
     },
     {
       "filename": "0025_c08.mp4",
@@ -143,7 +173,9 @@
       "requested_start_sec": 83.55,
       "requested_end_sec": 86.41,
       "bytes": 46212693,
-      "probed_duration_sec": 3.336667
+      "probed_duration_sec": 3.336667,
+      "aligned_source_start_sec": 83.55,
+      "aligned_source_end_sec": 86.42
     },
     {
       "filename": "0025_c09.mp4",
@@ -152,7 +184,9 @@
       "requested_start_sec": 108.7,
       "requested_end_sec": 114.36,
       "bytes": 79579810,
-      "probed_duration_sec": 5.75575
+      "probed_duration_sec": 5.75575,
+      "aligned_source_start_sec": 108.7,
+      "aligned_source_end_sec": 114.364
     },
     {
       "filename": "0027_c01.mp4",
@@ -161,7 +195,9 @@
       "requested_start_sec": 0,
       "requested_end_sec": 3.43,
       "bytes": 47414373,
-      "probed_duration_sec": 3.436767
+      "probed_duration_sec": 3.436767,
+      "aligned_source_start_sec": 0.0,
+      "aligned_source_end_sec": 3.435
     },
     {
       "filename": "0028_c01.mp4",
@@ -170,7 +206,9 @@
       "requested_start_sec": 11.4,
       "requested_end_sec": 15.33,
       "bytes": 59891417,
-      "probed_duration_sec": 4.320983
+      "probed_duration_sec": 4.320983,
+      "aligned_source_start_sec": 11.4,
+      "aligned_source_end_sec": 15.332
     },
     {
       "filename": "0028_c02.mp4",
@@ -179,7 +217,9 @@
       "requested_start_sec": 206.95,
       "requested_end_sec": 211.95,
       "bytes": 72855115,
-      "probed_duration_sec": 5.25525
+      "probed_duration_sec": 5.25525,
+      "aligned_source_start_sec": 206.95,
+      "aligned_source_end_sec": 211.962
     },
     {
       "filename": "0028_c03.mp4",
@@ -188,7 +228,9 @@
       "requested_start_sec": 226.1,
       "requested_end_sec": 229.71,
       "bytes": 54969667,
-      "probed_duration_sec": 3.987317
+      "probed_duration_sec": 3.987317,
+      "aligned_source_start_sec": 226.1,
+      "aligned_source_end_sec": 229.713
     },
     {
       "filename": "0030_c01.mp4",
@@ -197,7 +239,9 @@
       "requested_start_sec": 45.9,
       "requested_end_sec": 49.19,
       "bytes": 51036416,
-      "probed_duration_sec": 3.65365
+      "probed_duration_sec": 3.65365,
+      "aligned_source_start_sec": 45.8787,
+      "aligned_source_end_sec": 49.173
     },
     {
       "filename": "0030_c02.mp4",
@@ -206,7 +250,9 @@
       "requested_start_sec": 49.3,
       "requested_end_sec": 52.16,
       "bytes": 43683656,
-      "probed_duration_sec": 3.119783
+      "probed_duration_sec": 3.119783,
+      "aligned_source_start_sec": 49.2787,
+      "aligned_source_end_sec": 52.139
     },
     {
       "filename": "0030_c03.mp4",
@@ -215,7 +261,9 @@
       "requested_start_sec": 56.3,
       "requested_end_sec": 59.5,
       "bytes": 47689046,
-      "probed_duration_sec": 3.45345
+      "probed_duration_sec": 3.45345,
+      "aligned_source_start_sec": 56.2787,
+      "aligned_source_end_sec": 59.488
     },
     {
       "filename": "0030_c04.mp4",
@@ -224,7 +272,9 @@
       "requested_start_sec": 123.75,
       "requested_end_sec": 126.8,
       "bytes": 44519004,
-      "probed_duration_sec": 3.186517
+      "probed_duration_sec": 3.186517,
+      "aligned_source_start_sec": 123.7287,
+      "aligned_source_end_sec": 126.784
     },
     {
       "filename": "0030_c05.mp4",
@@ -233,7 +283,9 @@
       "requested_start_sec": 155.6,
       "requested_end_sec": 161.19,
       "bytes": 84112649,
-      "probed_duration_sec": 6.039367
+      "probed_duration_sec": 6.039367,
+      "aligned_source_start_sec": 155.5787,
+      "aligned_source_end_sec": 161.173
     },
     {
       "filename": "0030_c06.mp4",
@@ -242,7 +294,9 @@
       "requested_start_sec": 361,
       "requested_end_sec": 364.09,
       "bytes": 44855734,
-      "probed_duration_sec": 3.236567
+      "probed_duration_sec": 3.236567,
+      "aligned_source_start_sec": 360.9787,
+      "aligned_source_end_sec": 364.075
     },
     {
       "filename": "0030_c07.mp4",
@@ -251,7 +305,9 @@
       "requested_start_sec": 386.62,
       "requested_end_sec": 391.54,
       "bytes": 71458858,
-      "probed_duration_sec": 5.15515
+      "probed_duration_sec": 5.15515,
+      "aligned_source_start_sec": 386.5987,
+      "aligned_source_end_sec": 391.52
     },
     {
       "filename": "0030_c08.mp4",
@@ -260,7 +316,9 @@
       "requested_start_sec": 390.94,
       "requested_end_sec": 395.85,
       "bytes": 68551749,
-      "probed_duration_sec": 4.971633
+      "probed_duration_sec": 4.971633,
+      "aligned_source_start_sec": 390.9187,
+      "aligned_source_end_sec": 395.84
     },
     {
       "filename": "0030_c09.mp4",
@@ -269,7 +327,9 @@
       "requested_start_sec": 467.95,
       "requested_end_sec": 471.38,
       "bytes": 54152318,
-      "probed_duration_sec": 3.920583
+      "probed_duration_sec": 3.920583,
+      "aligned_source_start_sec": 467.9287,
+      "aligned_source_end_sec": 471.36
     },
     {
       "filename": "0030_c10.mp4",
@@ -278,7 +338,9 @@
       "requested_start_sec": 470.77,
       "requested_end_sec": 474.2,
       "bytes": 51884149,
-      "probed_duration_sec": 3.737067
+      "probed_duration_sec": 3.737067,
+      "aligned_source_start_sec": 470.7487,
+      "aligned_source_end_sec": 474.186
     },
     {
       "filename": "0030_c11.mp4",
@@ -287,7 +349,9 @@
       "requested_start_sec": 597.4,
       "requested_end_sec": 600.6,
       "bytes": 48270953,
-      "probed_duration_sec": 3.5035
+      "probed_duration_sec": 3.5035,
+      "aligned_source_start_sec": 597.3787,
+      "aligned_source_end_sec": 600.579
     },
     {
       "filename": "0031_c01.mp4",
@@ -296,7 +360,9 @@
       "requested_start_sec": 63,
       "requested_end_sec": 66.25,
       "bytes": 51314002,
-      "probed_duration_sec": 3.7037
+      "probed_duration_sec": 3.7037,
+      "aligned_source_start_sec": 63.0,
+      "aligned_source_end_sec": 66.261
     },
     {
       "filename": "0031_c02.mp4",
@@ -305,7 +371,9 @@
       "requested_start_sec": 263,
       "requested_end_sec": 267.61,
       "bytes": 67047798,
-      "probed_duration_sec": 4.85485
+      "probed_duration_sec": 4.85485,
+      "aligned_source_start_sec": 263.0,
+      "aligned_source_end_sec": 267.617
     },
     {
       "filename": "0031_c03.mp4",
@@ -314,7 +382,9 @@
       "requested_start_sec": 315.45,
       "requested_end_sec": 319.72,
       "bytes": 61055551,
-      "probed_duration_sec": 4.421083
+      "probed_duration_sec": 4.421083,
+      "aligned_source_start_sec": 315.45,
+      "aligned_source_end_sec": 319.723
     },
     {
       "filename": "0031_c04.mp4",
@@ -323,7 +393,9 @@
       "requested_start_sec": 319.12,
       "requested_end_sec": 323.4,
       "bytes": 63921083,
-      "probed_duration_sec": 4.587917
+      "probed_duration_sec": 4.587917,
+      "aligned_source_start_sec": 319.12,
+      "aligned_source_end_sec": 323.406
     },
     {
       "filename": "0031_c05.mp4",
@@ -332,7 +404,9 @@
       "requested_start_sec": 381.7,
       "requested_end_sec": 385.24,
       "bytes": 53559551,
-      "probed_duration_sec": 3.870533
+      "probed_duration_sec": 3.870533,
+      "aligned_source_start_sec": 381.7,
+      "aligned_source_end_sec": 385.252
     },
     {
       "filename": "0031_c06.mp4",
@@ -341,7 +415,9 @@
       "requested_start_sec": 384.64,
       "requested_end_sec": 388.18,
       "bytes": 52700613,
-      "probed_duration_sec": 3.8038
+      "probed_duration_sec": 3.8038,
+      "aligned_source_start_sec": 384.64,
+      "aligned_source_end_sec": 388.181
     },
     {
       "filename": "0021_e01.mp4",
@@ -350,7 +426,9 @@
       "requested_start_sec": 6,
       "requested_end_sec": 12.2,
       "bytes": 92561833,
-      "probed_duration_sec": 6.7067
+      "probed_duration_sec": 6.7067,
+      "aligned_source_start_sec": 6.0,
+      "aligned_source_end_sec": 12.203
     },
     {
       "filename": "0028_e01.mp4",
@@ -359,7 +437,9 @@
       "requested_start_sec": 179.5,
       "requested_end_sec": 185,
       "bytes": 80591108,
-      "probed_duration_sec": 5.822483
+      "probed_duration_sec": 5.822483,
+      "aligned_source_start_sec": 179.5,
+      "aligned_source_end_sec": 185.001
     },
     {
       "filename": "0028_e02.mp4",
@@ -368,7 +448,9 @@
       "requested_start_sec": 184.4,
       "requested_end_sec": 190.2,
       "bytes": 83882809,
-      "probed_duration_sec": 6.022683
+      "probed_duration_sec": 6.022683,
+      "aligned_source_start_sec": 184.4,
+      "aligned_source_end_sec": 190.207
     },
     {
       "filename": "0028_e03.mp4",
@@ -377,7 +459,9 @@
       "requested_start_sec": 214.5,
       "requested_end_sec": 220.5,
       "bytes": 87101037,
-      "probed_duration_sec": 6.289617
+      "probed_duration_sec": 6.289617,
+      "aligned_source_start_sec": 214.5,
+      "aligned_source_end_sec": 220.501
     },
     {
       "filename": "0031_e01.mp4",
@@ -386,7 +470,9 @@
       "requested_start_sec": 40.5,
       "requested_end_sec": 46,
       "bytes": 82326290,
-      "probed_duration_sec": 5.972633
+      "probed_duration_sec": 5.972633,
+      "aligned_source_start_sec": 40.5,
+      "aligned_source_end_sec": 46.013
     },
     {
       "filename": "0031_e02.mp4",
@@ -395,7 +481,9 @@
       "requested_start_sec": 45.3,
       "requested_end_sec": 51,
       "bytes": 82113606,
-      "probed_duration_sec": 5.95595
+      "probed_duration_sec": 5.95595,
+      "aligned_source_start_sec": 45.3,
+      "aligned_source_end_sec": 51.001
     },
     {
       "filename": "0031_e03.mp4",
@@ -404,7 +492,9 @@
       "requested_start_sec": 98.8,
       "requested_end_sec": 104.5,
       "bytes": 81480302,
-      "probed_duration_sec": 5.9059
+      "probed_duration_sec": 5.9059,
+      "aligned_source_start_sec": 98.8,
+      "aligned_source_end_sec": 104.504
     },
     {
       "filename": "0031_e04.mp4",
@@ -413,7 +503,9 @@
       "requested_start_sec": 103.8,
       "requested_end_sec": 109.8,
       "bytes": 85802514,
-      "probed_duration_sec": 6.2062
+      "probed_duration_sec": 6.2062,
+      "aligned_source_start_sec": 103.8,
+      "aligned_source_end_sec": 109.803
     },
     {
       "filename": "0031_e05.mp4",
@@ -422,7 +514,9 @@
       "requested_start_sec": 372.8,
       "requested_end_sec": 378.5,
       "bytes": 84953743,
-      "probed_duration_sec": 6.139467
+      "probed_duration_sec": 6.139467,
+      "aligned_source_start_sec": 372.8,
+      "aligned_source_end_sec": 378.511
     },
     {
       "filename": "0031_e06.mp4",
@@ -431,7 +525,677 @@
       "requested_start_sec": 377.8,
       "requested_end_sec": 382.5,
       "bytes": 71143451,
-      "probed_duration_sec": 5.138467
+      "probed_duration_sec": 5.138467,
+      "aligned_source_start_sec": 377.8,
+      "aligned_source_end_sec": 382.507
+    },
+    {
+      "filename": "0021_v5_01.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 2.62,
+      "requested_end_sec": 5.72,
+      "bytes": 44493052,
+      "probed_duration_sec": 3.119,
+      "aligned_source_start_sec": 2.62,
+      "aligned_source_end_sec": 5.722,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_02.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 11.2,
+      "requested_end_sec": 15.67,
+      "bytes": 64536962,
+      "probed_duration_sec": 4.482,
+      "aligned_source_start_sec": 11.2,
+      "aligned_source_end_sec": 15.68,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_03.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 15.07,
+      "requested_end_sec": 19.53,
+      "bytes": 62742660,
+      "probed_duration_sec": 4.483,
+      "aligned_source_start_sec": 15.07,
+      "aligned_source_end_sec": 19.541,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_04.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 18.93,
+      "requested_end_sec": 23.4,
+      "bytes": 67404298,
+      "probed_duration_sec": 4.476,
+      "aligned_source_start_sec": 18.93,
+      "aligned_source_end_sec": 23.403,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_05.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 23.1,
+      "requested_end_sec": 28.13,
+      "bytes": 70747026,
+      "probed_duration_sec": 5.045,
+      "aligned_source_start_sec": 23.1,
+      "aligned_source_end_sec": 28.138,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_06.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 27.53,
+      "requested_end_sec": 32.57,
+      "bytes": 69550116,
+      "probed_duration_sec": 5.046,
+      "aligned_source_start_sec": 27.53,
+      "aligned_source_end_sec": 32.566,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0,
+      "muted_source_ranges_sec": [
+        [
+          28.66,
+          29.36
+        ],
+        [
+          31.1,
+          31.84
+        ]
+      ],
+      "muted_reason": "spoken road name"
+    },
+    {
+      "filename": "0021_v5_07.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 31.97,
+      "requested_end_sec": 37.0,
+      "bytes": 75342374,
+      "probed_duration_sec": 5.043,
+      "aligned_source_start_sec": 31.97,
+      "aligned_source_end_sec": 37.004,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_08.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 36.4,
+      "requested_end_sec": 41.43,
+      "bytes": 74523328,
+      "probed_duration_sec": 5.051,
+      "aligned_source_start_sec": 36.4,
+      "aligned_source_end_sec": 41.441,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_09.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 40.83,
+      "requested_end_sec": 45.87,
+      "bytes": 73415270,
+      "probed_duration_sec": 5.037,
+      "aligned_source_start_sec": 40.83,
+      "aligned_source_end_sec": 45.862,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_10.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 45.27,
+      "requested_end_sec": 50.3,
+      "bytes": 72525739,
+      "probed_duration_sec": 5.034,
+      "aligned_source_start_sec": 45.27,
+      "aligned_source_end_sec": 50.3,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_11.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 51.99,
+      "requested_end_sec": 56.95,
+      "bytes": 74742118,
+      "probed_duration_sec": 4.984,
+      "aligned_source_start_sec": 51.99,
+      "aligned_source_end_sec": 56.96,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_12.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 56.35,
+      "requested_end_sec": 61.32,
+      "bytes": 72750087,
+      "probed_duration_sec": 4.983,
+      "aligned_source_start_sec": 56.35,
+      "aligned_source_end_sec": 61.328,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_13.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 60.72,
+      "requested_end_sec": 65.69,
+      "bytes": 70962595,
+      "probed_duration_sec": 4.987,
+      "aligned_source_start_sec": 60.72,
+      "aligned_source_end_sec": 65.699,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_14.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 65.09,
+      "requested_end_sec": 70.05,
+      "bytes": 68955973,
+      "probed_duration_sec": 4.99,
+      "aligned_source_start_sec": 65.09,
+      "aligned_source_end_sec": 70.07,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_15.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 69.45,
+      "requested_end_sec": 74.42,
+      "bytes": 73854504,
+      "probed_duration_sec": 4.982,
+      "aligned_source_start_sec": 69.45,
+      "aligned_source_end_sec": 74.425,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_16.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 79.46,
+      "requested_end_sec": 83.18,
+      "bytes": 56736587,
+      "probed_duration_sec": 3.74,
+      "aligned_source_start_sec": 79.46,
+      "aligned_source_end_sec": 83.183,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_17.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 82.58,
+      "requested_end_sec": 86.3,
+      "bytes": 58290717,
+      "probed_duration_sec": 3.735,
+      "aligned_source_start_sec": 82.58,
+      "aligned_source_end_sec": 86.303,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0021_v5_18.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 101.14,
+      "requested_end_sec": 103.4,
+      "bytes": 31819868,
+      "probed_duration_sec": 2.263,
+      "aligned_source_start_sec": 101.14,
+      "aligned_source_end_sec": 103.402,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0025_v5_01.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 12.2,
+      "requested_end_sec": 16.88,
+      "bytes": 67169865,
+      "probed_duration_sec": 4.696,
+      "aligned_source_start_sec": 12.2,
+      "aligned_source_end_sec": 16.883,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_02.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 16.27,
+      "requested_end_sec": 20.95,
+      "bytes": 68104204,
+      "probed_duration_sec": 4.701,
+      "aligned_source_start_sec": 16.27,
+      "aligned_source_end_sec": 20.955,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_03.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 23.21,
+      "requested_end_sec": 25.7,
+      "bytes": 37288948,
+      "probed_duration_sec": 2.499,
+      "aligned_source_start_sec": 23.21,
+      "aligned_source_end_sec": 25.706,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_04.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 29.63,
+      "requested_end_sec": 32.55,
+      "bytes": 42424874,
+      "probed_duration_sec": 2.936,
+      "aligned_source_start_sec": 29.63,
+      "aligned_source_end_sec": 32.555,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_05.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 64.96,
+      "requested_end_sec": 67.55,
+      "bytes": 41147394,
+      "probed_duration_sec": 2.602,
+      "aligned_source_start_sec": 64.96,
+      "aligned_source_end_sec": 67.551,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_06.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 73.83,
+      "requested_end_sec": 78.3,
+      "bytes": 65598937,
+      "probed_duration_sec": 4.485,
+      "aligned_source_start_sec": 73.83,
+      "aligned_source_end_sec": 78.312,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0025_v5_07.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 106.7,
+      "requested_end_sec": 109.7,
+      "bytes": 43354961,
+      "probed_duration_sec": 3.017,
+      "aligned_source_start_sec": 106.7,
+      "aligned_source_end_sec": 109.709,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0028_v5_01.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 178.0,
+      "requested_end_sec": 180.5,
+      "bytes": 39404212,
+      "probed_duration_sec": 2.514,
+      "aligned_source_start_sec": 178.0,
+      "aligned_source_end_sec": 180.502,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0028_v5_02.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 196.6,
+      "requested_end_sec": 200.57,
+      "bytes": 60695469,
+      "probed_duration_sec": 3.983,
+      "aligned_source_start_sec": 196.6,
+      "aligned_source_end_sec": 200.576,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0028_v5_03.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 199.97,
+      "requested_end_sec": 203.95,
+      "bytes": 59101708,
+      "probed_duration_sec": 3.984,
+      "aligned_source_start_sec": 199.97,
+      "aligned_source_end_sec": 203.947,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0028_v5_04.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 210.96,
+      "requested_end_sec": 215.5,
+      "bytes": 66590486,
+      "probed_duration_sec": 4.555,
+      "aligned_source_start_sec": 210.96,
+      "aligned_source_end_sec": 215.509,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0028_v5_05.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 219.5,
+      "requested_end_sec": 223.6,
+      "bytes": 60683563,
+      "probed_duration_sec": 4.116,
+      "aligned_source_start_sec": 219.5,
+      "aligned_source_end_sec": 223.607,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0028_v5_06.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 223.0,
+      "requested_end_sec": 227.1,
+      "bytes": 60689518,
+      "probed_duration_sec": 4.115,
+      "aligned_source_start_sec": 223.0,
+      "aligned_source_end_sec": 227.11,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_01.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 149.4,
+      "requested_end_sec": 153.29,
+      "bytes": 57919916,
+      "probed_duration_sec": 3.904,
+      "aligned_source_start_sec": 149.3787,
+      "aligned_source_end_sec": 153.28,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_02.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 152.69,
+      "requested_end_sec": 156.58,
+      "bytes": 54390377,
+      "probed_duration_sec": 3.899,
+      "aligned_source_start_sec": 152.6687,
+      "aligned_source_end_sec": 156.566,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_03.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 160.19,
+      "requested_end_sec": 164.8,
+      "bytes": 64786840,
+      "probed_duration_sec": 4.625,
+      "aligned_source_start_sec": 160.1687,
+      "aligned_source_end_sec": 164.779,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_04.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 380.6,
+      "requested_end_sec": 384.4,
+      "bytes": 56130195,
+      "probed_duration_sec": 3.805,
+      "aligned_source_start_sec": 380.5787,
+      "aligned_source_end_sec": 384.38,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_05.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 383.8,
+      "requested_end_sec": 387.6,
+      "bytes": 58664887,
+      "probed_duration_sec": 3.805,
+      "aligned_source_start_sec": 383.7787,
+      "aligned_source_end_sec": 387.582,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0030_v5_06.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 465.1,
+      "requested_end_sec": 468.93,
+      "bytes": 54741733,
+      "probed_duration_sec": 3.85,
+      "aligned_source_start_sec": 465.0787,
+      "aligned_source_end_sec": 468.914,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": 0
+    },
+    {
+      "filename": "0031_v5_01.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 36.6,
+      "requested_end_sec": 41.5,
+      "bytes": 68537000,
+      "probed_duration_sec": 4.914,
+      "aligned_source_start_sec": 36.6,
+      "aligned_source_end_sec": 41.508,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0031_v5_02.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 50.0,
+      "requested_end_sec": 53.6,
+      "bytes": 56304403,
+      "probed_duration_sec": 3.611,
+      "aligned_source_start_sec": 50.0,
+      "aligned_source_end_sec": 53.603,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0031_v5_03.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 96.2,
+      "requested_end_sec": 99.8,
+      "bytes": 51762721,
+      "probed_duration_sec": 3.619,
+      "aligned_source_start_sec": 96.2,
+      "aligned_source_end_sec": 99.817,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
+    },
+    {
+      "filename": "0031_v5_04.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 311.9,
+      "requested_end_sec": 316.45,
+      "bytes": 64490025,
+      "probed_duration_sec": 4.566,
+      "aligned_source_start_sec": 311.9,
+      "aligned_source_end_sec": 316.459,
+      "added_in": "v5",
+      "width": 3840,
+      "height": 2160,
+      "fps": "60000/1001",
+      "rotation": -180
     }
-  ]
+  ],
+  "v5_note": "41 clean *_v5_* pieces added for v5, with camera metadata and data streams stripped. Use aligned_source_start_sec: chunk time = source time - aligned_source_start_sec. TIMELINE-v5.json gives the chunk sequence for every beat."
 }

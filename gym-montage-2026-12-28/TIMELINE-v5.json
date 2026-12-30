@@ -1,0 +1,1218 @@
+{
+  "version": 5,
+  "format": "16:9",
+  "width": 3840,
+  "height": 2160,
+  "fps": "60000/1001",
+  "time_unit": "seconds",
+  "paths_relative_to": "gym-montage-2026-12-28/",
+  "mapping": "chunk time = source time - chunk_source_offset. Each chunk's listed in/out are playback seconds inside that file.",
+  "body_duration": 249.8,
+  "outro_duration": 1.85,
+  "total_duration": 251.65,
+  "total_tc": "4:11.65",
+  "beats": [
+    {
+      "beat": 1,
+      "name": "Greeting, link-up, late, vibe.",
+      "edit_in": 0.0,
+      "edit_out": 22.4,
+      "edit_in_tc": "0:00.00",
+      "edit_out_tc": "0:22.40",
+      "duration": 22.4,
+      "source": "0021",
+      "source_in": 0,
+      "source_out": 22.4,
+      "rotation_tag": 0,
+      "words": "Yo, what the fuck is going on youtube Today we finna link up my nigga k mula, uh, as you can see We already got the drop 25 minutes away we're low-key late We finna vibe though. You feel what i'm saying? You dig what i'm saying?",
+      "on_screen_role": "Greeting, link-up, late, vibe. hooked by the volume and the cuss, then told who and where. Question left open: what is this link-up going to be.",
+      "picture": "night car, Jason talking to camera. Very dark; needs the night grade. At about 0:12–0:16 he holds up a phone with a map on the screen. Keep the audio continuous. If a street or GPS name is readable on that screen, punch in on his face for those seconds. Do not cut the sentence. The spoken road name is later, around 0:30, and is not in this range.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0021_c01.mp4",
+          "source_in": 0,
+          "source_out": 3.62,
+          "chunk_in": 0.0,
+          "chunk_out": 3.62,
+          "chunk_source_offset": 0.0,
+          "edit_in": 0.0,
+          "edit_out": 3.62
+        },
+        {
+          "file": "footage-4k/0021_v5_01.mp4",
+          "source_in": 3.62,
+          "source_out": 5.722,
+          "chunk_in": 1.0,
+          "chunk_out": 3.102,
+          "chunk_source_offset": 2.62,
+          "edit_in": 3.62,
+          "edit_out": 5.722
+        },
+        {
+          "file": "footage-4k/0021_c02.mp4",
+          "source_in": 5.722,
+          "source_out": 7.324,
+          "chunk_in": 1.002,
+          "chunk_out": 2.604,
+          "chunk_source_offset": 4.72,
+          "edit_in": 5.722,
+          "edit_out": 7.324
+        },
+        {
+          "file": "footage-4k/0021_e01.mp4",
+          "source_in": 7.324,
+          "source_out": 12.203,
+          "chunk_in": 1.324,
+          "chunk_out": 6.203,
+          "chunk_source_offset": 6.0,
+          "edit_in": 7.324,
+          "edit_out": 12.203
+        },
+        {
+          "file": "footage-4k/0021_v5_02.mp4",
+          "source_in": 12.203,
+          "source_out": 15.68,
+          "chunk_in": 1.003,
+          "chunk_out": 4.48,
+          "chunk_source_offset": 11.2,
+          "edit_in": 12.203,
+          "edit_out": 15.68
+        },
+        {
+          "file": "footage-4k/0021_v5_03.mp4",
+          "source_in": 15.68,
+          "source_out": 19.541,
+          "chunk_in": 0.61,
+          "chunk_out": 4.471,
+          "chunk_source_offset": 15.07,
+          "edit_in": 15.68,
+          "edit_out": 19.541
+        },
+        {
+          "file": "footage-4k/0021_v5_04.mp4",
+          "source_in": 19.541,
+          "source_out": 22.4,
+          "chunk_in": 0.611,
+          "chunk_out": 3.47,
+          "chunk_source_offset": 18.93,
+          "edit_in": 19.541,
+          "edit_out": 22.4
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line, verbatim: \"Yo, what the fuck is going on youtube\" … pause … \"Today we finna link up my nigga k mula, uh, as you can see\" … \"We already got the drop 25 minutes away we're low-key late\" … \"We finna vibe though. You feel what i'm saying? You dig what i'm saying?\""
+    },
+    {
+      "beat": 2,
+      "name": "The GPS interruption, and the year.",
+      "edit_in": 22.4,
+      "edit_out": 67.35,
+      "edit_in_tc": "0:22.40",
+      "edit_out_tc": "1:07.35",
+      "duration": 44.95,
+      "source": "0021",
+      "source_in": 25.1,
+      "source_out": 70.05,
+      "rotation_tag": 0,
+      "words": "But yeah, that's a crazy experience bro this year is definitely [road name muted] ... take the first left onto [road name muted] focus on the beach this year has what the fuck I know y'all heard that shit that was weird but anyways yeah this year has definitely been fucking crazy rises it's definitely been a fucking year of a bunch of new shit different shit holy fuck you stupid bitch okay now we're chillin yeah as I was fucking saying before bitch ass GPS want to hold me",
+      "on_screen_role": "The GPS interruption, and the year. the tone drops from hype to reflection.",
+      "picture": "same car, talking. Music: ducked. SFX: none. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0021_v5_05.mp4",
+          "source_in": 25.1,
+          "source_out": 28.138,
+          "chunk_in": 2.0,
+          "chunk_out": 5.038,
+          "chunk_source_offset": 23.1,
+          "edit_in": 22.4,
+          "edit_out": 25.438
+        },
+        {
+          "file": "footage-4k/0021_v5_06.mp4",
+          "source_in": 28.138,
+          "source_out": 32.566,
+          "chunk_in": 0.608,
+          "chunk_out": 5.036,
+          "chunk_source_offset": 27.53,
+          "edit_in": 25.438,
+          "edit_out": 29.866
+        },
+        {
+          "file": "footage-4k/0021_v5_07.mp4",
+          "source_in": 32.566,
+          "source_out": 37.004,
+          "chunk_in": 0.596,
+          "chunk_out": 5.034,
+          "chunk_source_offset": 31.97,
+          "edit_in": 29.866,
+          "edit_out": 34.304
+        },
+        {
+          "file": "footage-4k/0021_v5_08.mp4",
+          "source_in": 37.004,
+          "source_out": 41.441,
+          "chunk_in": 0.604,
+          "chunk_out": 5.041,
+          "chunk_source_offset": 36.4,
+          "edit_in": 34.304,
+          "edit_out": 38.741
+        },
+        {
+          "file": "footage-4k/0021_v5_09.mp4",
+          "source_in": 41.441,
+          "source_out": 45.862,
+          "chunk_in": 0.611,
+          "chunk_out": 5.032,
+          "chunk_source_offset": 40.83,
+          "edit_in": 38.741,
+          "edit_out": 43.162
+        },
+        {
+          "file": "footage-4k/0021_v5_10.mp4",
+          "source_in": 45.862,
+          "source_out": 50.3,
+          "chunk_in": 0.592,
+          "chunk_out": 5.03,
+          "chunk_source_offset": 45.27,
+          "edit_in": 43.162,
+          "edit_out": 47.6
+        },
+        {
+          "file": "footage-4k/0021_c03.mp4",
+          "source_in": 50.3,
+          "source_out": 52.986,
+          "chunk_in": 1.0,
+          "chunk_out": 3.686,
+          "chunk_source_offset": 49.3,
+          "edit_in": 47.6,
+          "edit_out": 50.286
+        },
+        {
+          "file": "footage-4k/0021_v5_11.mp4",
+          "source_in": 52.986,
+          "source_out": 56.96,
+          "chunk_in": 0.996,
+          "chunk_out": 4.97,
+          "chunk_source_offset": 51.99,
+          "edit_in": 50.286,
+          "edit_out": 54.26
+        },
+        {
+          "file": "footage-4k/0021_v5_12.mp4",
+          "source_in": 56.96,
+          "source_out": 61.328,
+          "chunk_in": 0.61,
+          "chunk_out": 4.978,
+          "chunk_source_offset": 56.35,
+          "edit_in": 54.26,
+          "edit_out": 58.628
+        },
+        {
+          "file": "footage-4k/0021_v5_13.mp4",
+          "source_in": 61.328,
+          "source_out": 65.699,
+          "chunk_in": 0.608,
+          "chunk_out": 4.979,
+          "chunk_source_offset": 60.72,
+          "edit_in": 58.628,
+          "edit_out": 62.999
+        },
+        {
+          "file": "footage-4k/0021_v5_14.mp4",
+          "source_in": 65.699,
+          "source_out": 70.05,
+          "chunk_in": 0.609,
+          "chunk_out": 4.96,
+          "chunk_source_offset": 65.09,
+          "edit_in": 62.999,
+          "edit_out": 67.35
+        }
+      ],
+      "gaps": [],
+      "notes": [
+        "Two spoken occurrences of the road name are already muted in 0021_v5_06.mp4. Keep muted."
+      ]
+    },
+    {
+      "beat": 3,
+      "name": "What the year taught him, and where he is headed.",
+      "edit_in": 67.35,
+      "edit_out": 89.5,
+      "edit_in_tc": "1:07.35",
+      "edit_out_tc": "1:29.50",
+      "duration": 22.15,
+      "source": "0021",
+      "source_in": 70.05,
+      "source_out": 92.2,
+      "rotation_tag": 0,
+      "words": "it's definitely been a interesting year to say the least I've learned a lot about myself I learned a lot about what it takes to actually become successful and I pretty much just put my dick on display and just got to the point where I don't give a fuck about nothing so I'm about to go get this lifting with my boy K Moolah just gonna work me the fuck out pause",
+      "on_screen_role": "What the year taught him, and where he is headed. the reflective center. \"Successful\" is the first peak. Then the vulgar turn, which is his voice, and the plan: K Moolah is about to work him out.",
+      "picture": "car, continuous. Music: ducked. Peak caption on \"successful\" only. The rest small, uncensored.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0021_v5_15.mp4",
+          "source_in": 70.05,
+          "source_out": 74.425,
+          "chunk_in": 0.6,
+          "chunk_out": 4.975,
+          "chunk_source_offset": 69.45,
+          "edit_in": 67.35,
+          "edit_out": 71.725
+        },
+        {
+          "file": "footage-4k/0021_c04.mp4",
+          "source_in": 74.425,
+          "source_out": 77.244,
+          "chunk_in": 1.005,
+          "chunk_out": 3.824,
+          "chunk_source_offset": 73.42,
+          "edit_in": 71.725,
+          "edit_out": 74.544
+        },
+        {
+          "file": "footage-4k/0021_c05.mp4",
+          "source_in": 77.244,
+          "source_out": 80.464,
+          "chunk_in": 0.604,
+          "chunk_out": 3.824,
+          "chunk_source_offset": 76.64,
+          "edit_in": 74.544,
+          "edit_out": 77.764
+        },
+        {
+          "file": "footage-4k/0021_v5_16.mp4",
+          "source_in": 80.464,
+          "source_out": 83.183,
+          "chunk_in": 1.004,
+          "chunk_out": 3.723,
+          "chunk_source_offset": 79.46,
+          "edit_in": 77.764,
+          "edit_out": 80.483
+        },
+        {
+          "file": "footage-4k/0021_v5_17.mp4",
+          "source_in": 83.183,
+          "source_out": 86.303,
+          "chunk_in": 0.603,
+          "chunk_out": 3.723,
+          "chunk_source_offset": 82.58,
+          "edit_in": 80.483,
+          "edit_out": 83.603
+        },
+        {
+          "file": "footage-4k/0021_c06.mp4",
+          "source_in": 86.303,
+          "source_out": 89.195,
+          "chunk_in": 1.003,
+          "chunk_out": 3.895,
+          "chunk_source_offset": 85.3,
+          "edit_in": 83.603,
+          "edit_out": 86.495
+        },
+        {
+          "file": "footage-4k/0021_c07.mp4",
+          "source_in": 89.195,
+          "source_out": 92.2,
+          "chunk_in": 0.605,
+          "chunk_out": 3.61,
+          "chunk_source_offset": 88.59,
+          "edit_in": 86.495,
+          "edit_out": 89.5
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"it's definitely been a interesting year to say the least I've learned a lot about myself I learned a lot about what it takes to actually become successful and I pretty much just put my dick on display and just got to the point where I don't give a fuck about nothing so I'm about to go get this lifting with my boy K Moolah just gonna work me the fuck out pause\"",
+      "notes": [
+        "Contiguous with previous beat at 70.05; no edit cut. Listen at 92.20 so 'pause' finishes fully without a fragment of 'like'."
+      ]
+    },
+    {
+      "beat": 4,
+      "name": "We here.",
+      "edit_in": 89.5,
+      "edit_out": 107.85,
+      "edit_in_tc": "1:29.50",
+      "edit_out_tc": "1:47.85",
+      "duration": 18.35,
+      "source": "0025",
+      "source_in": 13.2,
+      "source_out": 31.55,
+      "rotation_tag": -180,
+      "words": "K Moolah in the cut yo y'all we we we here for real though you feel what I'm saying we here yes Lord yes Lord we got my nigga K K K Moolah in the cut oh look at the Whip though. What's up, boy?",
+      "on_screen_role": "We here. relief and hype. He arrived. K Moolah is here. The whip is the flex.",
+      "picture": "lot, walking, white car, Jason talking and smiling. 0025 is tagged rotation −180; confirm the output is upright. The plate window 0:37–0:40 is after this out point. Do not extend past 31.55 into the whip/sleep lines that run through 37–40.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0025_v5_01.mp4",
+          "source_in": 13.2,
+          "source_out": 16.883,
+          "chunk_in": 1.0,
+          "chunk_out": 4.683,
+          "chunk_source_offset": 12.2,
+          "edit_in": 89.5,
+          "edit_out": 93.183
+        },
+        {
+          "file": "footage-4k/0025_v5_02.mp4",
+          "source_in": 16.883,
+          "source_out": 20.955,
+          "chunk_in": 0.613,
+          "chunk_out": 4.685,
+          "chunk_source_offset": 16.27,
+          "edit_in": 93.183,
+          "edit_out": 97.255
+        },
+        {
+          "file": "footage-4k/0025_c01.mp4",
+          "source_in": 20.955,
+          "source_out": 24.208,
+          "chunk_in": 1.005,
+          "chunk_out": 4.258,
+          "chunk_source_offset": 19.95,
+          "edit_in": 97.255,
+          "edit_out": 100.508
+        },
+        {
+          "file": "footage-4k/0025_v5_03.mp4",
+          "source_in": 24.208,
+          "source_out": 25.706,
+          "chunk_in": 0.998,
+          "chunk_out": 2.496,
+          "chunk_source_offset": 23.21,
+          "edit_in": 100.508,
+          "edit_out": 102.006
+        },
+        {
+          "file": "footage-4k/0025_c02.mp4",
+          "source_in": 25.706,
+          "source_out": 30.631,
+          "chunk_in": 1.006,
+          "chunk_out": 5.931,
+          "chunk_source_offset": 24.7,
+          "edit_in": 102.006,
+          "edit_out": 106.931
+        },
+        {
+          "file": "footage-4k/0025_v5_04.mp4",
+          "source_in": 30.631,
+          "source_out": 31.55,
+          "chunk_in": 1.001,
+          "chunk_out": 1.92,
+          "chunk_source_offset": 29.63,
+          "edit_in": 106.931,
+          "edit_out": 107.85
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"K Moolah in the cut yo y'all we we we here for real though you feel what I'm saying we here yes Lord yes Lord we got my nigga K K K Moolah in the cut oh look at the Whip though. What's up, boy?\""
+    },
+    {
+      "beat": 5,
+      "name": "The playground.",
+      "edit_in": 107.85,
+      "edit_out": 126.55,
+      "edit_in_tc": "1:47.85",
+      "edit_out_tc": "2:06.55",
+      "duration": 18.7,
+      "source": "0025",
+      "source_in": 59.2,
+      "source_out": 77.9,
+      "rotation_tag": -180,
+      "words": "they got the arcade going on awesome cool shit Oh Ross fit are you crazy are you crazy though are you crazy though the playground come on now come on now holy shit",
+      "on_screen_role": "The playground. wonder. This is the reveal, and it has to be seen, not hidden in black.",
+      "picture": "arcade, then the gym floor, Jason reacting, smiling. Let the picture change inside the line. Do not cut the line to force a reveal, and do not hold black. If a reveal sound is used, one real recorded hit on the first clear gym frame, under the voice.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0025_c03.mp4",
+          "source_in": 59.2,
+          "source_out": 62.779,
+          "chunk_in": 0.22,
+          "chunk_out": 3.799,
+          "chunk_source_offset": 58.98,
+          "edit_in": 107.85,
+          "edit_out": 111.429
+        },
+        {
+          "file": "footage-4k/0025_c04.mp4",
+          "source_in": 62.779,
+          "source_out": 65.963,
+          "chunk_in": 0.609,
+          "chunk_out": 3.793,
+          "chunk_source_offset": 62.17,
+          "edit_in": 111.429,
+          "edit_out": 114.613
+        },
+        {
+          "file": "footage-4k/0025_v5_05.mp4",
+          "source_in": 65.963,
+          "source_out": 67.551,
+          "chunk_in": 1.003,
+          "chunk_out": 2.591,
+          "chunk_source_offset": 64.96,
+          "edit_in": 114.613,
+          "edit_out": 116.201
+        },
+        {
+          "file": "footage-4k/0025_c05.mp4",
+          "source_in": 67.551,
+          "source_out": 70.988,
+          "chunk_in": 1.001,
+          "chunk_out": 4.438,
+          "chunk_source_offset": 66.55,
+          "edit_in": 116.201,
+          "edit_out": 119.638
+        },
+        {
+          "file": "footage-4k/0025_c06.mp4",
+          "source_in": 70.988,
+          "source_out": 74.825,
+          "chunk_in": 0.598,
+          "chunk_out": 4.435,
+          "chunk_source_offset": 70.39,
+          "edit_in": 119.638,
+          "edit_out": 123.475
+        },
+        {
+          "file": "footage-4k/0025_v5_06.mp4",
+          "source_in": 74.825,
+          "source_out": 77.9,
+          "chunk_in": 0.995,
+          "chunk_out": 4.07,
+          "chunk_source_offset": 73.83,
+          "edit_in": 123.475,
+          "edit_out": 126.55
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"they got the arcade going on awesome cool shit Oh Ross fit are you crazy are you crazy though are you crazy though the playground come on now come on now holy shit\""
+    },
+    {
+      "beat": 6,
+      "name": "His own gym.",
+      "edit_in": 126.55,
+      "edit_out": 132.55,
+      "edit_in_tc": "2:06.55",
+      "edit_out_tc": "2:12.55",
+      "duration": 6.0,
+      "source": "0025",
+      "source_in": 107.7,
+      "source_out": 113.7,
+      "rotation_tag": -180,
+      "words": "But this is absolutely insane, bro. He got his own gym Ross fit y'all go ahead and tap in bro",
+      "on_screen_role": "His own gym. the wonder gets a name. RossFit, his own gym. The tap-in is him talking to the viewer, not an added CTA card.",
+      "picture": "Jason in the gym, talking to camera. Music: ducked. Captions: small. \"RossFit\" capitalized.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0025_v5_07.mp4",
+          "source_in": 107.7,
+          "source_out": 109.709,
+          "chunk_in": 1.0,
+          "chunk_out": 3.009,
+          "chunk_source_offset": 106.7,
+          "edit_in": 126.55,
+          "edit_out": 128.559
+        },
+        {
+          "file": "footage-4k/0025_c09.mp4",
+          "source_in": 109.709,
+          "source_out": 113.7,
+          "chunk_in": 1.009,
+          "chunk_out": 5.0,
+          "chunk_source_offset": 108.7,
+          "edit_in": 128.559,
+          "edit_out": 132.55
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"But this is absolutely insane, bro. He got his own gym Ross fit y'all go ahead and tap in bro\""
+    },
+    {
+      "beat": 7,
+      "name": "Hang clean: be rapid.",
+      "edit_in": 132.55,
+      "edit_out": 143.15,
+      "edit_in_tc": "2:12.55",
+      "edit_out_tc": "2:23.15",
+      "duration": 10.6,
+      "source": "0028",
+      "source_in": 179,
+      "source_out": 189.6,
+      "rotation_tag": 0,
+      "words": "Yes So you know how it was like it's kind of slow when you caught it Yeah, you got so make this maybe quickly you want to be rapid rapid",
+      "on_screen_role": "Hang clean: be rapid. the session starts as instruction, not as a highlight. K Moolah is coaching.",
+      "picture": "wide gym, the lift. Stay on the coaching picture for the whole line. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0028_v5_01.mp4",
+          "source_in": 179,
+          "source_out": 180.502,
+          "chunk_in": 1.0,
+          "chunk_out": 2.502,
+          "chunk_source_offset": 178.0,
+          "edit_in": 132.55,
+          "edit_out": 134.052
+        },
+        {
+          "file": "footage-4k/0028_e01.mp4",
+          "source_in": 180.502,
+          "source_out": 185.001,
+          "chunk_in": 1.002,
+          "chunk_out": 5.501,
+          "chunk_source_offset": 179.5,
+          "edit_in": 134.052,
+          "edit_out": 138.551
+        },
+        {
+          "file": "footage-4k/0028_e02.mp4",
+          "source_in": 185.001,
+          "source_out": 189.6,
+          "chunk_in": 0.601,
+          "chunk_out": 5.2,
+          "chunk_source_offset": 184.4,
+          "edit_in": 138.551,
+          "edit_out": 143.15
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Yes. So you know how it was like it's kind of slow when you caught it Yeah, you got so make this maybe quickly you want to be rapid rapid\""
+    },
+    {
+      "beat": 8,
+      "name": "Don't jump.",
+      "edit_in": 143.15,
+      "edit_out": 148.5,
+      "edit_in_tc": "2:23.15",
+      "edit_out_tc": "2:28.50",
+      "duration": 5.35,
+      "source": "0028",
+      "source_in": 197.6,
+      "source_out": 202.95,
+      "rotation_tag": 0,
+      "words": "Yeah, I jumped on that. So don't jump. Same thing, just don't jump.",
+      "on_screen_role": "Don't jump. a real exchange. The athlete responds, the coach corrects.",
+      "picture": "same drill. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0028_v5_02.mp4",
+          "source_in": 197.6,
+          "source_out": 200.576,
+          "chunk_in": 1.0,
+          "chunk_out": 3.976,
+          "chunk_source_offset": 196.6,
+          "edit_in": 143.15,
+          "edit_out": 146.126
+        },
+        {
+          "file": "footage-4k/0028_v5_03.mp4",
+          "source_in": 200.576,
+          "source_out": 202.95,
+          "chunk_in": 0.606,
+          "chunk_out": 2.98,
+          "chunk_source_offset": 199.97,
+          "edit_in": 146.126,
+          "edit_out": 148.5
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Yeah, I jumped on that. So don't jump. Same thing, just don't jump.\""
+    },
+    {
+      "beat": 9,
+      "name": "Pull quick.",
+      "edit_in": 148.5,
+      "edit_out": 156.1,
+      "edit_in_tc": "2:28.50",
+      "edit_out_tc": "2:36.10",
+      "duration": 7.6,
+      "source": "0028",
+      "source_in": 208.6,
+      "source_out": 216.2,
+      "rotation_tag": 0,
+      "words": "Quick jump. Good. Now pull. So that's a little bit slow. Pull quick and quickly. Yes.",
+      "on_screen_role": "Pull quick. the correction gets more specific.",
+      "picture": "same drill. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0028_c02.mp4",
+          "source_in": 208.6,
+          "source_out": 211.962,
+          "chunk_in": 1.65,
+          "chunk_out": 5.012,
+          "chunk_source_offset": 206.95,
+          "edit_in": 148.5,
+          "edit_out": 151.862
+        },
+        {
+          "file": "footage-4k/0028_v5_04.mp4",
+          "source_in": 211.962,
+          "source_out": 215.509,
+          "chunk_in": 1.002,
+          "chunk_out": 4.549,
+          "chunk_source_offset": 210.96,
+          "edit_in": 151.862,
+          "edit_out": 155.409
+        },
+        {
+          "file": "footage-4k/0028_e03.mp4",
+          "source_in": 215.509,
+          "source_out": 216.2,
+          "chunk_in": 1.009,
+          "chunk_out": 1.7,
+          "chunk_source_offset": 214.5,
+          "edit_in": 155.409,
+          "edit_out": 156.1
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Quick jump. Good. Now pull. So that's a little bit slow. Pull quick and quickly. Yes.\""
+    },
+    {
+      "beat": 10,
+      "name": "Drop your hips. Good.",
+      "edit_in": 156.1,
+      "edit_out": 167.7,
+      "edit_in_tc": "2:36.10",
+      "edit_out_tc": "2:47.70",
+      "duration": 11.6,
+      "source": "0028",
+      "source_in": 217.5,
+      "source_out": 229.1,
+      "rotation_tag": 0,
+      "words": "Yes. Same thing. Drop your hips now too. Yes. A bit faster. Good!",
+      "on_screen_role": "Drop your hips. Good. the drill resolves. The coach approves.",
+      "picture": "same drill, then the approval. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0028_e03.mp4",
+          "source_in": 217.5,
+          "source_out": 220.501,
+          "chunk_in": 3.0,
+          "chunk_out": 6.001,
+          "chunk_source_offset": 214.5,
+          "edit_in": 156.1,
+          "edit_out": 159.101
+        },
+        {
+          "file": "footage-4k/0028_v5_05.mp4",
+          "source_in": 220.501,
+          "source_out": 223.607,
+          "chunk_in": 1.001,
+          "chunk_out": 4.107,
+          "chunk_source_offset": 219.5,
+          "edit_in": 159.101,
+          "edit_out": 162.207
+        },
+        {
+          "file": "footage-4k/0028_v5_06.mp4",
+          "source_in": 223.607,
+          "source_out": 227.11,
+          "chunk_in": 0.607,
+          "chunk_out": 4.11,
+          "chunk_source_offset": 223.0,
+          "edit_in": 162.207,
+          "edit_out": 165.71
+        },
+        {
+          "file": "footage-4k/0028_c03.mp4",
+          "source_in": 227.11,
+          "source_out": 229.1,
+          "chunk_in": 1.01,
+          "chunk_out": 3.0,
+          "chunk_source_offset": 226.1,
+          "edit_in": 165.71,
+          "edit_out": 167.7
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Yes. Same thing. Drop your hips now too. Yes. A bit faster. Good!\""
+    },
+    {
+      "beat": 11,
+      "name": "I got your back.",
+      "edit_in": 167.7,
+      "edit_out": 181.1,
+      "edit_in_tc": "2:47.70",
+      "edit_out_tc": "3:01.10",
+      "duration": 13.4,
+      "source": "0030",
+      "source_in": 150.4,
+      "source_out": 163.8,
+      "rotation_tag": 0,
+      "words": "Ahhh! Come on. Come on. I know your body telling you no. I got your back Come on. I Got you",
+      "on_screen_role": "I got your back. effort, and someone staying with him in it.",
+      "picture": "the lift, coach close. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0030_v5_01.mp4",
+          "source_in": 150.4,
+          "source_out": 153.28,
+          "chunk_in": 1.0213,
+          "chunk_out": 3.9013,
+          "chunk_source_offset": 149.3787,
+          "edit_in": 167.7,
+          "edit_out": 170.58
+        },
+        {
+          "file": "footage-4k/0030_v5_02.mp4",
+          "source_in": 153.28,
+          "source_out": 156.566,
+          "chunk_in": 0.6113,
+          "chunk_out": 3.8973,
+          "chunk_source_offset": 152.6687,
+          "edit_in": 170.58,
+          "edit_out": 173.866
+        },
+        {
+          "file": "footage-4k/0030_c05.mp4",
+          "source_in": 156.566,
+          "source_out": 161.173,
+          "chunk_in": 0.9873,
+          "chunk_out": 5.5943,
+          "chunk_source_offset": 155.5787,
+          "edit_in": 173.866,
+          "edit_out": 178.473
+        },
+        {
+          "file": "footage-4k/0030_v5_03.mp4",
+          "source_in": 161.173,
+          "source_out": 163.8,
+          "chunk_in": 1.0043,
+          "chunk_out": 3.6313,
+          "chunk_source_offset": 160.1687,
+          "edit_in": 178.473,
+          "edit_out": 181.1
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Come on. I know your body telling you no. I got your back. Come on. I got you.\"",
+      "notes": [
+        "The stored transcript places 'Ahhh!' across 150.30-150.66. Check by ear that the start does not clip it or 'Come on'; move the in point into silence before the sound if needed."
+      ]
+    },
+    {
+      "beat": 12,
+      "name": "Yell.",
+      "edit_in": 181.1,
+      "edit_out": 187.8,
+      "edit_in_tc": "3:01.10",
+      "edit_out_tc": "3:07.80",
+      "duration": 6.7,
+      "source": "0031",
+      "source_in": 312.9,
+      "source_out": 319.6,
+      "rotation_tag": -180,
+      "words": "Yes sir, yes sir, yes sir. C'mon- WOOHOO",
+      "on_screen_role": "Yell. release. The effort peaks in the body, not in a new idea.",
+      "picture": "gym effort. 0031 is tagged rotation −180; confirm upright.",
+      "music": "full",
+      "chunks": [
+        {
+          "file": "footage-4k/0031_v5_04.mp4",
+          "source_in": 312.9,
+          "source_out": 316.459,
+          "chunk_in": 1.0,
+          "chunk_out": 4.559,
+          "chunk_source_offset": 311.9,
+          "edit_in": 181.1,
+          "edit_out": 184.659
+        },
+        {
+          "file": "footage-4k/0031_c03.mp4",
+          "source_in": 316.459,
+          "source_out": 319.6,
+          "chunk_in": 1.009,
+          "chunk_out": 4.15,
+          "chunk_source_offset": 315.45,
+          "edit_in": 184.659,
+          "edit_out": 187.8
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Yes sir, yes sir, yes sir. C'mon- WOOHOO\""
+    },
+    {
+      "beat": 13,
+      "name": "Land on two. Quickness.",
+      "edit_in": 187.8,
+      "edit_out": 202.8,
+      "edit_in_tc": "3:07.80",
+      "edit_out_tc": "3:22.80",
+      "duration": 15.0,
+      "source": "0031",
+      "source_in": 37.6,
+      "source_out": 52.6,
+      "rotation_tag": -180,
+      "words": "Land on to That's what I'll say when I'm up to Cuz that's how you that's how you know You still have you still have quickness If you owe your feet come in the same time after you push off one you're generating force There you go. Yes",
+      "on_screen_role": "Land on two. Quickness. back to instruction, slower, technical.",
+      "picture": "footwork drill. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0031_v5_01.mp4",
+          "source_in": 37.6,
+          "source_out": 41.508,
+          "chunk_in": 1.0,
+          "chunk_out": 4.908,
+          "chunk_source_offset": 36.6,
+          "edit_in": 187.8,
+          "edit_out": 191.708
+        },
+        {
+          "file": "footage-4k/0031_e01.mp4",
+          "source_in": 41.508,
+          "source_out": 46.013,
+          "chunk_in": 1.008,
+          "chunk_out": 5.513,
+          "chunk_source_offset": 40.5,
+          "edit_in": 191.708,
+          "edit_out": 196.213
+        },
+        {
+          "file": "footage-4k/0031_e02.mp4",
+          "source_in": 46.013,
+          "source_out": 51.001,
+          "chunk_in": 0.713,
+          "chunk_out": 5.701,
+          "chunk_source_offset": 45.3,
+          "edit_in": 196.213,
+          "edit_out": 201.201
+        },
+        {
+          "file": "footage-4k/0031_v5_02.mp4",
+          "source_in": 51.001,
+          "source_out": 52.6,
+          "chunk_in": 1.001,
+          "chunk_out": 2.6,
+          "chunk_source_offset": 50.0,
+          "edit_in": 201.201,
+          "edit_out": 202.8
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Land on to. That's what I'll say when I'm up to. Cuz that's how you know You still have you still have quickness If you owe your feet come in the same time after you push off one you're generating force There you go. Yes.\""
+    },
+    {
+      "beat": 14,
+      "name": "Quickness, not power.",
+      "edit_in": 202.8,
+      "edit_out": 214.9,
+      "edit_in_tc": "3:22.80",
+      "edit_out_tc": "3:34.90",
+      "duration": 12.1,
+      "source": "0031",
+      "source_in": 97.2,
+      "source_out": 109.3,
+      "rotation_tag": -180,
+      "words": "you hard now you see how heavy you say how heavy you are right now be be be be more quicker you're trying to go power right now it's still a quick it's still a quick movement good",
+      "on_screen_role": "Quickness, not power. the distinction lands because the whole correction is heard.",
+      "picture": "same drill. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0031_v5_03.mp4",
+          "source_in": 97.2,
+          "source_out": 99.817,
+          "chunk_in": 1.0,
+          "chunk_out": 3.617,
+          "chunk_source_offset": 96.2,
+          "edit_in": 202.8,
+          "edit_out": 205.417
+        },
+        {
+          "file": "footage-4k/0031_e03.mp4",
+          "source_in": 99.817,
+          "source_out": 104.504,
+          "chunk_in": 1.017,
+          "chunk_out": 5.704,
+          "chunk_source_offset": 98.8,
+          "edit_in": 205.417,
+          "edit_out": 210.104
+        },
+        {
+          "file": "footage-4k/0031_e04.mp4",
+          "source_in": 104.504,
+          "source_out": 109.3,
+          "chunk_in": 0.704,
+          "chunk_out": 5.5,
+          "chunk_source_offset": 103.8,
+          "edit_in": 210.104,
+          "edit_out": 214.9
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"now you see how heavy you see how heavy you are right now be be be be more quicker you're trying to go power right now it's still a quick it's still a quick movement good\""
+    },
+    {
+      "beat": 15,
+      "name": "Your break is my turn.",
+      "edit_in": 214.9,
+      "edit_out": 227.3,
+      "edit_in_tc": "3:34.90",
+      "edit_out_tc": "3:47.30",
+      "duration": 12.4,
+      "source": "0031",
+      "source_in": 373.1,
+      "source_out": 385.5,
+      "rotation_tag": -180,
+      "words": "Nah, I'm saying I got you yo break is my yo break is my turn. Oh, thank you. Yo break is my turn That's how we do it over here. You got a partner. Yo break is the other person's turn Come on",
+      "on_screen_role": "Your break is my turn. warmth and partnership. The session is not solo.",
+      "picture": "the two of them, break, partner. Music: ducked. Captions: small.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0031_e05.mp4",
+          "source_in": 373.1,
+          "source_out": 378.511,
+          "chunk_in": 0.3,
+          "chunk_out": 5.711,
+          "chunk_source_offset": 372.8,
+          "edit_in": 214.9,
+          "edit_out": 220.311
+        },
+        {
+          "file": "footage-4k/0031_e06.mp4",
+          "source_in": 378.511,
+          "source_out": 382.507,
+          "chunk_in": 0.711,
+          "chunk_out": 4.707,
+          "chunk_source_offset": 377.8,
+          "edit_in": 220.311,
+          "edit_out": 224.307
+        },
+        {
+          "file": "footage-4k/0031_c05.mp4",
+          "source_in": 382.507,
+          "source_out": 385.252,
+          "chunk_in": 0.807,
+          "chunk_out": 3.552,
+          "chunk_source_offset": 381.7,
+          "edit_in": 224.307,
+          "edit_out": 227.052
+        },
+        {
+          "file": "footage-4k/0031_c06.mp4",
+          "source_in": 385.252,
+          "source_out": 385.5,
+          "chunk_in": 0.612,
+          "chunk_out": 0.86,
+          "chunk_source_offset": 384.64,
+          "edit_in": 227.052,
+          "edit_out": 227.3
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Nah, I'm saying I got you yo break is my yo break is my turn. Oh, thank you. Yo break is my turn That's how we do it over here. You got a partner. Yo break is the other person's turn Come on\""
+    },
+    {
+      "beat": 16,
+      "name": "New Year's Revolution.",
+      "edit_in": 227.3,
+      "edit_out": 240.8,
+      "edit_in_tc": "3:47.30",
+      "edit_out_tc": "4:00.80",
+      "duration": 13.5,
+      "source": "0030",
+      "source_in": 381.6,
+      "source_out": 395.1,
+      "rotation_tag": 0,
+      "words": "Yes sir, yes sir, yes sir. Come on man. It's called the New Year's Revolution right here man. It's the real New Year's Revolution. You got to start before New Year's. That's how you really reach your goals.",
+      "on_screen_role": "New Year's Revolution. the meaning of the session. Energy peak of the talk.",
+      "picture": "jump rope / gym, then the talking. Music: ducked. Peak captions on \"New Year's Revolution\" and \"reach your goals\".",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0030_v5_04.mp4",
+          "source_in": 381.6,
+          "source_out": 384.38,
+          "chunk_in": 1.0213,
+          "chunk_out": 3.8013,
+          "chunk_source_offset": 380.5787,
+          "edit_in": 227.3,
+          "edit_out": 230.08
+        },
+        {
+          "file": "footage-4k/0030_v5_05.mp4",
+          "source_in": 384.38,
+          "source_out": 387.582,
+          "chunk_in": 0.6013,
+          "chunk_out": 3.8033,
+          "chunk_source_offset": 383.7787,
+          "edit_in": 230.08,
+          "edit_out": 233.282
+        },
+        {
+          "file": "footage-4k/0030_c07.mp4",
+          "source_in": 387.582,
+          "source_out": 391.52,
+          "chunk_in": 0.9833,
+          "chunk_out": 4.9213,
+          "chunk_source_offset": 386.5987,
+          "edit_in": 233.282,
+          "edit_out": 237.22
+        },
+        {
+          "file": "footage-4k/0030_c08.mp4",
+          "source_in": 391.52,
+          "source_out": 395.1,
+          "chunk_in": 0.6013,
+          "chunk_out": 4.1813,
+          "chunk_source_offset": 390.9187,
+          "edit_in": 237.22,
+          "edit_out": 240.8
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"Yes sir, yes sir, yes sir. Come on man. It's called the New Year's Revolution right here man. It's the real New Year's Revolution. You got to start before New Year's. That's how you really reach your goals.\""
+    },
+    {
+      "beat": 17,
+      "name": "Damn, I worked out today?",
+      "edit_in": 240.8,
+      "edit_out": 246.5,
+      "edit_in_tc": "4:00.80",
+      "edit_out_tc": "4:06.50",
+      "duration": 5.7,
+      "source": "0030",
+      "source_in": 466.1,
+      "source_out": 471.8,
+      "rotation_tag": 0,
+      "words": "You're going to be all right. You're going to feel a lot better, too. You're going to be like, damn, I worked out today?",
+      "on_screen_role": "Damn, I worked out today? the feeling after the work. Surprise at how good it feels.",
+      "picture": "coach talking, close. Music: ducked, then a little room after the question. Captions: small. \"damn\" uncensored.",
+      "music": "ducked under voice",
+      "chunks": [
+        {
+          "file": "footage-4k/0030_v5_06.mp4",
+          "source_in": 466.1,
+          "source_out": 468.914,
+          "chunk_in": 1.0213,
+          "chunk_out": 3.8353,
+          "chunk_source_offset": 465.0787,
+          "edit_in": 240.8,
+          "edit_out": 243.614
+        },
+        {
+          "file": "footage-4k/0030_c09.mp4",
+          "source_in": 468.914,
+          "source_out": 471.36,
+          "chunk_in": 0.9853,
+          "chunk_out": 3.4313,
+          "chunk_source_offset": 467.9287,
+          "edit_in": 243.614,
+          "edit_out": 246.06
+        },
+        {
+          "file": "footage-4k/0030_c10.mp4",
+          "source_in": 471.36,
+          "source_out": 471.8,
+          "chunk_in": 0.6113,
+          "chunk_out": 1.0513,
+          "chunk_source_offset": 470.7487,
+          "edit_in": 246.06,
+          "edit_out": 246.5
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line: \"You're going to be all right. You're going to feel a lot better, too. You're going to be like, damn, I worked out today?\""
+    },
+    {
+      "beat": 18,
+      "name": "Stop being a bitch and get your money up.",
+      "edit_in": 246.5,
+      "edit_out": 249.8,
+      "edit_in_tc": "4:06.50",
+      "edit_out_tc": "4:09.80",
+      "duration": 3.3,
+      "source": "0021",
+      "source_in": 99.1,
+      "source_out": 102.4,
+      "rotation_tag": 0,
+      "words": "stop being a bitch and get your money up [words after this are doubtful]",
+      "on_screen_role": "Stop being a bitch and get your money up. the close, back in the car, direct and loud.",
+      "picture": "night car, same as the open. Music: ducked, then fade. Peak caption on \"money up\" only if the peak style is used; otherwise small and uncensored.",
+      "music": "ducked, then fade into outro",
+      "chunks": [
+        {
+          "file": "footage-4k/0021_c08.mp4",
+          "source_in": 99.1,
+          "source_out": 102.144,
+          "chunk_in": 0.76,
+          "chunk_out": 3.804,
+          "chunk_source_offset": 98.34,
+          "edit_in": 246.5,
+          "edit_out": 249.544
+        },
+        {
+          "file": "footage-4k/0021_v5_18.mp4",
+          "source_in": 102.144,
+          "source_out": 102.4,
+          "chunk_in": 1.004,
+          "chunk_out": 1.26,
+          "chunk_source_offset": 101.14,
+          "edit_in": 249.544,
+          "edit_out": 249.8
+        }
+      ],
+      "gaps": [],
+      "map_transcript": "Line, doubtful tail: stored transcript: \"stop being a bitch and get your money your fuck nigga boy\". Second transcription: \"Stop being a bitch and get your money up\" then \"up nigga boy hahaha\". The words after \"money up\" are not settled. Caption \"get your money up\" and do not caption the tail until Jason confirms it. Keep the tail and the laugh in the audio if they are part of the delivery. Do not cut on \"money up\" if the laugh is still going."
+    }
+  ],
+  "outro": {
+    "beat": 19,
+    "name": "olaceo outro",
+    "file": "outro/outro_4k_x265.mov",
+    "edit_in": 249.8,
+    "edit_out": 251.65,
+    "edit_in_tc": "4:09.80",
+    "edit_out_tc": "4:11.65",
+    "duration": 1.85,
+    "on_screen_role": "Real olaceo outro",
+    "music": "fade out"
+  },
+  "privacy": {
+    "muted_road_name": [
+      {
+        "source": "0021",
+        "file": "footage-4k/0021_v5_06.mp4",
+        "source_in": 28.66,
+        "source_out": 29.36,
+        "chunk_in": 1.13,
+        "chunk_out": 1.83
+      },
+      {
+        "source": "0021",
+        "file": "footage-4k/0021_v5_06.mp4",
+        "source_in": 31.1,
+        "source_out": 31.84,
+        "chunk_in": 3.57,
+        "chunk_out": 4.31
+      }
+    ],
+    "phone_map": {
+      "source": "0021",
+      "source_in": 12,
+      "source_out": 16,
+      "action": "Blur or avoid if readable; keep audio continuous."
+    },
+    "forbidden": [
+      {
+        "source": "0025",
+        "source_in": 37,
+        "source_out": 40,
+        "reason": "license plate"
+      }
+    ]
+  }
+}
