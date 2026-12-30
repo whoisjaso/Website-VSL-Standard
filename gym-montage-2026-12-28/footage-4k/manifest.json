@@ -1,0 +1,437 @@
+{
+  "note": "Stream-copied (-c copy) 4K 59.94 fps master ranges (+1s handles) from Jason's Mac. Each MP4 was cut with `-ss requested_start_sec -i master -t dur -c copy`.",
+  "chunks": [
+    {
+      "filename": "0021_c01.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 0,
+      "requested_end_sec": 3.62,
+      "bytes": 50065831,
+      "probed_duration_sec": 3.626667
+    },
+    {
+      "filename": "0021_c02.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 4.72,
+      "requested_end_sec": 7.32,
+      "bytes": 38936126,
+      "probed_duration_sec": 2.819483
+    },
+    {
+      "filename": "0021_c03.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 49.3,
+      "requested_end_sec": 52.98,
+      "bytes": 54281110,
+      "probed_duration_sec": 3.937267
+    },
+    {
+      "filename": "0021_c04.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 73.42,
+      "requested_end_sec": 77.23,
+      "bytes": 57622025,
+      "probed_duration_sec": 4.170833
+    },
+    {
+      "filename": "0021_c05.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 76.64,
+      "requested_end_sec": 80.45,
+      "bytes": 53612571,
+      "probed_duration_sec": 3.887217
+    },
+    {
+      "filename": "0021_c06.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 85.3,
+      "requested_end_sec": 89.19,
+      "bytes": 56959272,
+      "probed_duration_sec": 4.120783
+    },
+    {
+      "filename": "0021_c07.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 88.59,
+      "requested_end_sec": 92.48,
+      "bytes": 53838575,
+      "probed_duration_sec": 3.9039
+    },
+    {
+      "filename": "0021_c08.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 98.34,
+      "requested_end_sec": 102.14,
+      "bytes": 56065976,
+      "probed_duration_sec": 4.05405
+    },
+    {
+      "filename": "0025_c01.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 19.95,
+      "requested_end_sec": 24.2,
+      "bytes": 64743707,
+      "probed_duration_sec": 4.688017
+    },
+    {
+      "filename": "0025_c02.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 24.7,
+      "requested_end_sec": 30.62,
+      "bytes": 84518730,
+      "probed_duration_sec": 6.1061
+    },
+    {
+      "filename": "0025_c03.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 58.98,
+      "requested_end_sec": 62.77,
+      "bytes": 58437209,
+      "probed_duration_sec": 4.220883
+    },
+    {
+      "filename": "0025_c04.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 62.17,
+      "requested_end_sec": 65.95,
+      "bytes": 53865624,
+      "probed_duration_sec": 3.9039
+    },
+    {
+      "filename": "0025_c05.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 66.55,
+      "requested_end_sec": 70.98,
+      "bytes": 67940238,
+      "probed_duration_sec": 4.921583
+    },
+    {
+      "filename": "0025_c06.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 70.39,
+      "requested_end_sec": 74.82,
+      "bytes": 65866191,
+      "probed_duration_sec": 4.75475
+    },
+    {
+      "filename": "0025_c07.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 77.3,
+      "requested_end_sec": 80.16,
+      "bytes": 43209297,
+      "probed_duration_sec": 3.086417
+    },
+    {
+      "filename": "0025_c08.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 83.55,
+      "requested_end_sec": 86.41,
+      "bytes": 46212693,
+      "probed_duration_sec": 3.336667
+    },
+    {
+      "filename": "0025_c09.mp4",
+      "source": "0025",
+      "source_file": "DJI_20261228192942_0025_D.MP4",
+      "requested_start_sec": 108.7,
+      "requested_end_sec": 114.36,
+      "bytes": 79579810,
+      "probed_duration_sec": 5.75575
+    },
+    {
+      "filename": "0027_c01.mp4",
+      "source": "0027",
+      "source_file": "DJI_20261228193624_0027_D.MP4",
+      "requested_start_sec": 0,
+      "requested_end_sec": 3.43,
+      "bytes": 47414373,
+      "probed_duration_sec": 3.436767
+    },
+    {
+      "filename": "0028_c01.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 11.4,
+      "requested_end_sec": 15.33,
+      "bytes": 59891417,
+      "probed_duration_sec": 4.320983
+    },
+    {
+      "filename": "0028_c02.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 206.95,
+      "requested_end_sec": 211.95,
+      "bytes": 72855115,
+      "probed_duration_sec": 5.25525
+    },
+    {
+      "filename": "0028_c03.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 226.1,
+      "requested_end_sec": 229.71,
+      "bytes": 54969667,
+      "probed_duration_sec": 3.987317
+    },
+    {
+      "filename": "0030_c01.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 45.9,
+      "requested_end_sec": 49.19,
+      "bytes": 51036416,
+      "probed_duration_sec": 3.65365
+    },
+    {
+      "filename": "0030_c02.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 49.3,
+      "requested_end_sec": 52.16,
+      "bytes": 43683656,
+      "probed_duration_sec": 3.119783
+    },
+    {
+      "filename": "0030_c03.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 56.3,
+      "requested_end_sec": 59.5,
+      "bytes": 47689046,
+      "probed_duration_sec": 3.45345
+    },
+    {
+      "filename": "0030_c04.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 123.75,
+      "requested_end_sec": 126.8,
+      "bytes": 44519004,
+      "probed_duration_sec": 3.186517
+    },
+    {
+      "filename": "0030_c05.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 155.6,
+      "requested_end_sec": 161.19,
+      "bytes": 84112649,
+      "probed_duration_sec": 6.039367
+    },
+    {
+      "filename": "0030_c06.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 361,
+      "requested_end_sec": 364.09,
+      "bytes": 44855734,
+      "probed_duration_sec": 3.236567
+    },
+    {
+      "filename": "0030_c07.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 386.62,
+      "requested_end_sec": 391.54,
+      "bytes": 71458858,
+      "probed_duration_sec": 5.15515
+    },
+    {
+      "filename": "0030_c08.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 390.94,
+      "requested_end_sec": 395.85,
+      "bytes": 68551749,
+      "probed_duration_sec": 4.971633
+    },
+    {
+      "filename": "0030_c09.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 467.95,
+      "requested_end_sec": 471.38,
+      "bytes": 54152318,
+      "probed_duration_sec": 3.920583
+    },
+    {
+      "filename": "0030_c10.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 470.77,
+      "requested_end_sec": 474.2,
+      "bytes": 51884149,
+      "probed_duration_sec": 3.737067
+    },
+    {
+      "filename": "0030_c11.mp4",
+      "source": "0030",
+      "source_file": "DJI_20261228194847_0030_D.MP4",
+      "requested_start_sec": 597.4,
+      "requested_end_sec": 600.6,
+      "bytes": 48270953,
+      "probed_duration_sec": 3.5035
+    },
+    {
+      "filename": "0031_c01.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 63,
+      "requested_end_sec": 66.25,
+      "bytes": 51314002,
+      "probed_duration_sec": 3.7037
+    },
+    {
+      "filename": "0031_c02.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 263,
+      "requested_end_sec": 267.61,
+      "bytes": 67047798,
+      "probed_duration_sec": 4.85485
+    },
+    {
+      "filename": "0031_c03.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 315.45,
+      "requested_end_sec": 319.72,
+      "bytes": 61055551,
+      "probed_duration_sec": 4.421083
+    },
+    {
+      "filename": "0031_c04.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 319.12,
+      "requested_end_sec": 323.4,
+      "bytes": 63921083,
+      "probed_duration_sec": 4.587917
+    },
+    {
+      "filename": "0031_c05.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 381.7,
+      "requested_end_sec": 385.24,
+      "bytes": 53559551,
+      "probed_duration_sec": 3.870533
+    },
+    {
+      "filename": "0031_c06.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 384.64,
+      "requested_end_sec": 388.18,
+      "bytes": 52700613,
+      "probed_duration_sec": 3.8038
+    },
+    {
+      "filename": "0021_e01.mp4",
+      "source": "0021",
+      "source_file": "DJI_20261228190511_0021_D.MP4",
+      "requested_start_sec": 6,
+      "requested_end_sec": 12.2,
+      "bytes": 92561833,
+      "probed_duration_sec": 6.7067
+    },
+    {
+      "filename": "0028_e01.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 179.5,
+      "requested_end_sec": 185,
+      "bytes": 80591108,
+      "probed_duration_sec": 5.822483
+    },
+    {
+      "filename": "0028_e02.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 184.4,
+      "requested_end_sec": 190.2,
+      "bytes": 83882809,
+      "probed_duration_sec": 6.022683
+    },
+    {
+      "filename": "0028_e03.mp4",
+      "source": "0028",
+      "source_file": "DJI_20261228193807_0028_D.MP4",
+      "requested_start_sec": 214.5,
+      "requested_end_sec": 220.5,
+      "bytes": 87101037,
+      "probed_duration_sec": 6.289617
+    },
+    {
+      "filename": "0031_e01.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 40.5,
+      "requested_end_sec": 46,
+      "bytes": 82326290,
+      "probed_duration_sec": 5.972633
+    },
+    {
+      "filename": "0031_e02.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 45.3,
+      "requested_end_sec": 51,
+      "bytes": 82113606,
+      "probed_duration_sec": 5.95595
+    },
+    {
+      "filename": "0031_e03.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 98.8,
+      "requested_end_sec": 104.5,
+      "bytes": 81480302,
+      "probed_duration_sec": 5.9059
+    },
+    {
+      "filename": "0031_e04.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 103.8,
+      "requested_end_sec": 109.8,
+      "bytes": 85802514,
+      "probed_duration_sec": 6.2062
+    },
+    {
+      "filename": "0031_e05.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 372.8,
+      "requested_end_sec": 378.5,
+      "bytes": 84953743,
+      "probed_duration_sec": 6.139467
+    },
+    {
+      "filename": "0031_e06.mp4",
+      "source": "0031",
+      "source_file": "DJI_20261228200154_0031_D.MP4",
+      "requested_start_sec": 377.8,
+      "requested_end_sec": 382.5,
+      "bytes": 71143451,
+      "probed_duration_sec": 5.138467
+    }
+  ]
+}

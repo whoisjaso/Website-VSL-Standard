@@ -1,0 +1,4988 @@
+{
+ "model": "faster-whisper medium.en int8",
+ "duration": 540.9935,
+ "segments": [
+  {
+   "start": 20.26,
+   "end": 24.4,
+   "text": "It's money, all right, let's go.",
+   "no_speech_prob": 0.1245771199464798
+  },
+  {
+   "start": 61.160000000000004,
+   "end": 68.98,
+   "text": "Let's go. All right, get my switches. Get in the camera. Don't want to hide from the work,",
+   "no_speech_prob": 0.16530436277389526
+  },
+  {
+   "start": 69.08,
+   "end": 71.44,
+   "text": "let's go. Get in the camera.",
+   "no_speech_prob": 0.16530436277389526
+  },
+  {
+   "start": 71.44,
+   "end": 73.54,
+   "text": "Come on.",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 83.08000000000001,
+   "end": 84.4,
+   "text": "All right.",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 85.8,
+   "end": 86.74,
+   "text": "Was that a little 25?",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 88.98,
+   "end": 91.22,
+   "text": "You do a 25. I believe me.",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 94.44,
+   "end": 95.02,
+   "text": "I'll do it first.",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 97.36,
+   "end": 97.62,
+   "text": "Oh,",
+   "no_speech_prob": 0.04923603683710098
+  },
+  {
+   "start": 97.62,
+   "end": 98.1,
+   "text": "So calm.",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 99.24,
+   "end": 100.56,
+   "text": "Man, she got strong on bond.",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 110.68,
+   "end": 112.96,
+   "text": "Haha, you doin' back to back.",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 113.7,
+   "end": 113.88,
+   "text": "That's",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 113.88,
+   "end": 117.22,
+   "text": "I said you both do it back to back, just like that.",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 121.88,
+   "end": 122.22,
+   "text": "Money!",
+   "no_speech_prob": 0.30906352400779724
+  },
+  {
+   "start": 127.62,
+   "end": 128.46,
+   "text": "Chicken!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 130.64,
+   "end": 131.32,
+   "text": "Chicken!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 133.86,
+   "end": 134.34,
+   "text": "Chicken!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 136.92,
+   "end": 137.4,
+   "text": "Chicken!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 139.22,
+   "end": 139.54,
+   "text": "Easy!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 140.8,
+   "end": 141.64,
+   "text": "It's money.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 142.02,
+   "end": 142.38,
+   "text": "Easy!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 142.74,
+   "end": 143.18,
+   "text": "Let's go.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 146.4,
+   "end": 147.88,
+   "text": "Easy six.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 148.76,
+   "end": 149.68,
+   "text": "Let's go.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 150.3,
+   "end": 150.66,
+   "text": "Ahhh!",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 150.8,
+   "end": 154.98,
+   "text": "Come on.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 156.12,
+   "end": 156.72,
+   "text": "Come on.",
+   "no_speech_prob": 0.17142917215824127
+  },
+  {
+   "start": 156.72,
+   "end": 159.92,
+   "text": "I know your body telling you no. I got your back",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 160.66,
+   "end": 162.78,
+   "text": "Come on. I",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 162.78,
+   "end": 163.48,
+   "text": "Got you",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 167.1,
+   "end": 167.6,
+   "text": "Good",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 169.92000000000002,
+   "end": 170.96,
+   "text": "Good",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 173.62,
+   "end": 174.66,
+   "text": "Good",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 176.20000000000002,
+   "end": 177.24,
+   "text": "Good",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 179.52,
+   "end": 183.68,
+   "text": "Good come on push push",
+   "no_speech_prob": 0.3427829444408417
+  },
+  {
+   "start": 187.04,
+   "end": 187.48,
+   "text": "Good",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 192.36,
+   "end": 192.8,
+   "text": "Good",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 194.34,
+   "end": 195.22,
+   "text": "All right",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 195.22,
+   "end": 200.18,
+   "text": "Little break. Give me give my my splits first. I",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 200.18,
+   "end": 201.42,
+   "text": "like to do",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 202.12,
+   "end": 207.4,
+   "text": "Go up finish. Come on. Come on finish finish",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 210.78,
+   "end": 213.7,
+   "text": "All right, you're gonna be this bad for you so I guess I wanna get someone",
+   "no_speech_prob": 0.13080242276191711
+  },
+  {
+   "start": 216.26,
+   "end": 216.98,
+   "text": "Oh",
+   "no_speech_prob": 0.1754964143037796
+  },
+  {
+   "start": 222.08,
+   "end": 224.32,
+   "text": "You need a cup",
+   "no_speech_prob": 0.1754964143037796
+  },
+  {
+   "start": 228.9,
+   "end": 233.56,
+   "text": "He's done y'all we how long you can't be doing yeah",
+   "no_speech_prob": 0.1754964143037796
+  },
+  {
+   "start": 234.3,
+   "end": 239.76,
+   "text": "That was only one half. I was the first half. Yeah first out, bro",
+   "no_speech_prob": 0.1754964143037796
+  },
+  {
+   "start": 254.57999999999998,
+   "end": 259.0,
+   "text": "All right, y'all, hey, some good news coming, man.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 260.38,
+   "end": 263.86,
+   "text": "I might go to the elevator, man.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 264.0,
+   "end": 266.58,
+   "text": "We're going up, D2 or D1, man.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 266.82,
+   "end": 268.04,
+   "text": "Yeah. Oh, yeah, yeah, yeah, yeah.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 268.08,
+   "end": 269.36,
+   "text": "Come on, we got some good news coming, man.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 269.36,
+   "end": 270.18,
+   "text": "Oh, yeah, yeah, yeah.",
+   "no_speech_prob": 0.26155585050582886
+  },
+  {
+   "start": 270.18,
+   "end": 273.44,
+   "text": "J-Word 4, stay tuned, man. Stay down.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 274.16,
+   "end": 278.32,
+   "text": "Portal open, man. It's like doomsday, but worse.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 279.46,
+   "end": 283.04,
+   "text": "All right. Second.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 283.52,
+   "end": 285.14,
+   "text": "Second half. Come on.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 285.68,
+   "end": 289.24,
+   "text": "We're going to do a little bit more speed.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 289.66,
+   "end": 290.26,
+   "text": "A little bit more speed.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 293.74,
+   "end": 295.26,
+   "text": "You got a little jump rope.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 295.68,
+   "end": 296.86,
+   "text": "Actually, that's too small for you.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 297.2,
+   "end": 298.06,
+   "text": "I think the yellow one is the biggest.",
+   "no_speech_prob": 0.1353374719619751
+  },
+  {
+   "start": 299.48,
+   "end": 301.4,
+   "text": "I hate that you get up.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 303.36,
+   "end": 303.88,
+   "text": "Yeah.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 305.02,
+   "end": 305.32,
+   "text": "All right.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 308.86,
+   "end": 309.9,
+   "text": "I need 20.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 310.38,
+   "end": 311.62,
+   "text": "I need 20, one leg.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 311.88,
+   "end": 312.62,
+   "text": "All right, let me show you.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 316.5,
+   "end": 317.58,
+   "text": "So, I need 20 right here.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 318.78,
+   "end": 319.26,
+   "text": "Right here.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 319.76,
+   "end": 320.76,
+   "text": "One, two.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 322.88,
+   "end": 323.12,
+   "text": "Ah!",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 323.94,
+   "end": 324.64,
+   "text": "Hold on.",
+   "no_speech_prob": 0.16049477458000183
+  },
+  {
+   "start": 328.38000000000005,
+   "end": 330.4,
+   "text": "I think it's bigger with the jump rope.",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 330.6,
+   "end": 332.08,
+   "text": "Hold on. One more time.",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 339.82000000000005,
+   "end": 341.34,
+   "text": "Oh, no, I can't do all that, bro.",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 341.64,
+   "end": 343.56,
+   "text": "We're going to work you. We're going to teach you.",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 346.9200000000001,
+   "end": 348.36,
+   "text": "Jump rope? Yeah.",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 348.74,
+   "end": 351.76,
+   "text": "All right, so I want 20 regular,",
+   "no_speech_prob": 0.23852881789207458
+  },
+  {
+   "start": 352.3,
+   "end": 354.56,
+   "text": "20 left, 20 right, 20 cross.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 358.68,
+   "end": 359.26,
+   "text": "Let's go.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 362.54,
+   "end": 362.98,
+   "text": "Good.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 363.96,
+   "end": 364.4,
+   "text": "Beautiful.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 365.06,
+   "end": 366.0,
+   "text": "This is small jump ropes.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 366.14,
+   "end": 367.04,
+   "text": "These are harder than you think.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 371.26,
+   "end": 373.22,
+   "text": "I'm telling you, y'all, this is a small jump rope.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 375.52,
+   "end": 375.78,
+   "text": "Good.",
+   "no_speech_prob": 0.10500305145978928
+  },
+  {
+   "start": 375.78,
+   "end": 375.88,
+   "text": "Go up.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 378.12,
+   "end": 379.0,
+   "text": "Go up.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 381.92,
+   "end": 383.66,
+   "text": "Yes sir, yes sir, yes sir.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 384.32,
+   "end": 385.24,
+   "text": "Come on man.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 387.68,
+   "end": 389.74,
+   "text": "It's called the New Year's Revolution right here man.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 390.16,
+   "end": 391.16,
+   "text": "It's the real New Year's Revolution.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 391.54,
+   "end": 393.0,
+   "text": "You got to start before New Year's.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 393.44,
+   "end": 394.74,
+   "text": "That's how you really reach your goals.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 396.18,
+   "end": 397.4,
+   "text": "All right, hold on let me tell you a cross.",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 398.34000000000003,
+   "end": 403.32,
+   "text": "Cross is easy, it's just you got to \u2013 so I'm about to cross,",
+   "no_speech_prob": 0.4437669813632965
+  },
+  {
+   "start": 403.32,
+   "end": 410.8,
+   "text": "you gotta go you gotta get rhythm so rhythm ah rhythm I'm chillin I'm chillin",
+   "no_speech_prob": 0.3177349865436554
+  },
+  {
+   "start": 411.44,
+   "end": 415.54,
+   "text": "cross cross cross cross",
+   "no_speech_prob": 0.3177349865436554
+  },
+  {
+   "start": 415.54,
+   "end": 417.18,
+   "text": "go faster",
+   "no_speech_prob": 0.1421027034521103
+  },
+  {
+   "start": 419.08,
+   "end": 434.26,
+   "text": "Yes, sir, ah yo was that it",
+   "no_speech_prob": 0.1421027034521103
+  },
+  {
+   "start": 435.98,
+   "end": 444.16,
+   "text": "Good there you go. Oh, yeah. Oh, yeah. There's the money go get training man. Let's go",
+   "no_speech_prob": 0.1421027034521103
+  },
+  {
+   "start": 450.91999999999996,
+   "end": 452.9,
+   "text": "But you're killing it. You're killing it.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 453.42,
+   "end": 455.52,
+   "text": "You're killing it. Come on.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 455.82,
+   "end": 457.52,
+   "text": "A fast runner right here, y'all.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 458.58,
+   "end": 460.2,
+   "text": "A fast runner right here, y'all.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 461.96,
+   "end": 463.2,
+   "text": "We're going to stretch at the end, so.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 464.18,
+   "end": 466.0,
+   "text": "We're going to stretch for, like, 20 minutes.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 466.4,
+   "end": 467.06,
+   "text": "You're going to be all right.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 467.34,
+   "end": 468.34,
+   "text": "You're going to feel a lot better, too.",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 469.1,
+   "end": 471.12,
+   "text": "You're going to be like, damn, I worked out today?",
+   "no_speech_prob": 0.27156391739845276
+  },
+  {
+   "start": 475.38,
+   "end": 475.98,
+   "text": "All right.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 476.9,
+   "end": 477.22,
+   "text": "All right.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 477.22,
+   "end": 477.48,
+   "text": "Take a break.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 478.42,
+   "end": 479.5,
+   "text": "Now we got some more to show you.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 479.52,
+   "end": 480.02,
+   "text": "He said, no.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 480.6,
+   "end": 481.58,
+   "text": "Yeah, I got some other shit.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 482.7,
+   "end": 483.7,
+   "text": "Oh, we got a truck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 484.72,
+   "end": 485.0,
+   "text": "All right.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 485.46,
+   "end": 486.64,
+   "text": "We got a truck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 488.02,
+   "end": 488.6,
+   "text": "All right.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 496.04,
+   "end": 496.4,
+   "text": "Fuck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 499.36,
+   "end": 499.72,
+   "text": "Fuck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 501.06,
+   "end": 501.08,
+   "text": "Fuck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 501.08,
+   "end": 501.1,
+   "text": "Fuck.",
+   "no_speech_prob": 0.3324529826641083
+  },
+  {
+   "start": 502.32,
+   "end": 505.54,
+   "text": "They treat me like Big King on me, ahh.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 506.2,
+   "end": 506.82,
+   "text": "All right.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 510.42,
+   "end": 512.78,
+   "text": "We're going to work a little balance today, y'all.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 513.48,
+   "end": 516.8,
+   "text": "Hardest thing, even Coach Money struggled with this.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 517.26,
+   "end": 518.42,
+   "text": "So we're going to do a pistol squat.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 519.22,
+   "end": 519.66,
+   "text": "One leg.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 521.62,
+   "end": 523.54,
+   "text": "It's all about your foot balance, y'all.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 523.9,
+   "end": 526.36,
+   "text": "The best thing to do, you're going to turn your foot in",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 526.36,
+   "end": 528.66,
+   "text": "so your hips get a little more power.",
+   "no_speech_prob": 0.06785385310649872
+  },
+  {
+   "start": 530.72,
+   "end": 533.0,
+   "text": "That's one I need",
+   "no_speech_prob": 0.00031505670631304383
+  }
+ ],
+ "words": [
+  {
+   "start": 20.26,
+   "end": 21.66,
+   "word": " It's",
+   "p": 0.8031542897224426
+  },
+  {
+   "start": 21.66,
+   "end": 22.02,
+   "word": " money,",
+   "p": 0.9390983581542969
+  },
+  {
+   "start": 22.02,
+   "end": 23.34,
+   "word": " all",
+   "p": 0.028479870408773422
+  },
+  {
+   "start": 23.34,
+   "end": 23.9,
+   "word": " right,",
+   "p": 0.8129540681838989
+  },
+  {
+   "start": 23.9,
+   "end": 24.4,
+   "word": " let's",
+   "p": 0.9502021670341492
+  },
+  {
+   "start": 24.4,
+   "end": 24.4,
+   "word": " go.",
+   "p": 0.9981149435043335
+  },
+  {
+   "start": 61.160000000000004,
+   "end": 61.56,
+   "word": " Let's",
+   "p": 0.6368167400360107
+  },
+  {
+   "start": 61.56,
+   "end": 61.78,
+   "word": " go.",
+   "p": 0.9940890073776245
+  },
+  {
+   "start": 63.58,
+   "end": 63.6,
+   "word": " All",
+   "p": 0.47581833600997925
+  },
+  {
+   "start": 63.6,
+   "end": 63.88,
+   "word": " right,",
+   "p": 0.9944207072257996
+  },
+  {
+   "start": 64.02,
+   "end": 64.12,
+   "word": " get",
+   "p": 0.6080145239830017
+  },
+  {
+   "start": 64.12,
+   "end": 64.24,
+   "word": " my",
+   "p": 0.9363715648651123
+  },
+  {
+   "start": 64.24,
+   "end": 64.5,
+   "word": " switches.",
+   "p": 0.31880664825439453
+  },
+  {
+   "start": 66.16,
+   "end": 66.54,
+   "word": " Get",
+   "p": 0.24034301936626434
+  },
+  {
+   "start": 66.54,
+   "end": 66.62,
+   "word": " in",
+   "p": 0.9166234731674194
+  },
+  {
+   "start": 66.62,
+   "end": 66.74,
+   "word": " the",
+   "p": 0.9966180920600891
+  },
+  {
+   "start": 66.74,
+   "end": 67.06,
+   "word": " camera.",
+   "p": 0.9976242184638977
+  },
+  {
+   "start": 68.1,
+   "end": 68.38,
+   "word": " Don't",
+   "p": 0.769250363111496
+  },
+  {
+   "start": 68.38,
+   "end": 68.48,
+   "word": " want",
+   "p": 0.6590060591697693
+  },
+  {
+   "start": 68.48,
+   "end": 68.56,
+   "word": " to",
+   "p": 0.667053759098053
+  },
+  {
+   "start": 68.56,
+   "end": 68.66,
+   "word": " hide",
+   "p": 0.5012032389640808
+  },
+  {
+   "start": 68.66,
+   "end": 68.76,
+   "word": " from",
+   "p": 0.9872769713401794
+  },
+  {
+   "start": 68.76,
+   "end": 68.86,
+   "word": " the",
+   "p": 0.9532521963119507
+  },
+  {
+   "start": 68.86,
+   "end": 68.98,
+   "word": " work,",
+   "p": 0.9520137310028076
+  },
+  {
+   "start": 69.08,
+   "end": 69.2,
+   "word": " let's",
+   "p": 0.9630399346351624
+  },
+  {
+   "start": 69.2,
+   "end": 69.48,
+   "word": " go.",
+   "p": 0.9988486766815186
+  },
+  {
+   "start": 69.86,
+   "end": 70.2,
+   "word": " Get",
+   "p": 0.39619818329811096
+  },
+  {
+   "start": 70.2,
+   "end": 71.1,
+   "word": " in",
+   "p": 0.9682753682136536
+  },
+  {
+   "start": 71.1,
+   "end": 71.24,
+   "word": " the",
+   "p": 0.9941971302032471
+  },
+  {
+   "start": 71.24,
+   "end": 71.44,
+   "word": " camera.",
+   "p": 0.997835099697113
+  },
+  {
+   "start": 71.44,
+   "end": 71.76,
+   "word": " Come",
+   "p": 0.37095019221305847
+  },
+  {
+   "start": 71.76,
+   "end": 73.54,
+   "word": " on.",
+   "p": 0.9810654520988464
+  },
+  {
+   "start": 83.08000000000001,
+   "end": 83.74000000000001,
+   "word": " All",
+   "p": 0.4809630811214447
+  },
+  {
+   "start": 83.74000000000001,
+   "end": 84.4,
+   "word": " right.",
+   "p": 0.9982352256774902
+  },
+  {
+   "start": 85.8,
+   "end": 85.9,
+   "word": " Was",
+   "p": 0.2207055687904358
+  },
+  {
+   "start": 85.9,
+   "end": 86.02,
+   "word": " that",
+   "p": 0.9224228858947754
+  },
+  {
+   "start": 86.02,
+   "end": 86.12,
+   "word": " a",
+   "p": 0.961063027381897
+  },
+  {
+   "start": 86.12,
+   "end": 86.26,
+   "word": " little",
+   "p": 0.9861178994178772
+  },
+  {
+   "start": 86.26,
+   "end": 86.74,
+   "word": " 25?",
+   "p": 0.9386401176452637
+  },
+  {
+   "start": 88.98,
+   "end": 89.64,
+   "word": " You",
+   "p": 0.9887222051620483
+  },
+  {
+   "start": 89.64,
+   "end": 89.76,
+   "word": " do",
+   "p": 0.7118848562240601
+  },
+  {
+   "start": 89.76,
+   "end": 89.88,
+   "word": " a",
+   "p": 0.7981625199317932
+  },
+  {
+   "start": 89.88,
+   "end": 90.16,
+   "word": " 25.",
+   "p": 0.9967756867408752
+  },
+  {
+   "start": 90.5,
+   "end": 90.6,
+   "word": " I",
+   "p": 0.9952353835105896
+  },
+  {
+   "start": 90.6,
+   "end": 90.82,
+   "word": " believe",
+   "p": 0.8169150352478027
+  },
+  {
+   "start": 90.82,
+   "end": 91.22,
+   "word": " me.",
+   "p": 0.8933002352714539
+  },
+  {
+   "start": 94.23,
+   "end": 94.56,
+   "word": " I'll",
+   "p": 0.9916058778762817
+  },
+  {
+   "start": 94.56,
+   "end": 94.66,
+   "word": " do",
+   "p": 0.9993591904640198
+  },
+  {
+   "start": 94.66,
+   "end": 94.78,
+   "word": " it",
+   "p": 0.9415773749351501
+  },
+  {
+   "start": 94.78,
+   "end": 95.02,
+   "word": " first.",
+   "p": 0.9975232481956482
+  },
+  {
+   "start": 97.36,
+   "end": 97.62,
+   "word": " Oh,",
+   "p": 0.3392776846885681
+  },
+  {
+   "start": 97.62,
+   "end": 97.7,
+   "word": " So",
+   "p": 0.043550748378038406
+  },
+  {
+   "start": 97.7,
+   "end": 98.1,
+   "word": " calm.",
+   "p": 0.6339512467384338
+  },
+  {
+   "start": 99.24,
+   "end": 99.44,
+   "word": " Man,",
+   "p": 0.41656965017318726
+  },
+  {
+   "start": 99.48,
+   "end": 99.58,
+   "word": " she",
+   "p": 0.6014847159385681
+  },
+  {
+   "start": 99.58,
+   "end": 99.72,
+   "word": " got",
+   "p": 0.8530780076980591
+  },
+  {
+   "start": 99.72,
+   "end": 100.06,
+   "word": " strong",
+   "p": 0.8991445899009705
+  },
+  {
+   "start": 100.06,
+   "end": 100.26,
+   "word": " on",
+   "p": 0.28868740797042847
+  },
+  {
+   "start": 100.26,
+   "end": 100.56,
+   "word": " bond.",
+   "p": 0.1440109759569168
+  },
+  {
+   "start": 110.68,
+   "end": 111.04,
+   "word": " Haha,",
+   "p": 0.4662723820656538
+  },
+  {
+   "start": 111.2,
+   "end": 111.36,
+   "word": " you",
+   "p": 0.9783057570457458
+  },
+  {
+   "start": 111.36,
+   "end": 112.38,
+   "word": " doin'",
+   "p": 0.38349534571170807
+  },
+  {
+   "start": 112.48,
+   "end": 112.54,
+   "word": " back",
+   "p": 0.7593144774436951
+  },
+  {
+   "start": 112.54,
+   "end": 112.7,
+   "word": " to",
+   "p": 0.7136962413787842
+  },
+  {
+   "start": 112.7,
+   "end": 112.96,
+   "word": " back.",
+   "p": 0.9994563460350037
+  },
+  {
+   "start": 113.7,
+   "end": 113.88,
+   "word": " That's",
+   "p": 0.8702756464481354
+  },
+  {
+   "start": 113.88,
+   "end": 114.0,
+   "word": " I",
+   "p": 5.88256580158486e-06
+  },
+  {
+   "start": 114.0,
+   "end": 114.36,
+   "word": " said",
+   "p": 0.39752739667892456
+  },
+  {
+   "start": 114.36,
+   "end": 115.72,
+   "word": " you",
+   "p": 0.7325400114059448
+  },
+  {
+   "start": 115.72,
+   "end": 115.82,
+   "word": " both",
+   "p": 0.7308884263038635
+  },
+  {
+   "start": 115.82,
+   "end": 115.96,
+   "word": " do",
+   "p": 0.4879668056964874
+  },
+  {
+   "start": 115.96,
+   "end": 116.08,
+   "word": " it",
+   "p": 0.7868740558624268
+  },
+  {
+   "start": 116.08,
+   "end": 116.16,
+   "word": " back",
+   "p": 0.9869106411933899
+  },
+  {
+   "start": 116.16,
+   "end": 116.26,
+   "word": " to",
+   "p": 0.9136323928833008
+  },
+  {
+   "start": 116.26,
+   "end": 116.44,
+   "word": " back,",
+   "p": 0.9994149208068848
+  },
+  {
+   "start": 116.6,
+   "end": 116.72,
+   "word": " just",
+   "p": 0.8761959671974182
+  },
+  {
+   "start": 116.72,
+   "end": 116.86,
+   "word": " like",
+   "p": 0.9851377010345459
+  },
+  {
+   "start": 116.86,
+   "end": 117.22,
+   "word": " that.",
+   "p": 0.9701414108276367
+  },
+  {
+   "start": 121.88,
+   "end": 122.22,
+   "word": " Money!",
+   "p": 0.22878757119178772
+  },
+  {
+   "start": 127.62,
+   "end": 128.46,
+   "word": " Chicken!",
+   "p": 0.19460107386112213
+  },
+  {
+   "start": 130.64,
+   "end": 131.32,
+   "word": " Chicken!",
+   "p": 0.5233703255653381
+  },
+  {
+   "start": 133.86,
+   "end": 134.34,
+   "word": " Chicken!",
+   "p": 0.7003920674324036
+  },
+  {
+   "start": 136.92,
+   "end": 137.4,
+   "word": " Chicken!",
+   "p": 0.6618137359619141
+  },
+  {
+   "start": 139.22,
+   "end": 139.54,
+   "word": " Easy!",
+   "p": 0.8051126599311829
+  },
+  {
+   "start": 140.8,
+   "end": 141.42,
+   "word": " It's",
+   "p": 0.7108468860387802
+  },
+  {
+   "start": 141.42,
+   "end": 141.64,
+   "word": " money.",
+   "p": 0.8924947381019592
+  },
+  {
+   "start": 142.02,
+   "end": 142.38,
+   "word": " Easy!",
+   "p": 0.947748064994812
+  },
+  {
+   "start": 142.74,
+   "end": 142.92,
+   "word": " Let's",
+   "p": 0.771490752696991
+  },
+  {
+   "start": 142.92,
+   "end": 143.18,
+   "word": " go.",
+   "p": 0.9767093658447266
+  },
+  {
+   "start": 146.4,
+   "end": 147.5,
+   "word": " Easy",
+   "p": 0.9126213192939758
+  },
+  {
+   "start": 147.5,
+   "end": 147.88,
+   "word": " six.",
+   "p": 0.26886218786239624
+  },
+  {
+   "start": 148.76,
+   "end": 149.52,
+   "word": " Let's",
+   "p": 0.6548119485378265
+  },
+  {
+   "start": 149.52,
+   "end": 149.68,
+   "word": " go.",
+   "p": 0.9899728298187256
+  },
+  {
+   "start": 150.3,
+   "end": 150.66,
+   "word": " Ahhh!",
+   "p": 0.18420840799808502
+  },
+  {
+   "start": 150.8,
+   "end": 151.46,
+   "word": " Come",
+   "p": 0.7088688015937805
+  },
+  {
+   "start": 151.46,
+   "end": 154.98,
+   "word": " on.",
+   "p": 0.9898166656494141
+  },
+  {
+   "start": 156.12,
+   "end": 156.48,
+   "word": " Come",
+   "p": 0.9557119607925415
+  },
+  {
+   "start": 156.48,
+   "end": 156.72,
+   "word": " on.",
+   "p": 0.9965673685073853
+  },
+  {
+   "start": 156.72,
+   "end": 157.38,
+   "word": " I",
+   "p": 0.7983225584030151
+  },
+  {
+   "start": 157.38,
+   "end": 157.5,
+   "word": " know",
+   "p": 0.9148706197738647
+  },
+  {
+   "start": 157.5,
+   "end": 157.66,
+   "word": " your",
+   "p": 0.8604532480239868
+  },
+  {
+   "start": 157.66,
+   "end": 157.86,
+   "word": " body",
+   "p": 0.9911974668502808
+  },
+  {
+   "start": 157.86,
+   "end": 158.06,
+   "word": " telling",
+   "p": 0.7539622187614441
+  },
+  {
+   "start": 158.06,
+   "end": 158.22,
+   "word": " you",
+   "p": 0.9521570205688477
+  },
+  {
+   "start": 158.22,
+   "end": 158.48,
+   "word": " no.",
+   "p": 0.8679712414741516
+  },
+  {
+   "start": 159.2,
+   "end": 159.32,
+   "word": " I",
+   "p": 0.9750544428825378
+  },
+  {
+   "start": 159.32,
+   "end": 159.46,
+   "word": " got",
+   "p": 0.9867889285087585
+  },
+  {
+   "start": 159.46,
+   "end": 159.58,
+   "word": " your",
+   "p": 0.9198530316352844
+  },
+  {
+   "start": 159.58,
+   "end": 159.92,
+   "word": " back",
+   "p": 0.9994764924049377
+  },
+  {
+   "start": 160.64,
+   "end": 161.16,
+   "word": " Come",
+   "p": 0.10292007774114609
+  },
+  {
+   "start": 161.16,
+   "end": 161.86,
+   "word": " on.",
+   "p": 0.9961066842079163
+  },
+  {
+   "start": 161.88,
+   "end": 162.78,
+   "word": " I",
+   "p": 0.8712227940559387
+  },
+  {
+   "start": 162.78,
+   "end": 162.96,
+   "word": " Got",
+   "p": 0.055727891623973846
+  },
+  {
+   "start": 162.96,
+   "end": 163.48,
+   "word": " you",
+   "p": 0.5390482544898987
+  },
+  {
+   "start": 167.07999999999998,
+   "end": 167.6,
+   "word": " Good",
+   "p": 0.674622654914856
+  },
+  {
+   "start": 169.92000000000002,
+   "end": 170.96,
+   "word": " Good",
+   "p": 0.7645620107650757
+  },
+  {
+   "start": 173.62,
+   "end": 174.66,
+   "word": " Good",
+   "p": 0.9145383238792419
+  },
+  {
+   "start": 176.20000000000002,
+   "end": 177.24,
+   "word": " Good",
+   "p": 0.9409640431404114
+  },
+  {
+   "start": 179.52,
+   "end": 180.56,
+   "word": " Good",
+   "p": 0.8448827266693115
+  },
+  {
+   "start": 180.56,
+   "end": 181.6,
+   "word": " come",
+   "p": 0.16178646683692932
+  },
+  {
+   "start": 181.6,
+   "end": 182.12,
+   "word": " on",
+   "p": 0.9965673685073853
+  },
+  {
+   "start": 182.12,
+   "end": 182.68,
+   "word": " push",
+   "p": 0.7067264318466187
+  },
+  {
+   "start": 182.68,
+   "end": 183.68,
+   "word": " push",
+   "p": 0.91341233253479
+  },
+  {
+   "start": 187.04,
+   "end": 187.48,
+   "word": " Good",
+   "p": 0.6566911339759827
+  },
+  {
+   "start": 192.36,
+   "end": 192.8,
+   "word": " Good",
+   "p": 0.1294352263212204
+  },
+  {
+   "start": 194.34,
+   "end": 194.78,
+   "word": " All",
+   "p": 0.4454130232334137
+  },
+  {
+   "start": 194.78,
+   "end": 195.22,
+   "word": " right",
+   "p": 0.9820234179496765
+  },
+  {
+   "start": 195.22,
+   "end": 196.02,
+   "word": " Little",
+   "p": 0.11757316440343857
+  },
+  {
+   "start": 196.02,
+   "end": 196.36,
+   "word": " break.",
+   "p": 0.9889784455299377
+  },
+  {
+   "start": 196.5,
+   "end": 196.64,
+   "word": " Give",
+   "p": 0.8589572310447693
+  },
+  {
+   "start": 196.64,
+   "end": 196.76,
+   "word": " me",
+   "p": 0.9951438903808594
+  },
+  {
+   "start": 196.76,
+   "end": 197.06,
+   "word": " give",
+   "p": 0.6842395067214966
+  },
+  {
+   "start": 197.06,
+   "end": 197.28,
+   "word": " my",
+   "p": 0.8739649057388306
+  },
+  {
+   "start": 197.28,
+   "end": 197.72,
+   "word": " my",
+   "p": 0.3635757565498352
+  },
+  {
+   "start": 197.72,
+   "end": 197.88,
+   "word": " splits",
+   "p": 0.5735655426979065
+  },
+  {
+   "start": 197.88,
+   "end": 198.28,
+   "word": " first.",
+   "p": 0.9370576739311218
+  },
+  {
+   "start": 199.74,
+   "end": 200.18,
+   "word": " I",
+   "p": 0.9987204074859619
+  },
+  {
+   "start": 200.18,
+   "end": 200.34,
+   "word": " like",
+   "p": 0.7849945425987244
+  },
+  {
+   "start": 200.34,
+   "end": 200.48,
+   "word": " to",
+   "p": 0.999671220779419
+  },
+  {
+   "start": 200.48,
+   "end": 201.42,
+   "word": " do",
+   "p": 0.9991956353187561
+  },
+  {
+   "start": 202.12,
+   "end": 202.56,
+   "word": " Go",
+   "p": 0.10842583328485489
+  },
+  {
+   "start": 202.56,
+   "end": 202.7,
+   "word": " up",
+   "p": 0.8159398436546326
+  },
+  {
+   "start": 202.7,
+   "end": 202.92,
+   "word": " finish.",
+   "p": 0.8741743564605713
+  },
+  {
+   "start": 203.1,
+   "end": 203.54,
+   "word": " Come",
+   "p": 0.9973909258842468
+  },
+  {
+   "start": 203.54,
+   "end": 204.0,
+   "word": " on.",
+   "p": 0.9992976188659668
+  },
+  {
+   "start": 204.02,
+   "end": 204.46,
+   "word": " Come",
+   "p": 0.9979378581047058
+  },
+  {
+   "start": 204.46,
+   "end": 205.46,
+   "word": " on",
+   "p": 0.9995600581169128
+  },
+  {
+   "start": 205.46,
+   "end": 206.08,
+   "word": " finish",
+   "p": 0.9085099101066589
+  },
+  {
+   "start": 206.08,
+   "end": 207.4,
+   "word": " finish",
+   "p": 0.9804239273071289
+  },
+  {
+   "start": 210.78,
+   "end": 211.22,
+   "word": " All",
+   "p": 0.1522274762392044
+  },
+  {
+   "start": 211.22,
+   "end": 211.66,
+   "word": " right,",
+   "p": 0.9866596460342407
+  },
+  {
+   "start": 211.7,
+   "end": 211.78,
+   "word": " you're",
+   "p": 0.27030544728040695
+  },
+  {
+   "start": 211.78,
+   "end": 211.96,
+   "word": " gonna",
+   "p": 0.8818719983100891
+  },
+  {
+   "start": 211.96,
+   "end": 212.12,
+   "word": " be",
+   "p": 0.7791224718093872
+  },
+  {
+   "start": 212.12,
+   "end": 212.28,
+   "word": " this",
+   "p": 0.4244306683540344
+  },
+  {
+   "start": 212.28,
+   "end": 212.5,
+   "word": " bad",
+   "p": 0.8032814264297485
+  },
+  {
+   "start": 212.5,
+   "end": 212.64,
+   "word": " for",
+   "p": 0.07785994559526443
+  },
+  {
+   "start": 212.64,
+   "end": 212.76,
+   "word": " you",
+   "p": 0.46069639921188354
+  },
+  {
+   "start": 212.76,
+   "end": 212.88,
+   "word": " so",
+   "p": 0.42930370569229126
+  },
+  {
+   "start": 212.88,
+   "end": 213.02,
+   "word": " I",
+   "p": 0.8545531034469604
+  },
+  {
+   "start": 213.02,
+   "end": 213.12,
+   "word": " guess",
+   "p": 0.6952803134918213
+  },
+  {
+   "start": 213.12,
+   "end": 213.26,
+   "word": " I",
+   "p": 0.8647473454475403
+  },
+  {
+   "start": 213.26,
+   "end": 213.36,
+   "word": " wanna",
+   "p": 0.20758061110973358
+  },
+  {
+   "start": 213.36,
+   "end": 213.44,
+   "word": " get",
+   "p": 0.8594972491264343
+  },
+  {
+   "start": 213.44,
+   "end": 213.7,
+   "word": " someone",
+   "p": 0.541907012462616
+  },
+  {
+   "start": 216.26,
+   "end": 216.98,
+   "word": " Oh",
+   "p": 0.1490030437707901
+  },
+  {
+   "start": 222.08,
+   "end": 222.8,
+   "word": " You",
+   "p": 0.6419016718864441
+  },
+  {
+   "start": 222.8,
+   "end": 223.52,
+   "word": " need",
+   "p": 0.8469257354736328
+  },
+  {
+   "start": 223.52,
+   "end": 223.62,
+   "word": " a",
+   "p": 0.9973264932632446
+  },
+  {
+   "start": 223.62,
+   "end": 224.32,
+   "word": " cup",
+   "p": 0.8831070065498352
+  },
+  {
+   "start": 228.9,
+   "end": 229.62,
+   "word": " He's",
+   "p": 0.7272776663303375
+  },
+  {
+   "start": 229.62,
+   "end": 229.76,
+   "word": " done",
+   "p": 0.9220253825187683
+  },
+  {
+   "start": 229.76,
+   "end": 230.02,
+   "word": " y",
+   "p": 0.4466667175292969
+  },
+  {
+   "start": 230.02,
+   "end": 230.58,
+   "word": "'all",
+   "p": 0.9952379465103149
+  },
+  {
+   "start": 230.58,
+   "end": 230.92,
+   "word": " we",
+   "p": 0.3845943808555603
+  },
+  {
+   "start": 230.92,
+   "end": 231.42,
+   "word": " how",
+   "p": 0.3580459654331207
+  },
+  {
+   "start": 231.42,
+   "end": 231.74,
+   "word": " long",
+   "p": 0.9983097314834595
+  },
+  {
+   "start": 231.74,
+   "end": 232.5,
+   "word": " you",
+   "p": 0.9659279584884644
+  },
+  {
+   "start": 232.5,
+   "end": 232.68,
+   "word": " can't",
+   "p": 0.9948643147945404
+  },
+  {
+   "start": 232.68,
+   "end": 232.78,
+   "word": " be",
+   "p": 0.9982616305351257
+  },
+  {
+   "start": 232.78,
+   "end": 232.96,
+   "word": " doing",
+   "p": 0.7965081334114075
+  },
+  {
+   "start": 232.96,
+   "end": 233.56,
+   "word": " yeah",
+   "p": 0.4155665636062622
+  },
+  {
+   "start": 234.3,
+   "end": 235.02,
+   "word": " That",
+   "p": 0.7424328923225403
+  },
+  {
+   "start": 235.02,
+   "end": 235.12,
+   "word": " was",
+   "p": 0.9961000680923462
+  },
+  {
+   "start": 235.12,
+   "end": 235.28,
+   "word": " only",
+   "p": 0.9771959781646729
+  },
+  {
+   "start": 235.28,
+   "end": 235.46,
+   "word": " one",
+   "p": 0.9750263690948486
+  },
+  {
+   "start": 235.46,
+   "end": 235.84,
+   "word": " half.",
+   "p": 0.9926660656929016
+  },
+  {
+   "start": 235.96,
+   "end": 236.68,
+   "word": " I",
+   "p": 0.5924792885780334
+  },
+  {
+   "start": 236.68,
+   "end": 236.76,
+   "word": " was",
+   "p": 0.9961477518081665
+  },
+  {
+   "start": 236.76,
+   "end": 236.86,
+   "word": " the",
+   "p": 0.9985698461532593
+  },
+  {
+   "start": 236.86,
+   "end": 237.06,
+   "word": " first",
+   "p": 0.9998694658279419
+  },
+  {
+   "start": 237.06,
+   "end": 237.6,
+   "word": " half.",
+   "p": 0.9949533343315125
+  },
+  {
+   "start": 237.96,
+   "end": 238.68,
+   "word": " Yeah",
+   "p": 0.950484573841095
+  },
+  {
+   "start": 238.68,
+   "end": 239.06,
+   "word": " first",
+   "p": 0.8212107419967651
+  },
+  {
+   "start": 239.06,
+   "end": 239.4,
+   "word": " out,",
+   "p": 0.23370832204818726
+  },
+  {
+   "start": 239.4,
+   "end": 239.76,
+   "word": " bro",
+   "p": 0.7820892333984375
+  },
+  {
+   "start": 254.57999999999998,
+   "end": 254.92,
+   "word": " All",
+   "p": 0.10074763000011444
+  },
+  {
+   "start": 254.92,
+   "end": 255.26,
+   "word": " right,",
+   "p": 0.981296718120575
+  },
+  {
+   "start": 255.28,
+   "end": 255.68,
+   "word": " y",
+   "p": 0.5196629166603088
+  },
+  {
+   "start": 255.68,
+   "end": 255.98,
+   "word": "'all,",
+   "p": 0.9961284399032593
+  },
+  {
+   "start": 256.0,
+   "end": 256.9,
+   "word": " hey,",
+   "p": 0.6569353342056274
+  },
+  {
+   "start": 257.14,
+   "end": 257.66,
+   "word": " some",
+   "p": 0.5803439617156982
+  },
+  {
+   "start": 257.66,
+   "end": 257.82,
+   "word": " good",
+   "p": 0.9966797828674316
+  },
+  {
+   "start": 257.82,
+   "end": 258.02,
+   "word": " news",
+   "p": 0.9968235492706299
+  },
+  {
+   "start": 258.02,
+   "end": 258.26,
+   "word": " coming,",
+   "p": 0.8426241874694824
+  },
+  {
+   "start": 258.58,
+   "end": 259.0,
+   "word": " man.",
+   "p": 0.9586726427078247
+  },
+  {
+   "start": 260.38,
+   "end": 260.38,
+   "word": " I",
+   "p": 0.6288288831710815
+  },
+  {
+   "start": 260.38,
+   "end": 260.5,
+   "word": " might",
+   "p": 0.9890122413635254
+  },
+  {
+   "start": 260.5,
+   "end": 260.62,
+   "word": " go",
+   "p": 0.9873510003089905
+  },
+  {
+   "start": 260.62,
+   "end": 261.96,
+   "word": " to",
+   "p": 0.5859314203262329
+  },
+  {
+   "start": 261.96,
+   "end": 262.4,
+   "word": " the",
+   "p": 0.9837018251419067
+  },
+  {
+   "start": 262.4,
+   "end": 263.5,
+   "word": " elevator,",
+   "p": 0.8860976696014404
+  },
+  {
+   "start": 263.78,
+   "end": 263.86,
+   "word": " man.",
+   "p": 0.9570229053497314
+  },
+  {
+   "start": 264.0,
+   "end": 264.08,
+   "word": " We're",
+   "p": 0.7840629518032074
+  },
+  {
+   "start": 264.08,
+   "end": 264.2,
+   "word": " going",
+   "p": 0.9809969663619995
+  },
+  {
+   "start": 264.2,
+   "end": 264.6,
+   "word": " up,",
+   "p": 0.9690389633178711
+  },
+  {
+   "start": 265.32,
+   "end": 265.62,
+   "word": " D2",
+   "p": 0.9151968657970428
+  },
+  {
+   "start": 265.62,
+   "end": 265.72,
+   "word": " or",
+   "p": 0.9563196897506714
+  },
+  {
+   "start": 265.72,
+   "end": 266.06,
+   "word": " D1,",
+   "p": 0.996566504240036
+  },
+  {
+   "start": 266.18,
+   "end": 266.58,
+   "word": " man.",
+   "p": 0.9965493679046631
+  },
+  {
+   "start": 266.82,
+   "end": 266.92,
+   "word": " Yeah.",
+   "p": 0.1538209617137909
+  },
+  {
+   "start": 266.92,
+   "end": 267.02,
+   "word": " Oh,",
+   "p": 0.25346964597702026
+  },
+  {
+   "start": 267.08,
+   "end": 267.22,
+   "word": " yeah,",
+   "p": 0.9219231009483337
+  },
+  {
+   "start": 267.36,
+   "end": 267.52,
+   "word": " yeah,",
+   "p": 0.9930222630500793
+  },
+  {
+   "start": 267.52,
+   "end": 267.78,
+   "word": " yeah,",
+   "p": 0.9975333213806152
+  },
+  {
+   "start": 267.78,
+   "end": 268.04,
+   "word": " yeah.",
+   "p": 0.9930175542831421
+  },
+  {
+   "start": 268.08,
+   "end": 268.16,
+   "word": " Come",
+   "p": 0.7602039575576782
+  },
+  {
+   "start": 268.16,
+   "end": 268.26,
+   "word": " on,",
+   "p": 0.9947191476821899
+  },
+  {
+   "start": 268.28,
+   "end": 268.38,
+   "word": " we",
+   "p": 0.9770664572715759
+  },
+  {
+   "start": 268.38,
+   "end": 268.44,
+   "word": " got",
+   "p": 0.8501636385917664
+  },
+  {
+   "start": 268.44,
+   "end": 268.58,
+   "word": " some",
+   "p": 0.994845986366272
+  },
+  {
+   "start": 268.58,
+   "end": 268.72,
+   "word": " good",
+   "p": 0.9984128475189209
+  },
+  {
+   "start": 268.72,
+   "end": 268.92,
+   "word": " news",
+   "p": 0.9976270794868469
+  },
+  {
+   "start": 268.92,
+   "end": 269.18,
+   "word": " coming,",
+   "p": 0.9961536526679993
+  },
+  {
+   "start": 269.36,
+   "end": 269.36,
+   "word": " man.",
+   "p": 0.9927071928977966
+  },
+  {
+   "start": 269.36,
+   "end": 269.5,
+   "word": " Oh,",
+   "p": 0.6863734722137451
+  },
+  {
+   "start": 269.5,
+   "end": 269.66,
+   "word": " yeah,",
+   "p": 0.9975698590278625
+  },
+  {
+   "start": 269.78,
+   "end": 269.86,
+   "word": " yeah,",
+   "p": 0.9986050724983215
+  },
+  {
+   "start": 269.86,
+   "end": 270.18,
+   "word": " yeah.",
+   "p": 0.9978639483451843
+  },
+  {
+   "start": 270.18,
+   "end": 270.54,
+   "word": " J",
+   "p": 0.1963706761598587
+  },
+  {
+   "start": 270.54,
+   "end": 270.76,
+   "word": "-Word",
+   "p": 0.43116286396980286
+  },
+  {
+   "start": 270.76,
+   "end": 271.06,
+   "word": " 4,",
+   "p": 0.39514636993408203
+  },
+  {
+   "start": 271.3,
+   "end": 271.64,
+   "word": " stay",
+   "p": 0.9621443152427673
+  },
+  {
+   "start": 271.64,
+   "end": 271.98,
+   "word": " tuned,",
+   "p": 0.9124903082847595
+  },
+  {
+   "start": 272.78,
+   "end": 272.78,
+   "word": " man.",
+   "p": 0.9698087573051453
+  },
+  {
+   "start": 273.04,
+   "end": 273.12,
+   "word": " Stay",
+   "p": 0.8327474594116211
+  },
+  {
+   "start": 273.12,
+   "end": 273.44,
+   "word": " down.",
+   "p": 0.930656373500824
+  },
+  {
+   "start": 274.16,
+   "end": 274.6,
+   "word": " Portal",
+   "p": 0.9030938744544983
+  },
+  {
+   "start": 274.6,
+   "end": 274.98,
+   "word": " open,",
+   "p": 0.750247597694397
+  },
+  {
+   "start": 275.26,
+   "end": 275.4,
+   "word": " man.",
+   "p": 0.9941270351409912
+  },
+  {
+   "start": 276.18,
+   "end": 276.3,
+   "word": " It's",
+   "p": 0.96037158370018
+  },
+  {
+   "start": 276.3,
+   "end": 276.44,
+   "word": " like",
+   "p": 0.9901906251907349
+  },
+  {
+   "start": 276.44,
+   "end": 277.14,
+   "word": " doomsday,",
+   "p": 0.819257527589798
+  },
+  {
+   "start": 277.56,
+   "end": 277.96,
+   "word": " but",
+   "p": 0.9879550933837891
+  },
+  {
+   "start": 277.96,
+   "end": 278.32,
+   "word": " worse.",
+   "p": 0.9787926077842712
+  },
+  {
+   "start": 279.46,
+   "end": 279.56,
+   "word": " All",
+   "p": 0.554451048374176
+  },
+  {
+   "start": 279.56,
+   "end": 279.74,
+   "word": " right.",
+   "p": 0.9987820982933044
+  },
+  {
+   "start": 282.6,
+   "end": 283.04,
+   "word": " Second.",
+   "p": 0.8588919639587402
+  },
+  {
+   "start": 283.52,
+   "end": 283.96,
+   "word": " Second",
+   "p": 0.6866646409034729
+  },
+  {
+   "start": 283.96,
+   "end": 284.18,
+   "word": " half.",
+   "p": 0.9821434617042542
+  },
+  {
+   "start": 284.92,
+   "end": 284.98,
+   "word": " Come",
+   "p": 0.8407606482505798
+  },
+  {
+   "start": 284.98,
+   "end": 285.14,
+   "word": " on.",
+   "p": 0.9954807758331299
+  },
+  {
+   "start": 285.68,
+   "end": 285.9,
+   "word": " We're",
+   "p": 0.7886204719543457
+  },
+  {
+   "start": 285.9,
+   "end": 285.92,
+   "word": " going",
+   "p": 0.5759366154670715
+  },
+  {
+   "start": 285.92,
+   "end": 286.22,
+   "word": " to",
+   "p": 0.9766278266906738
+  },
+  {
+   "start": 286.22,
+   "end": 286.34,
+   "word": " do",
+   "p": 0.9903813004493713
+  },
+  {
+   "start": 286.34,
+   "end": 286.48,
+   "word": " a",
+   "p": 0.9778088927268982
+  },
+  {
+   "start": 286.48,
+   "end": 286.58,
+   "word": " little",
+   "p": 0.9973516464233398
+  },
+  {
+   "start": 286.58,
+   "end": 286.72,
+   "word": " bit",
+   "p": 0.9668875336647034
+  },
+  {
+   "start": 286.72,
+   "end": 287.02,
+   "word": " more",
+   "p": 0.9968985319137573
+  },
+  {
+   "start": 287.02,
+   "end": 289.24,
+   "word": " speed.",
+   "p": 0.3700686991214752
+  },
+  {
+   "start": 289.66,
+   "end": 289.72,
+   "word": " A",
+   "p": 0.5752760767936707
+  },
+  {
+   "start": 289.72,
+   "end": 289.76,
+   "word": " little",
+   "p": 0.9952567219734192
+  },
+  {
+   "start": 289.76,
+   "end": 289.86,
+   "word": " bit",
+   "p": 0.8405044078826904
+  },
+  {
+   "start": 289.86,
+   "end": 289.92,
+   "word": " more",
+   "p": 0.9975278973579407
+  },
+  {
+   "start": 289.92,
+   "end": 290.26,
+   "word": " speed.",
+   "p": 0.9983579516410828
+  },
+  {
+   "start": 293.74,
+   "end": 294.18,
+   "word": " You",
+   "p": 0.2242334932088852
+  },
+  {
+   "start": 294.18,
+   "end": 294.62,
+   "word": " got",
+   "p": 0.7228205800056458
+  },
+  {
+   "start": 294.62,
+   "end": 294.74,
+   "word": " a",
+   "p": 0.9758878350257874
+  },
+  {
+   "start": 294.74,
+   "end": 294.88,
+   "word": " little",
+   "p": 0.9923427700996399
+  },
+  {
+   "start": 294.88,
+   "end": 295.06,
+   "word": " jump",
+   "p": 0.9857448935508728
+  },
+  {
+   "start": 295.06,
+   "end": 295.26,
+   "word": " rope.",
+   "p": 0.9688258767127991
+  },
+  {
+   "start": 295.68,
+   "end": 295.9,
+   "word": " Actually,",
+   "p": 0.48914632201194763
+  },
+  {
+   "start": 295.98,
+   "end": 296.1,
+   "word": " that's",
+   "p": 0.9867533445358276
+  },
+  {
+   "start": 296.1,
+   "end": 296.18,
+   "word": " too",
+   "p": 0.7008064389228821
+  },
+  {
+   "start": 296.18,
+   "end": 296.34,
+   "word": " small",
+   "p": 0.9839388728141785
+  },
+  {
+   "start": 296.34,
+   "end": 296.44,
+   "word": " for",
+   "p": 0.7537675499916077
+  },
+  {
+   "start": 296.44,
+   "end": 296.86,
+   "word": " you.",
+   "p": 0.9049895405769348
+  },
+  {
+   "start": 297.2,
+   "end": 297.34,
+   "word": " I",
+   "p": 0.960509717464447
+  },
+  {
+   "start": 297.34,
+   "end": 297.4,
+   "word": " think",
+   "p": 0.9772846698760986
+  },
+  {
+   "start": 297.4,
+   "end": 297.52,
+   "word": " the",
+   "p": 0.9721822738647461
+  },
+  {
+   "start": 297.52,
+   "end": 297.64,
+   "word": " yellow",
+   "p": 0.9501218795776367
+  },
+  {
+   "start": 297.64,
+   "end": 297.76,
+   "word": " one",
+   "p": 0.9562358856201172
+  },
+  {
+   "start": 297.76,
+   "end": 297.84,
+   "word": " is",
+   "p": 0.3142724931240082
+  },
+  {
+   "start": 297.84,
+   "end": 297.92,
+   "word": " the",
+   "p": 0.9252240061759949
+  },
+  {
+   "start": 297.92,
+   "end": 298.06,
+   "word": " biggest.",
+   "p": 0.9948411583900452
+  },
+  {
+   "start": 299.48,
+   "end": 300.0,
+   "word": " I",
+   "p": 0.620652973651886
+  },
+  {
+   "start": 300.0,
+   "end": 300.22,
+   "word": " hate",
+   "p": 0.5705331563949585
+  },
+  {
+   "start": 300.22,
+   "end": 300.44,
+   "word": " that",
+   "p": 0.5074153542518616
+  },
+  {
+   "start": 300.44,
+   "end": 300.56,
+   "word": " you",
+   "p": 0.5769676566123962
+  },
+  {
+   "start": 300.56,
+   "end": 300.74,
+   "word": " get",
+   "p": 0.5030676126480103
+  },
+  {
+   "start": 300.74,
+   "end": 301.4,
+   "word": " up.",
+   "p": 0.36629876494407654
+  },
+  {
+   "start": 303.36,
+   "end": 303.88,
+   "word": " Yeah.",
+   "p": 0.6649153828620911
+  },
+  {
+   "start": 305.02,
+   "end": 305.14,
+   "word": " All",
+   "p": 0.5644044876098633
+  },
+  {
+   "start": 305.14,
+   "end": 305.32,
+   "word": " right.",
+   "p": 0.9986075758934021
+  },
+  {
+   "start": 308.86,
+   "end": 309.38,
+   "word": " I",
+   "p": 0.9535490870475769
+  },
+  {
+   "start": 309.38,
+   "end": 309.54,
+   "word": " need",
+   "p": 0.9963948130607605
+  },
+  {
+   "start": 309.54,
+   "end": 309.9,
+   "word": " 20.",
+   "p": 0.9595032930374146
+  },
+  {
+   "start": 310.38,
+   "end": 310.68,
+   "word": " I",
+   "p": 0.9929603934288025
+  },
+  {
+   "start": 310.68,
+   "end": 310.8,
+   "word": " need",
+   "p": 0.9994401335716248
+  },
+  {
+   "start": 310.8,
+   "end": 311.06,
+   "word": " 20,",
+   "p": 0.917678952217102
+  },
+  {
+   "start": 311.1,
+   "end": 311.3,
+   "word": " one",
+   "p": 0.9479091167449951
+  },
+  {
+   "start": 311.3,
+   "end": 311.62,
+   "word": " leg.",
+   "p": 0.9985364675521851
+  },
+  {
+   "start": 311.88,
+   "end": 311.88,
+   "word": " All",
+   "p": 0.3884868025779724
+  },
+  {
+   "start": 311.88,
+   "end": 312.04,
+   "word": " right,",
+   "p": 0.9936550855636597
+  },
+  {
+   "start": 312.04,
+   "end": 312.04,
+   "word": " let",
+   "p": 0.7035253643989563
+  },
+  {
+   "start": 312.04,
+   "end": 312.04,
+   "word": " me",
+   "p": 0.6177408695220947
+  },
+  {
+   "start": 312.04,
+   "end": 312.14,
+   "word": " show",
+   "p": 0.7501471638679504
+  },
+  {
+   "start": 312.14,
+   "end": 312.62,
+   "word": " you.",
+   "p": 0.9933934807777405
+  },
+  {
+   "start": 316.5,
+   "end": 316.7,
+   "word": " So,",
+   "p": 0.7592074275016785
+  },
+  {
+   "start": 316.92,
+   "end": 317.02,
+   "word": " I",
+   "p": 0.9885314702987671
+  },
+  {
+   "start": 317.02,
+   "end": 317.12,
+   "word": " need",
+   "p": 0.9958058595657349
+  },
+  {
+   "start": 317.12,
+   "end": 317.32,
+   "word": " 20",
+   "p": 0.9887324571609497
+  },
+  {
+   "start": 317.32,
+   "end": 317.48,
+   "word": " right",
+   "p": 0.9570586681365967
+  },
+  {
+   "start": 317.48,
+   "end": 317.58,
+   "word": " here.",
+   "p": 0.5937196016311646
+  },
+  {
+   "start": 318.78,
+   "end": 319.06,
+   "word": " Right",
+   "p": 0.8491079807281494
+  },
+  {
+   "start": 319.06,
+   "end": 319.26,
+   "word": " here.",
+   "p": 0.9073901772499084
+  },
+  {
+   "start": 319.76,
+   "end": 319.96,
+   "word": " One,",
+   "p": 0.8581448793411255
+  },
+  {
+   "start": 320.4,
+   "end": 320.76,
+   "word": " two.",
+   "p": 0.995206892490387
+  },
+  {
+   "start": 322.88,
+   "end": 323.12,
+   "word": " Ah!",
+   "p": 0.42326119542121887
+  },
+  {
+   "start": 323.94,
+   "end": 324.36,
+   "word": " Hold",
+   "p": 0.9205284118652344
+  },
+  {
+   "start": 324.36,
+   "end": 324.64,
+   "word": " on.",
+   "p": 0.9974216222763062
+  },
+  {
+   "start": 328.38000000000005,
+   "end": 328.78000000000003,
+   "word": " I",
+   "p": 0.047027040272951126
+  },
+  {
+   "start": 328.78000000000003,
+   "end": 329.18,
+   "word": " think",
+   "p": 0.22796005010604858
+  },
+  {
+   "start": 329.18,
+   "end": 329.6,
+   "word": " it's",
+   "p": 0.47354356944561005
+  },
+  {
+   "start": 329.6,
+   "end": 329.6,
+   "word": " bigger",
+   "p": 0.9389562606811523
+  },
+  {
+   "start": 329.6,
+   "end": 329.82,
+   "word": " with",
+   "p": 0.969405472278595
+  },
+  {
+   "start": 329.82,
+   "end": 329.94,
+   "word": " the",
+   "p": 0.8361978530883789
+  },
+  {
+   "start": 329.94,
+   "end": 330.16,
+   "word": " jump",
+   "p": 0.5680424571037292
+  },
+  {
+   "start": 330.16,
+   "end": 330.4,
+   "word": " rope.",
+   "p": 0.6646451354026794
+  },
+  {
+   "start": 330.6,
+   "end": 330.62,
+   "word": " Hold",
+   "p": 0.298128217458725
+  },
+  {
+   "start": 330.62,
+   "end": 330.84,
+   "word": " on.",
+   "p": 0.9845919013023376
+  },
+  {
+   "start": 330.92,
+   "end": 331.02,
+   "word": " One",
+   "p": 0.9366788268089294
+  },
+  {
+   "start": 331.02,
+   "end": 331.1,
+   "word": " more",
+   "p": 0.993697464466095
+  },
+  {
+   "start": 331.1,
+   "end": 332.08,
+   "word": " time.",
+   "p": 0.9969252943992615
+  },
+  {
+   "start": 339.82000000000005,
+   "end": 340.22,
+   "word": " Oh,",
+   "p": 0.19357141852378845
+  },
+  {
+   "start": 340.32,
+   "end": 340.42,
+   "word": " no,",
+   "p": 0.4122299253940582
+  },
+  {
+   "start": 340.42,
+   "end": 340.52,
+   "word": " I",
+   "p": 0.9724459052085876
+  },
+  {
+   "start": 340.52,
+   "end": 340.72,
+   "word": " can't",
+   "p": 0.9642871916294098
+  },
+  {
+   "start": 340.72,
+   "end": 340.82,
+   "word": " do",
+   "p": 0.9781526923179626
+  },
+  {
+   "start": 340.82,
+   "end": 340.96,
+   "word": " all",
+   "p": 0.8982529044151306
+  },
+  {
+   "start": 340.96,
+   "end": 341.14,
+   "word": " that,",
+   "p": 0.9670584201812744
+  },
+  {
+   "start": 341.3,
+   "end": 341.34,
+   "word": " bro.",
+   "p": 0.989151120185852
+  },
+  {
+   "start": 341.64,
+   "end": 341.84,
+   "word": " We're",
+   "p": 0.8363696038722992
+  },
+  {
+   "start": 341.84,
+   "end": 341.84,
+   "word": " going",
+   "p": 0.5895773768424988
+  },
+  {
+   "start": 341.84,
+   "end": 341.88,
+   "word": " to",
+   "p": 0.9708390831947327
+  },
+  {
+   "start": 341.88,
+   "end": 342.04,
+   "word": " work",
+   "p": 0.9953497648239136
+  },
+  {
+   "start": 342.04,
+   "end": 342.24,
+   "word": " you.",
+   "p": 0.9541418552398682
+  },
+  {
+   "start": 343.0,
+   "end": 343.16,
+   "word": " We're",
+   "p": 0.9086289405822754
+  },
+  {
+   "start": 343.16,
+   "end": 343.2,
+   "word": " going",
+   "p": 0.9683980941772461
+  },
+  {
+   "start": 343.2,
+   "end": 343.28,
+   "word": " to",
+   "p": 0.9938925504684448
+  },
+  {
+   "start": 343.28,
+   "end": 343.36,
+   "word": " teach",
+   "p": 0.8964276909828186
+  },
+  {
+   "start": 343.36,
+   "end": 343.56,
+   "word": " you.",
+   "p": 0.9931231141090393
+  },
+  {
+   "start": 346.9200000000001,
+   "end": 347.32000000000005,
+   "word": " Jump",
+   "p": 0.0037074219435453415
+  },
+  {
+   "start": 347.32000000000005,
+   "end": 347.72,
+   "word": " rope?",
+   "p": 0.6862175464630127
+  },
+  {
+   "start": 348.12,
+   "end": 348.36,
+   "word": " Yeah.",
+   "p": 0.7528681755065918
+  },
+  {
+   "start": 348.74,
+   "end": 348.8,
+   "word": " All",
+   "p": 0.7070361971855164
+  },
+  {
+   "start": 348.8,
+   "end": 348.92,
+   "word": " right,",
+   "p": 0.9985018968582153
+  },
+  {
+   "start": 348.94,
+   "end": 349.04,
+   "word": " so",
+   "p": 0.9283993244171143
+  },
+  {
+   "start": 349.04,
+   "end": 349.2,
+   "word": " I",
+   "p": 0.915427029132843
+  },
+  {
+   "start": 349.2,
+   "end": 349.34,
+   "word": " want",
+   "p": 0.9948244094848633
+  },
+  {
+   "start": 349.34,
+   "end": 351.36,
+   "word": " 20",
+   "p": 0.4606179893016815
+  },
+  {
+   "start": 351.36,
+   "end": 351.76,
+   "word": " regular,",
+   "p": 0.9751676917076111
+  },
+  {
+   "start": 352.3,
+   "end": 352.74,
+   "word": " 20",
+   "p": 0.761469304561615
+  },
+  {
+   "start": 352.74,
+   "end": 353.08,
+   "word": " left,",
+   "p": 0.9905669093132019
+  },
+  {
+   "start": 353.3,
+   "end": 353.38,
+   "word": " 20",
+   "p": 0.998188316822052
+  },
+  {
+   "start": 353.38,
+   "end": 353.68,
+   "word": " right,",
+   "p": 0.9981511235237122
+  },
+  {
+   "start": 353.76,
+   "end": 354.24,
+   "word": " 20",
+   "p": 0.9841650128364563
+  },
+  {
+   "start": 354.24,
+   "end": 354.56,
+   "word": " cross.",
+   "p": 0.932188868522644
+  },
+  {
+   "start": 358.68,
+   "end": 359.12,
+   "word": " Let's",
+   "p": 0.6617023348808289
+  },
+  {
+   "start": 359.12,
+   "end": 359.26,
+   "word": " go.",
+   "p": 0.9965524673461914
+  },
+  {
+   "start": 362.54,
+   "end": 362.98,
+   "word": " Good.",
+   "p": 0.7861793637275696
+  },
+  {
+   "start": 363.96,
+   "end": 364.4,
+   "word": " Beautiful.",
+   "p": 0.9956403970718384
+  },
+  {
+   "start": 365.06,
+   "end": 365.14,
+   "word": " This",
+   "p": 0.8298230171203613
+  },
+  {
+   "start": 365.14,
+   "end": 365.26,
+   "word": " is",
+   "p": 0.9782058000564575
+  },
+  {
+   "start": 365.26,
+   "end": 365.52,
+   "word": " small",
+   "p": 0.6052016615867615
+  },
+  {
+   "start": 365.52,
+   "end": 365.78,
+   "word": " jump",
+   "p": 0.9090093970298767
+  },
+  {
+   "start": 365.78,
+   "end": 366.0,
+   "word": " ropes.",
+   "p": 0.7022387981414795
+  },
+  {
+   "start": 366.14,
+   "end": 366.22,
+   "word": " These",
+   "p": 0.804652214050293
+  },
+  {
+   "start": 366.22,
+   "end": 366.38,
+   "word": " are",
+   "p": 0.9983816146850586
+  },
+  {
+   "start": 366.38,
+   "end": 366.56,
+   "word": " harder",
+   "p": 0.990545392036438
+  },
+  {
+   "start": 366.56,
+   "end": 366.72,
+   "word": " than",
+   "p": 0.9937642812728882
+  },
+  {
+   "start": 366.72,
+   "end": 366.82,
+   "word": " you",
+   "p": 0.9870826005935669
+  },
+  {
+   "start": 366.82,
+   "end": 367.04,
+   "word": " think.",
+   "p": 0.9775925278663635
+  },
+  {
+   "start": 371.26,
+   "end": 371.7,
+   "word": " I'm",
+   "p": 0.9661086201667786
+  },
+  {
+   "start": 371.7,
+   "end": 371.88,
+   "word": " telling",
+   "p": 0.9876716136932373
+  },
+  {
+   "start": 371.88,
+   "end": 372.06,
+   "word": " you,",
+   "p": 0.8839136362075806
+  },
+  {
+   "start": 372.22,
+   "end": 372.26,
+   "word": " y",
+   "p": 0.6540559530258179
+  },
+  {
+   "start": 372.26,
+   "end": 372.26,
+   "word": "'all,",
+   "p": 0.9988532960414886
+  },
+  {
+   "start": 372.34,
+   "end": 372.42,
+   "word": " this",
+   "p": 0.9517802000045776
+  },
+  {
+   "start": 372.42,
+   "end": 372.5,
+   "word": " is",
+   "p": 0.9705945253372192
+  },
+  {
+   "start": 372.5,
+   "end": 372.68,
+   "word": " a",
+   "p": 0.6703781485557556
+  },
+  {
+   "start": 372.68,
+   "end": 372.74,
+   "word": " small",
+   "p": 0.9679656624794006
+  },
+  {
+   "start": 372.74,
+   "end": 372.98,
+   "word": " jump",
+   "p": 0.9980415105819702
+  },
+  {
+   "start": 372.98,
+   "end": 373.22,
+   "word": " rope.",
+   "p": 0.9983056783676147
+  },
+  {
+   "start": 375.52,
+   "end": 375.78,
+   "word": " Good.",
+   "p": 0.9847841262817383
+  },
+  {
+   "start": 375.78,
+   "end": 375.78,
+   "word": " Go",
+   "p": 0.04237976670265198
+  },
+  {
+   "start": 375.78,
+   "end": 375.88,
+   "word": " up.",
+   "p": 0.20480133593082428
+  },
+  {
+   "start": 378.12,
+   "end": 378.56,
+   "word": " Go",
+   "p": 0.736640989780426
+  },
+  {
+   "start": 378.56,
+   "end": 379.0,
+   "word": " up.",
+   "p": 0.9952642917633057
+  },
+  {
+   "start": 381.92,
+   "end": 382.36,
+   "word": " Yes",
+   "p": 0.8563133478164673
+  },
+  {
+   "start": 382.36,
+   "end": 382.62,
+   "word": " sir,",
+   "p": 0.5097268223762512
+  },
+  {
+   "start": 382.74,
+   "end": 382.86,
+   "word": " yes",
+   "p": 0.9873660802841187
+  },
+  {
+   "start": 382.86,
+   "end": 383.12,
+   "word": " sir,",
+   "p": 0.9903938174247742
+  },
+  {
+   "start": 383.22,
+   "end": 383.4,
+   "word": " yes",
+   "p": 0.9937034249305725
+  },
+  {
+   "start": 383.4,
+   "end": 383.66,
+   "word": " sir.",
+   "p": 0.9882906675338745
+  },
+  {
+   "start": 384.32,
+   "end": 384.76,
+   "word": " Come",
+   "p": 0.968845009803772
+  },
+  {
+   "start": 384.76,
+   "end": 384.96,
+   "word": " on",
+   "p": 0.9951294660568237
+  },
+  {
+   "start": 384.96,
+   "end": 385.24,
+   "word": " man.",
+   "p": 0.7097506523132324
+  },
+  {
+   "start": 387.68,
+   "end": 388.12,
+   "word": " It's",
+   "p": 0.8963260054588318
+  },
+  {
+   "start": 388.12,
+   "end": 388.28,
+   "word": " called",
+   "p": 0.9769341349601746
+  },
+  {
+   "start": 388.28,
+   "end": 388.4,
+   "word": " the",
+   "p": 0.2491823136806488
+  },
+  {
+   "start": 388.4,
+   "end": 388.5,
+   "word": " New",
+   "p": 0.7608180642127991
+  },
+  {
+   "start": 388.5,
+   "end": 388.9,
+   "word": " Year's",
+   "p": 0.8540315628051758
+  },
+  {
+   "start": 388.9,
+   "end": 388.9,
+   "word": " Revolution",
+   "p": 0.5497024655342102
+  },
+  {
+   "start": 388.9,
+   "end": 389.26,
+   "word": " right",
+   "p": 0.9572505950927734
+  },
+  {
+   "start": 389.26,
+   "end": 389.44,
+   "word": " here",
+   "p": 0.9978106617927551
+  },
+  {
+   "start": 389.44,
+   "end": 389.74,
+   "word": " man.",
+   "p": 0.6724045872688293
+  },
+  {
+   "start": 390.16,
+   "end": 390.28,
+   "word": " It's",
+   "p": 0.7209034711122513
+  },
+  {
+   "start": 390.28,
+   "end": 390.4,
+   "word": " the",
+   "p": 0.9669732451438904
+  },
+  {
+   "start": 390.4,
+   "end": 390.56,
+   "word": " real",
+   "p": 0.991349458694458
+  },
+  {
+   "start": 390.56,
+   "end": 390.74,
+   "word": " New",
+   "p": 0.9541311860084534
+  },
+  {
+   "start": 390.74,
+   "end": 391.04,
+   "word": " Year's",
+   "p": 0.9885345697402954
+  },
+  {
+   "start": 391.04,
+   "end": 391.16,
+   "word": " Revolution.",
+   "p": 0.9028885960578918
+  },
+  {
+   "start": 391.54,
+   "end": 391.62,
+   "word": " You",
+   "p": 0.9866434335708618
+  },
+  {
+   "start": 391.62,
+   "end": 391.72,
+   "word": " got",
+   "p": 0.2293870896100998
+  },
+  {
+   "start": 391.72,
+   "end": 391.82,
+   "word": " to",
+   "p": 0.965817928314209
+  },
+  {
+   "start": 391.82,
+   "end": 391.92,
+   "word": " start",
+   "p": 0.9978534579277039
+  },
+  {
+   "start": 391.92,
+   "end": 392.2,
+   "word": " before",
+   "p": 0.9892911314964294
+  },
+  {
+   "start": 392.2,
+   "end": 392.46,
+   "word": " New",
+   "p": 0.7638925313949585
+  },
+  {
+   "start": 392.46,
+   "end": 393.0,
+   "word": " Year's.",
+   "p": 0.9464156329631805
+  },
+  {
+   "start": 393.44,
+   "end": 393.72,
+   "word": " That's",
+   "p": 0.9946147203445435
+  },
+  {
+   "start": 393.72,
+   "end": 393.8,
+   "word": " how",
+   "p": 0.9764243364334106
+  },
+  {
+   "start": 393.8,
+   "end": 393.9,
+   "word": " you",
+   "p": 0.9979459643363953
+  },
+  {
+   "start": 393.9,
+   "end": 394.08,
+   "word": " really",
+   "p": 0.9863423705101013
+  },
+  {
+   "start": 394.08,
+   "end": 394.28,
+   "word": " reach",
+   "p": 0.994109034538269
+  },
+  {
+   "start": 394.28,
+   "end": 394.4,
+   "word": " your",
+   "p": 0.9704033136367798
+  },
+  {
+   "start": 394.4,
+   "end": 394.74,
+   "word": " goals.",
+   "p": 0.9966607093811035
+  },
+  {
+   "start": 396.18,
+   "end": 396.18,
+   "word": " All",
+   "p": 0.2649354040622711
+  },
+  {
+   "start": 396.18,
+   "end": 396.4,
+   "word": " right,",
+   "p": 0.996382474899292
+  },
+  {
+   "start": 396.5,
+   "end": 396.72,
+   "word": " hold",
+   "p": 0.9659558534622192
+  },
+  {
+   "start": 396.72,
+   "end": 396.86,
+   "word": " on",
+   "p": 0.9938404560089111
+  },
+  {
+   "start": 396.86,
+   "end": 396.98,
+   "word": " let",
+   "p": 0.3408583104610443
+  },
+  {
+   "start": 396.98,
+   "end": 396.98,
+   "word": " me",
+   "p": 0.9704040288925171
+  },
+  {
+   "start": 396.98,
+   "end": 397.06,
+   "word": " tell",
+   "p": 0.35485711693763733
+  },
+  {
+   "start": 397.06,
+   "end": 397.12,
+   "word": " you",
+   "p": 0.9859078526496887
+  },
+  {
+   "start": 397.12,
+   "end": 397.3,
+   "word": " a",
+   "p": 0.2628934979438782
+  },
+  {
+   "start": 397.3,
+   "end": 397.4,
+   "word": " cross.",
+   "p": 0.906104326248169
+  },
+  {
+   "start": 398.34000000000003,
+   "end": 398.78000000000003,
+   "word": " Cross",
+   "p": 0.9223423600196838
+  },
+  {
+   "start": 398.78000000000003,
+   "end": 399.22,
+   "word": " is",
+   "p": 0.9722050428390503
+  },
+  {
+   "start": 399.22,
+   "end": 399.44,
+   "word": " easy,",
+   "p": 0.9910276532173157
+  },
+  {
+   "start": 399.6,
+   "end": 399.68,
+   "word": " it's",
+   "p": 0.7796050012111664
+  },
+  {
+   "start": 399.68,
+   "end": 399.92,
+   "word": " just",
+   "p": 0.9894639253616333
+  },
+  {
+   "start": 399.92,
+   "end": 400.54,
+   "word": " you",
+   "p": 0.41780146956443787
+  },
+  {
+   "start": 400.54,
+   "end": 400.72,
+   "word": " got",
+   "p": 0.7304085493087769
+  },
+  {
+   "start": 400.72,
+   "end": 401.4,
+   "word": " to",
+   "p": 0.9400991201400757
+  },
+  {
+   "start": 401.4,
+   "end": 401.4,
+   "word": " \u2013",
+   "p": 0.008335708640515804
+  },
+  {
+   "start": 401.4,
+   "end": 401.9,
+   "word": " so",
+   "p": 0.8900235295295715
+  },
+  {
+   "start": 401.9,
+   "end": 402.74,
+   "word": " I'm",
+   "p": 0.8811900317668915
+  },
+  {
+   "start": 402.74,
+   "end": 402.84,
+   "word": " about",
+   "p": 0.9531161785125732
+  },
+  {
+   "start": 402.84,
+   "end": 402.96,
+   "word": " to",
+   "p": 0.9399614334106445
+  },
+  {
+   "start": 402.96,
+   "end": 403.32,
+   "word": " cross,",
+   "p": 0.9983543157577515
+  },
+  {
+   "start": 403.32,
+   "end": 404.02,
+   "word": " you",
+   "p": 0.21902941167354584
+  },
+  {
+   "start": 404.02,
+   "end": 404.22,
+   "word": " gotta",
+   "p": 0.5180413126945496
+  },
+  {
+   "start": 404.22,
+   "end": 404.5,
+   "word": " go",
+   "p": 0.7637836933135986
+  },
+  {
+   "start": 404.5,
+   "end": 404.88,
+   "word": " you",
+   "p": 0.5289829969406128
+  },
+  {
+   "start": 404.88,
+   "end": 405.12,
+   "word": " gotta",
+   "p": 0.3427298367023468
+  },
+  {
+   "start": 405.12,
+   "end": 405.48,
+   "word": " get",
+   "p": 0.7614072561264038
+  },
+  {
+   "start": 405.48,
+   "end": 405.84,
+   "word": " rhythm",
+   "p": 0.9155154228210449
+  },
+  {
+   "start": 405.84,
+   "end": 406.84,
+   "word": " so",
+   "p": 0.40126103162765503
+  },
+  {
+   "start": 406.84,
+   "end": 407.2,
+   "word": " rhythm",
+   "p": 0.9250794053077698
+  },
+  {
+   "start": 407.2,
+   "end": 408.02,
+   "word": " ah",
+   "p": 0.6510095000267029
+  },
+  {
+   "start": 408.02,
+   "end": 409.24,
+   "word": " rhythm",
+   "p": 0.9151175618171692
+  },
+  {
+   "start": 409.24,
+   "end": 409.54,
+   "word": " I'm",
+   "p": 0.8946705758571625
+  },
+  {
+   "start": 409.54,
+   "end": 410.22,
+   "word": " chillin",
+   "p": 0.7815935015678406
+  },
+  {
+   "start": 410.22,
+   "end": 410.54,
+   "word": " I'm",
+   "p": 0.7037754207849503
+  },
+  {
+   "start": 410.54,
+   "end": 410.92,
+   "word": " chillin",
+   "p": 0.9853616952896118
+  },
+  {
+   "start": 411.44,
+   "end": 411.72,
+   "word": " cross",
+   "p": 0.8602833151817322
+  },
+  {
+   "start": 411.72,
+   "end": 412.94,
+   "word": " cross",
+   "p": 0.9531014561653137
+  },
+  {
+   "start": 412.94,
+   "end": 414.26,
+   "word": " cross",
+   "p": 0.9707862734794617
+  },
+  {
+   "start": 414.26,
+   "end": 415.54,
+   "word": " cross",
+   "p": 0.7109305262565613
+  },
+  {
+   "start": 415.54,
+   "end": 416.14,
+   "word": " go",
+   "p": 0.10705036669969559
+  },
+  {
+   "start": 416.14,
+   "end": 417.18,
+   "word": " faster",
+   "p": 0.8881414532661438
+  },
+  {
+   "start": 419.08,
+   "end": 419.96,
+   "word": " Yes,",
+   "p": 0.2310219556093216
+  },
+  {
+   "start": 431.32,
+   "end": 431.7,
+   "word": " sir,",
+   "p": 0.9922828078269958
+  },
+  {
+   "start": 432.04,
+   "end": 433.22,
+   "word": " ah",
+   "p": 0.4468083679676056
+  },
+  {
+   "start": 433.22,
+   "end": 433.36,
+   "word": " yo",
+   "p": 0.3260864317417145
+  },
+  {
+   "start": 433.36,
+   "end": 433.56,
+   "word": " was",
+   "p": 0.3197953701019287
+  },
+  {
+   "start": 433.56,
+   "end": 433.74,
+   "word": " that",
+   "p": 0.46760791540145874
+  },
+  {
+   "start": 433.74,
+   "end": 434.26,
+   "word": " it",
+   "p": 0.6597363352775574
+  },
+  {
+   "start": 435.98,
+   "end": 436.86,
+   "word": " Good",
+   "p": 0.8839243054389954
+  },
+  {
+   "start": 436.86,
+   "end": 437.14,
+   "word": " there",
+   "p": 0.9336879253387451
+  },
+  {
+   "start": 437.14,
+   "end": 437.26,
+   "word": " you",
+   "p": 0.9908902049064636
+  },
+  {
+   "start": 437.26,
+   "end": 437.7,
+   "word": " go.",
+   "p": 0.9998179078102112
+  },
+  {
+   "start": 438.16,
+   "end": 439.04,
+   "word": " Oh,",
+   "p": 0.9990707635879517
+  },
+  {
+   "start": 439.04,
+   "end": 439.5,
+   "word": " yeah.",
+   "p": 0.998039186000824
+  },
+  {
+   "start": 439.6,
+   "end": 440.48,
+   "word": " Oh,",
+   "p": 0.999478280544281
+  },
+  {
+   "start": 440.48,
+   "end": 440.96,
+   "word": " yeah.",
+   "p": 0.9994537234306335
+  },
+  {
+   "start": 440.96,
+   "end": 441.82,
+   "word": " There's",
+   "p": 0.6964344829320908
+  },
+  {
+   "start": 441.82,
+   "end": 441.94,
+   "word": " the",
+   "p": 0.48405173420906067
+  },
+  {
+   "start": 441.94,
+   "end": 442.2,
+   "word": " money",
+   "p": 0.993607759475708
+  },
+  {
+   "start": 442.2,
+   "end": 442.74,
+   "word": " go",
+   "p": 0.8849259614944458
+  },
+  {
+   "start": 442.74,
+   "end": 442.94,
+   "word": " get",
+   "p": 0.997027575969696
+  },
+  {
+   "start": 442.94,
+   "end": 443.2,
+   "word": " training",
+   "p": 0.8300297260284424
+  },
+  {
+   "start": 443.2,
+   "end": 443.52,
+   "word": " man.",
+   "p": 0.7596073150634766
+  },
+  {
+   "start": 443.52,
+   "end": 443.72,
+   "word": " Let's",
+   "p": 0.9472046196460724
+  },
+  {
+   "start": 443.72,
+   "end": 444.16,
+   "word": " go",
+   "p": 0.9997139573097229
+  },
+  {
+   "start": 450.91999999999996,
+   "end": 451.28,
+   "word": " But",
+   "p": 0.6707366108894348
+  },
+  {
+   "start": 451.28,
+   "end": 451.64,
+   "word": " you're",
+   "p": 0.38389498740434647
+  },
+  {
+   "start": 451.64,
+   "end": 451.74,
+   "word": " killing",
+   "p": 0.9666308164596558
+  },
+  {
+   "start": 451.74,
+   "end": 451.96,
+   "word": " it.",
+   "p": 0.9771854281425476
+  },
+  {
+   "start": 452.06,
+   "end": 452.24,
+   "word": " You're",
+   "p": 0.9736023843288422
+  },
+  {
+   "start": 452.24,
+   "end": 452.38,
+   "word": " killing",
+   "p": 0.99689781665802
+  },
+  {
+   "start": 452.38,
+   "end": 452.9,
+   "word": " it.",
+   "p": 0.9956427812576294
+  },
+  {
+   "start": 453.42,
+   "end": 453.62,
+   "word": " You're",
+   "p": 0.9621115922927856
+  },
+  {
+   "start": 453.62,
+   "end": 453.78,
+   "word": " killing",
+   "p": 0.9960728883743286
+  },
+  {
+   "start": 453.78,
+   "end": 454.32,
+   "word": " it.",
+   "p": 0.9969220757484436
+  },
+  {
+   "start": 454.84,
+   "end": 455.2,
+   "word": " Come",
+   "p": 0.9606486558914185
+  },
+  {
+   "start": 455.2,
+   "end": 455.52,
+   "word": " on.",
+   "p": 0.9957829713821411
+  },
+  {
+   "start": 455.82,
+   "end": 455.9,
+   "word": " A",
+   "p": 0.9478855729103088
+  },
+  {
+   "start": 455.9,
+   "end": 456.18,
+   "word": " fast",
+   "p": 0.9605200886726379
+  },
+  {
+   "start": 456.18,
+   "end": 456.42,
+   "word": " runner",
+   "p": 0.42561033368110657
+  },
+  {
+   "start": 456.42,
+   "end": 456.64,
+   "word": " right",
+   "p": 0.9660894870758057
+  },
+  {
+   "start": 456.64,
+   "end": 456.84,
+   "word": " here,",
+   "p": 0.9977355003356934
+  },
+  {
+   "start": 456.96,
+   "end": 457.1,
+   "word": " y",
+   "p": 0.75752192735672
+  },
+  {
+   "start": 457.1,
+   "end": 457.52,
+   "word": "'all.",
+   "p": 0.9952598214149475
+  },
+  {
+   "start": 458.58,
+   "end": 458.94,
+   "word": " A",
+   "p": 0.5988537669181824
+  },
+  {
+   "start": 458.94,
+   "end": 459.3,
+   "word": " fast",
+   "p": 0.9978988170623779
+  },
+  {
+   "start": 459.3,
+   "end": 459.56,
+   "word": " runner",
+   "p": 0.9851882457733154
+  },
+  {
+   "start": 459.56,
+   "end": 459.76,
+   "word": " right",
+   "p": 0.9881112575531006
+  },
+  {
+   "start": 459.76,
+   "end": 459.94,
+   "word": " here,",
+   "p": 0.9980928301811218
+  },
+  {
+   "start": 460.12,
+   "end": 460.18,
+   "word": " y",
+   "p": 0.9779963493347168
+  },
+  {
+   "start": 460.18,
+   "end": 460.2,
+   "word": "'all.",
+   "p": 0.999255359172821
+  },
+  {
+   "start": 461.96,
+   "end": 462.32,
+   "word": " We're",
+   "p": 0.5879618972539902
+  },
+  {
+   "start": 462.32,
+   "end": 462.36,
+   "word": " going",
+   "p": 0.4836081862449646
+  },
+  {
+   "start": 462.36,
+   "end": 462.44,
+   "word": " to",
+   "p": 0.9889048337936401
+  },
+  {
+   "start": 462.44,
+   "end": 462.54,
+   "word": " stretch",
+   "p": 0.846927285194397
+  },
+  {
+   "start": 462.54,
+   "end": 462.68,
+   "word": " at",
+   "p": 0.745455265045166
+  },
+  {
+   "start": 462.68,
+   "end": 462.82,
+   "word": " the",
+   "p": 0.9985383749008179
+  },
+  {
+   "start": 462.82,
+   "end": 462.96,
+   "word": " end,",
+   "p": 0.9995002746582031
+  },
+  {
+   "start": 463.1,
+   "end": 463.2,
+   "word": " so.",
+   "p": 0.9886233806610107
+  },
+  {
+   "start": 464.18,
+   "end": 464.3,
+   "word": " We're",
+   "p": 0.8407910168170929
+  },
+  {
+   "start": 464.3,
+   "end": 464.34,
+   "word": " going",
+   "p": 0.9470689296722412
+  },
+  {
+   "start": 464.34,
+   "end": 464.4,
+   "word": " to",
+   "p": 0.9956525564193726
+  },
+  {
+   "start": 464.4,
+   "end": 464.62,
+   "word": " stretch",
+   "p": 0.9952290058135986
+  },
+  {
+   "start": 464.62,
+   "end": 464.78,
+   "word": " for,",
+   "p": 0.7708887457847595
+  },
+  {
+   "start": 464.88,
+   "end": 465.3,
+   "word": " like,",
+   "p": 0.966111958026886
+  },
+  {
+   "start": 465.58,
+   "end": 465.72,
+   "word": " 20",
+   "p": 0.8574123978614807
+  },
+  {
+   "start": 465.72,
+   "end": 466.0,
+   "word": " minutes.",
+   "p": 0.9984283447265625
+  },
+  {
+   "start": 466.4,
+   "end": 466.56,
+   "word": " You're",
+   "p": 0.9658529758453369
+  },
+  {
+   "start": 466.56,
+   "end": 466.58,
+   "word": " going",
+   "p": 0.9472793936729431
+  },
+  {
+   "start": 466.58,
+   "end": 466.6,
+   "word": " to",
+   "p": 0.9975464940071106
+  },
+  {
+   "start": 466.6,
+   "end": 466.7,
+   "word": " be",
+   "p": 0.9930735230445862
+  },
+  {
+   "start": 466.7,
+   "end": 466.88,
+   "word": " all",
+   "p": 0.808353066444397
+  },
+  {
+   "start": 466.88,
+   "end": 467.06,
+   "word": " right.",
+   "p": 0.9992709755897522
+  },
+  {
+   "start": 467.34,
+   "end": 467.46,
+   "word": " You're",
+   "p": 0.9591965973377228
+  },
+  {
+   "start": 467.46,
+   "end": 467.5,
+   "word": " going",
+   "p": 0.9792561531066895
+  },
+  {
+   "start": 467.5,
+   "end": 467.5,
+   "word": " to",
+   "p": 0.996845006942749
+  },
+  {
+   "start": 467.5,
+   "end": 467.64,
+   "word": " feel",
+   "p": 0.993237316608429
+  },
+  {
+   "start": 467.64,
+   "end": 467.78,
+   "word": " a",
+   "p": 0.6495603322982788
+  },
+  {
+   "start": 467.78,
+   "end": 467.82,
+   "word": " lot",
+   "p": 0.9922142624855042
+  },
+  {
+   "start": 467.82,
+   "end": 468.06,
+   "word": " better,",
+   "p": 0.9979799389839172
+  },
+  {
+   "start": 468.12,
+   "end": 468.34,
+   "word": " too.",
+   "p": 0.9992344379425049
+  },
+  {
+   "start": 469.1,
+   "end": 469.3,
+   "word": " You're",
+   "p": 0.9737564921379089
+  },
+  {
+   "start": 469.3,
+   "end": 469.32,
+   "word": " going",
+   "p": 0.9929579496383667
+  },
+  {
+   "start": 469.32,
+   "end": 469.32,
+   "word": " to",
+   "p": 0.9956158399581909
+  },
+  {
+   "start": 469.32,
+   "end": 469.4,
+   "word": " be",
+   "p": 0.994675874710083
+  },
+  {
+   "start": 469.4,
+   "end": 469.52,
+   "word": " like,",
+   "p": 0.8731020092964172
+  },
+  {
+   "start": 469.6,
+   "end": 469.68,
+   "word": " damn,",
+   "p": 0.33518436551094055
+  },
+  {
+   "start": 470.26,
+   "end": 470.26,
+   "word": " I",
+   "p": 0.6828559041023254
+  },
+  {
+   "start": 470.26,
+   "end": 470.66,
+   "word": " worked",
+   "p": 0.7973006367683411
+  },
+  {
+   "start": 470.66,
+   "end": 470.84,
+   "word": " out",
+   "p": 0.9893110990524292
+  },
+  {
+   "start": 470.84,
+   "end": 471.12,
+   "word": " today?",
+   "p": 0.9266183376312256
+  },
+  {
+   "start": 475.38,
+   "end": 475.74,
+   "word": " All",
+   "p": 0.29715442657470703
+  },
+  {
+   "start": 475.74,
+   "end": 475.98,
+   "word": " right.",
+   "p": 0.9554126262664795
+  },
+  {
+   "start": 476.9,
+   "end": 477.22,
+   "word": " All",
+   "p": 0.12860597670078278
+  },
+  {
+   "start": 477.22,
+   "end": 477.22,
+   "word": " right.",
+   "p": 0.9749509692192078
+  },
+  {
+   "start": 477.22,
+   "end": 477.22,
+   "word": " Take",
+   "p": 0.006276426371186972
+  },
+  {
+   "start": 477.22,
+   "end": 477.4,
+   "word": " a",
+   "p": 0.12278877943754196
+  },
+  {
+   "start": 477.4,
+   "end": 477.48,
+   "word": " break.",
+   "p": 0.6691583395004272
+  },
+  {
+   "start": 478.42,
+   "end": 478.6,
+   "word": " Now",
+   "p": 0.2643042504787445
+  },
+  {
+   "start": 478.6,
+   "end": 478.7,
+   "word": " we",
+   "p": 0.8360533118247986
+  },
+  {
+   "start": 478.7,
+   "end": 478.84,
+   "word": " got",
+   "p": 0.32025519013404846
+  },
+  {
+   "start": 478.84,
+   "end": 479.0,
+   "word": " some",
+   "p": 0.9184533953666687
+  },
+  {
+   "start": 479.0,
+   "end": 479.12,
+   "word": " more",
+   "p": 0.2686222493648529
+  },
+  {
+   "start": 479.12,
+   "end": 479.24,
+   "word": " to",
+   "p": 0.08680577576160431
+  },
+  {
+   "start": 479.24,
+   "end": 479.38,
+   "word": " show",
+   "p": 0.39850929379463196
+  },
+  {
+   "start": 479.38,
+   "end": 479.5,
+   "word": " you.",
+   "p": 0.5749103426933289
+  },
+  {
+   "start": 479.52,
+   "end": 479.7,
+   "word": " He",
+   "p": 0.050652798265218735
+  },
+  {
+   "start": 479.7,
+   "end": 479.86,
+   "word": " said,",
+   "p": 0.5382781028747559
+  },
+  {
+   "start": 480.02,
+   "end": 480.02,
+   "word": " no.",
+   "p": 0.12508432567119598
+  },
+  {
+   "start": 480.6,
+   "end": 480.76,
+   "word": " Yeah,",
+   "p": 0.1634438931941986
+  },
+  {
+   "start": 480.88,
+   "end": 480.98,
+   "word": " I",
+   "p": 0.2873307764530182
+  },
+  {
+   "start": 480.98,
+   "end": 481.14,
+   "word": " got",
+   "p": 0.7649919390678406
+  },
+  {
+   "start": 481.14,
+   "end": 481.26,
+   "word": " some",
+   "p": 0.7096678018569946
+  },
+  {
+   "start": 481.26,
+   "end": 481.44,
+   "word": " other",
+   "p": 0.6532894372940063
+  },
+  {
+   "start": 481.44,
+   "end": 481.58,
+   "word": " shit.",
+   "p": 0.6880902051925659
+  },
+  {
+   "start": 482.7,
+   "end": 482.94,
+   "word": " Oh,",
+   "p": 0.41651731729507446
+  },
+  {
+   "start": 483.04,
+   "end": 483.18,
+   "word": " we",
+   "p": 0.6023661494255066
+  },
+  {
+   "start": 483.18,
+   "end": 483.34,
+   "word": " got",
+   "p": 0.8608310222625732
+  },
+  {
+   "start": 483.34,
+   "end": 483.54,
+   "word": " a",
+   "p": 0.5460264086723328
+  },
+  {
+   "start": 483.54,
+   "end": 483.7,
+   "word": " truck.",
+   "p": 0.40664002299308777
+  },
+  {
+   "start": 484.72,
+   "end": 484.86,
+   "word": " All",
+   "p": 0.9418372511863708
+  },
+  {
+   "start": 484.86,
+   "end": 485.0,
+   "word": " right.",
+   "p": 0.9989398121833801
+  },
+  {
+   "start": 485.46,
+   "end": 485.46,
+   "word": " We",
+   "p": 0.002666353713721037
+  },
+  {
+   "start": 485.46,
+   "end": 485.64,
+   "word": " got",
+   "p": 0.4747508466243744
+  },
+  {
+   "start": 485.64,
+   "end": 486.4,
+   "word": " a",
+   "p": 0.39705169200897217
+  },
+  {
+   "start": 486.4,
+   "end": 486.64,
+   "word": " truck.",
+   "p": 0.9019376039505005
+  },
+  {
+   "start": 488.02,
+   "end": 488.02,
+   "word": " All",
+   "p": 0.37592247128486633
+  },
+  {
+   "start": 488.02,
+   "end": 488.6,
+   "word": " right.",
+   "p": 0.9974017143249512
+  },
+  {
+   "start": 496.04,
+   "end": 496.4,
+   "word": " Fuck.",
+   "p": 0.002359379082918167
+  },
+  {
+   "start": 499.36,
+   "end": 499.72,
+   "word": " Fuck.",
+   "p": 0.04706043377518654
+  },
+  {
+   "start": 501.06,
+   "end": 501.08,
+   "word": " Fuck.",
+   "p": 0.289287269115448
+  },
+  {
+   "start": 501.08,
+   "end": 501.1,
+   "word": " Fuck.",
+   "p": 0.5133723616600037
+  },
+  {
+   "start": 502.32,
+   "end": 502.78,
+   "word": " They",
+   "p": 0.38074856996536255
+  },
+  {
+   "start": 502.78,
+   "end": 502.92,
+   "word": " treat",
+   "p": 0.25330686569213867
+  },
+  {
+   "start": 502.92,
+   "end": 503.12,
+   "word": " me",
+   "p": 0.9904111623764038
+  },
+  {
+   "start": 503.12,
+   "end": 503.42,
+   "word": " like",
+   "p": 0.9901502132415771
+  },
+  {
+   "start": 503.42,
+   "end": 503.9,
+   "word": " Big",
+   "p": 0.09386234730482101
+  },
+  {
+   "start": 503.9,
+   "end": 504.16,
+   "word": " King",
+   "p": 0.3100997507572174
+  },
+  {
+   "start": 504.16,
+   "end": 504.42,
+   "word": " on",
+   "p": 0.47474604845046997
+  },
+  {
+   "start": 504.42,
+   "end": 504.66,
+   "word": " me,",
+   "p": 0.5055293440818787
+  },
+  {
+   "start": 504.7,
+   "end": 505.54,
+   "word": " ahh.",
+   "p": 0.23322822153568268
+  },
+  {
+   "start": 506.2,
+   "end": 506.6,
+   "word": " All",
+   "p": 0.41065680980682373
+  },
+  {
+   "start": 506.6,
+   "end": 506.82,
+   "word": " right.",
+   "p": 0.9965059757232666
+  },
+  {
+   "start": 510.42,
+   "end": 510.88,
+   "word": " We're",
+   "p": 0.580655962228775
+  },
+  {
+   "start": 510.88,
+   "end": 510.92,
+   "word": " going",
+   "p": 0.405485063791275
+  },
+  {
+   "start": 510.92,
+   "end": 511.0,
+   "word": " to",
+   "p": 0.9831182360649109
+  },
+  {
+   "start": 511.0,
+   "end": 511.12,
+   "word": " work",
+   "p": 0.9968786239624023
+  },
+  {
+   "start": 511.12,
+   "end": 511.26,
+   "word": " a",
+   "p": 0.9732735753059387
+  },
+  {
+   "start": 511.26,
+   "end": 511.46,
+   "word": " little",
+   "p": 0.9964547157287598
+  },
+  {
+   "start": 511.46,
+   "end": 512.14,
+   "word": " balance",
+   "p": 0.6829136610031128
+  },
+  {
+   "start": 512.14,
+   "end": 512.48,
+   "word": " today,",
+   "p": 0.9940429329872131
+  },
+  {
+   "start": 512.64,
+   "end": 512.76,
+   "word": " y",
+   "p": 0.8602595925331116
+  },
+  {
+   "start": 512.76,
+   "end": 512.78,
+   "word": "'all.",
+   "p": 0.9974788427352905
+  },
+  {
+   "start": 513.48,
+   "end": 513.78,
+   "word": " Hardest",
+   "p": 0.9508068561553955
+  },
+  {
+   "start": 513.78,
+   "end": 514.2,
+   "word": " thing,",
+   "p": 0.99265456199646
+  },
+  {
+   "start": 514.78,
+   "end": 515.28,
+   "word": " even",
+   "p": 0.9930354952812195
+  },
+  {
+   "start": 515.28,
+   "end": 515.54,
+   "word": " Coach",
+   "p": 0.7631098628044128
+  },
+  {
+   "start": 515.54,
+   "end": 515.82,
+   "word": " Money",
+   "p": 0.7449162006378174
+  },
+  {
+   "start": 515.82,
+   "end": 516.26,
+   "word": " struggled",
+   "p": 0.524633526802063
+  },
+  {
+   "start": 516.26,
+   "end": 516.5,
+   "word": " with",
+   "p": 0.9790112376213074
+  },
+  {
+   "start": 516.5,
+   "end": 516.8,
+   "word": " this.",
+   "p": 0.9987269043922424
+  },
+  {
+   "start": 517.26,
+   "end": 517.46,
+   "word": " So",
+   "p": 0.9803369641304016
+  },
+  {
+   "start": 517.46,
+   "end": 517.62,
+   "word": " we're",
+   "p": 0.8654244244098663
+  },
+  {
+   "start": 517.62,
+   "end": 517.62,
+   "word": " going",
+   "p": 0.9057859778404236
+  },
+  {
+   "start": 517.62,
+   "end": 517.72,
+   "word": " to",
+   "p": 0.9923132061958313
+  },
+  {
+   "start": 517.72,
+   "end": 517.78,
+   "word": " do",
+   "p": 0.9549402594566345
+  },
+  {
+   "start": 517.78,
+   "end": 517.92,
+   "word": " a",
+   "p": 0.9816048741340637
+  },
+  {
+   "start": 517.92,
+   "end": 518.06,
+   "word": " pistol",
+   "p": 0.8491466641426086
+  },
+  {
+   "start": 518.06,
+   "end": 518.42,
+   "word": " squat.",
+   "p": 0.9691548347473145
+  },
+  {
+   "start": 519.22,
+   "end": 519.36,
+   "word": " One",
+   "p": 0.8678116202354431
+  },
+  {
+   "start": 519.36,
+   "end": 519.66,
+   "word": " leg.",
+   "p": 0.9978524446487427
+  },
+  {
+   "start": 521.62,
+   "end": 522.08,
+   "word": " It's",
+   "p": 0.9138299524784088
+  },
+  {
+   "start": 522.08,
+   "end": 522.28,
+   "word": " all",
+   "p": 0.9992806315422058
+  },
+  {
+   "start": 522.28,
+   "end": 522.54,
+   "word": " about",
+   "p": 0.9995155334472656
+  },
+  {
+   "start": 522.54,
+   "end": 522.66,
+   "word": " your",
+   "p": 0.9886865615844727
+  },
+  {
+   "start": 522.66,
+   "end": 522.88,
+   "word": " foot",
+   "p": 0.9986550807952881
+  },
+  {
+   "start": 522.88,
+   "end": 523.22,
+   "word": " balance,",
+   "p": 0.9904788732528687
+  },
+  {
+   "start": 523.4,
+   "end": 523.5,
+   "word": " y",
+   "p": 0.9941125512123108
+  },
+  {
+   "start": 523.5,
+   "end": 523.54,
+   "word": "'all.",
+   "p": 0.9994837045669556
+  },
+  {
+   "start": 523.9,
+   "end": 524.06,
+   "word": " The",
+   "p": 0.9969286322593689
+  },
+  {
+   "start": 524.06,
+   "end": 524.2,
+   "word": " best",
+   "p": 0.999596893787384
+  },
+  {
+   "start": 524.2,
+   "end": 524.38,
+   "word": " thing",
+   "p": 0.9980954527854919
+  },
+  {
+   "start": 524.38,
+   "end": 524.52,
+   "word": " to",
+   "p": 0.9976266026496887
+  },
+  {
+   "start": 524.52,
+   "end": 524.74,
+   "word": " do,",
+   "p": 0.9993653893470764
+  },
+  {
+   "start": 524.86,
+   "end": 525.02,
+   "word": " you're",
+   "p": 0.8780893981456757
+  },
+  {
+   "start": 525.02,
+   "end": 525.08,
+   "word": " going",
+   "p": 0.9309872984886169
+  },
+  {
+   "start": 525.08,
+   "end": 525.18,
+   "word": " to",
+   "p": 0.9973888993263245
+  },
+  {
+   "start": 525.18,
+   "end": 525.42,
+   "word": " turn",
+   "p": 0.9973993301391602
+  },
+  {
+   "start": 525.42,
+   "end": 525.68,
+   "word": " your",
+   "p": 0.9958433508872986
+  },
+  {
+   "start": 525.68,
+   "end": 525.9,
+   "word": " foot",
+   "p": 0.998612642288208
+  },
+  {
+   "start": 525.9,
+   "end": 526.36,
+   "word": " in",
+   "p": 0.9963640570640564
+  },
+  {
+   "start": 526.36,
+   "end": 527.0,
+   "word": " so",
+   "p": 0.641840934753418
+  },
+  {
+   "start": 527.0,
+   "end": 527.72,
+   "word": " your",
+   "p": 0.7110925912857056
+  },
+  {
+   "start": 527.72,
+   "end": 527.86,
+   "word": " hips",
+   "p": 0.8356543779373169
+  },
+  {
+   "start": 527.86,
+   "end": 528.06,
+   "word": " get",
+   "p": 0.9414718151092529
+  },
+  {
+   "start": 528.06,
+   "end": 528.16,
+   "word": " a",
+   "p": 0.670315146446228
+  },
+  {
+   "start": 528.16,
+   "end": 528.16,
+   "word": " little",
+   "p": 0.9878051280975342
+  },
+  {
+   "start": 528.16,
+   "end": 528.3,
+   "word": " more",
+   "p": 0.9772005677223206
+  },
+  {
+   "start": 528.3,
+   "end": 528.66,
+   "word": " power.",
+   "p": 0.9970815777778625
+  },
+  {
+   "start": 530.72,
+   "end": 531.88,
+   "word": " That's",
+   "p": 0.6202314347028732
+  },
+  {
+   "start": 531.88,
+   "end": 532.46,
+   "word": " one",
+   "p": 0.736461877822876
+  },
+  {
+   "start": 532.46,
+   "end": 533.0,
+   "word": " I",
+   "p": 0.013855339959263802
+  },
+  {
+   "start": 533.0,
+   "end": 533.0,
+   "word": " need",
+   "p": 0.0008985419408418238
+  }
+ ]
+}

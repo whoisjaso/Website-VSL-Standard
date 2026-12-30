@@ -1,0 +1,2 @@
+# DJI_20261228193624_0027_D transcript, faster-whisper medium.en int8, from LRF proxy audio
+[0:00.00 - 0:06.62] All right, we're gonna start over.
