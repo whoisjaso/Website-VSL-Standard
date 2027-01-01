@@ -1,0 +1,129 @@
+{
+ "order": [
+  "01a_lights",
+  "01b_rossfit",
+  "02_jumprope",
+  "03_teach",
+  "04_cleans",
+  "05_support",
+  "06_pistol",
+  "07a_squat",
+  "07b_squat",
+  "08_chains",
+  "09_lunges_out",
+  "10_lunges_back",
+  "11_finish",
+  "12_outro",
+  "13_contact"
+ ],
+ "timeline": {
+  "01a_lights": {
+   "start_f": 0,
+   "end_f": 186,
+   "frames": 186,
+   "start": 0.0,
+   "end": 3.1031
+  },
+  "01b_rossfit": {
+   "start_f": 186,
+   "end_f": 462,
+   "frames": 276,
+   "start": 3.1031,
+   "end": 7.7077
+  },
+  "02_jumprope": {
+   "start_f": 462,
+   "end_f": 1097,
+   "frames": 635,
+   "start": 7.7077,
+   "end": 18.3016
+  },
+  "03_teach": {
+   "start_f": 1097,
+   "end_f": 1253,
+   "frames": 156,
+   "start": 18.3016,
+   "end": 20.9042
+  },
+  "04_cleans": {
+   "start_f": 1253,
+   "end_f": 1822,
+   "frames": 569,
+   "start": 20.9042,
+   "end": 30.397
+  },
+  "05_support": {
+   "start_f": 1822,
+   "end_f": 2790,
+   "frames": 968,
+   "start": 30.397,
+   "end": 46.5465
+  },
+  "06_pistol": {
+   "start_f": 2790,
+   "end_f": 3105,
+   "frames": 315,
+   "start": 46.5465,
+   "end": 51.8017
+  },
+  "07a_squat": {
+   "start_f": 3105,
+   "end_f": 3537,
+   "frames": 432,
+   "start": 51.8017,
+   "end": 59.0089
+  },
+  "07b_squat": {
+   "start_f": 3537,
+   "end_f": 3714,
+   "frames": 177,
+   "start": 59.0089,
+   "end": 61.9619
+  },
+  "08_chains": {
+   "start_f": 3714,
+   "end_f": 4368,
+   "frames": 654,
+   "start": 61.9619,
+   "end": 72.8728
+  },
+  "09_lunges_out": {
+   "start_f": 4368,
+   "end_f": 4806,
+   "frames": 438,
+   "start": 72.8728,
+   "end": 80.1801
+  },
+  "10_lunges_back": {
+   "start_f": 4806,
+   "end_f": 5321,
+   "frames": 515,
+   "start": 80.1801,
+   "end": 88.772
+  },
+  "11_finish": {
+   "start_f": 5321,
+   "end_f": 5562,
+   "frames": 241,
+   "start": 88.772,
+   "end": 92.7927
+  },
+  "12_outro": {
+   "start_f": 5562,
+   "end_f": 5673,
+   "frames": 111,
+   "start": 92.7927,
+   "end": 94.6445
+  },
+  "13_contact": {
+   "start_f": 5673,
+   "end_f": 5853,
+   "frames": 180,
+   "start": 94.6445,
+   "end": 97.6475
+  }
+ },
+ "pic_end": 92.7927,
+ "total_frames": 5853,
+ "total": 97.6475
+}

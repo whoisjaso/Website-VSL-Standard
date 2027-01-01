@@ -1,0 +1,127 @@
+{
+ "lines": {
+  "ny": {
+   "clip": "0030",
+   "src_in": 387.4,
+   "src_out": 395.25,
+   "at": 0.3,
+   "ends": 8.15,
+   "gain": -0.8
+  },
+  "teach": {
+   "clip": "0030",
+   "src_in": 341.55,
+   "src_out": 343.75,
+   "at": 19.152,
+   "ends": 21.352,
+   "gain": 0.1
+  },
+  "cleans": {
+   "clip": "0028",
+   "src_in": 219.5,
+   "src_out": 224.8,
+   "at": 21.404,
+   "ends": 26.704,
+   "gain": 9.7
+  },
+  "support": {
+   "clip": "0030",
+   "src_in": 155.6,
+   "src_out": 164.85,
+   "at": 37.197,
+   "ends": 46.447,
+   "gain": 2.5
+  },
+  "cheat": {
+   "clip": "0031",
+   "src_in": 262.55,
+   "src_out": 265.45,
+   "at": 58.459,
+   "ends": 61.359,
+   "gain": -1.4
+  },
+  "partner": {
+   "clip": "0031",
+   "src_in": 373.3,
+   "src_out": 385.35,
+   "at": 62.012,
+   "ends": 74.062,
+   "gain": -1.2
+  },
+  "close": {
+   "clip": "0030",
+   "src_in": 466.15,
+   "src_out": 471.4,
+   "at": 87.393,
+   "ends": 92.643,
+   "gain": -1.0
+  }
+ },
+ "room": {
+  "01a_lights": "muted: opening 0025 is background conversation only",
+  "01b_rossfit": "muted: opening 0025 is background conversation only",
+  "02_jumprope": {
+   "lift_target_db": -34.2,
+   "max_lift_db": 20.0
+  },
+  "03_teach": {
+   "lift_target_db": -46.3,
+   "max_lift_db": 11.9
+  },
+  "04_cleans": {
+   "lift_target_db": -56.2,
+   "max_lift_db": 15.6
+  },
+  "05_support": {
+   "lift_target_db": -33.8,
+   "max_lift_db": 26.0
+  },
+  "06_pistol": {
+   "lift_target_db": -40.0,
+   "max_lift_db": 18.7
+  },
+  "07a_squat": {
+   "lift_target_db": -33.5,
+   "max_lift_db": 19.7
+  },
+  "07b_squat": {
+   "lift_target_db": -51.6,
+   "max_lift_db": 15.7
+  },
+  "08_chains": {
+   "lift_target_db": -29.3,
+   "max_lift_db": 26.0
+  },
+  "09_lunges_out": {
+   "lift_target_db": -24.4,
+   "max_lift_db": 19.9
+  },
+  "10_lunges_back": {
+   "lift_target_db": -24.0,
+   "max_lift_db": 21.8
+  },
+  "11_finish": {
+   "lift_target_db": -30.3,
+   "max_lift_db": 26.0
+  }
+ },
+ "B_OFF": 39.25330000000001,
+ "G_OFF": -55.9019,
+ "merge_bumblebee": [
+  54.052,
+  57.452
+ ],
+ "handoff": [
+  61.312,
+  62.612
+ ],
+ "merge_gunna": [
+  74.382,
+  79.402
+ ],
+ "sfx": {
+  "lights_woosh": 0.35,
+  "rossfit_logo_shine": 3.45
+ },
+ "rep_layer_db_below_clean": -13.0
+}

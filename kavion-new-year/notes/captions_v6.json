@@ -1,0 +1,248 @@
+[
+ {
+  "text": "It's Called",
+  "on": 0.58,
+  "off": 1.16,
+  "peak": false
+ },
+ {
+  "text": "New Year's|Revolution",
+  "on": 1.16,
+  "off": 1.98,
+  "peak": true
+ },
+ {
+  "text": "Right Here, Man",
+  "on": 1.98,
+  "off": 2.72,
+  "peak": false
+ },
+ {
+  "text": "It's The Real",
+  "on": 3.02,
+  "off": 3.44,
+  "peak": false
+ },
+ {
+  "text": "New Year's|Revolution",
+  "on": 3.44,
+  "off": 4.22,
+  "peak": true
+ },
+ {
+  "text": "You Gotta Start",
+  "on": 4.42,
+  "off": 4.86,
+  "peak": false
+ },
+ {
+  "text": "Before New Year's",
+  "on": 4.86,
+  "off": 6.0,
+  "peak": false
+ },
+ {
+  "text": "That's How You",
+  "on": 6.3,
+  "off": 6.8,
+  "peak": false
+ },
+ {
+  "text": "Really Reach",
+  "on": 6.8,
+  "off": 7.18,
+  "peak": false
+ },
+ {
+  "text": "Your Goals",
+  "on": 7.18,
+  "off": 7.74,
+  "peak": true
+ },
+ {
+  "text": "We're Gonna|Work You",
+  "on": 19.05,
+  "off": 20.0,
+  "peak": true
+ },
+ {
+  "text": "We're Gonna|Teach You",
+  "on": 20.45,
+  "off": 21.3,
+  "peak": true
+ },
+ {
+  "text": "Drop Your Hips|Now, Too",
+  "on": 21.5,
+  "off": 22.65,
+  "peak": false
+ },
+ {
+  "text": "Yes",
+  "on": 24.15,
+  "off": 24.75,
+  "peak": false
+ },
+ {
+  "text": "Good",
+  "on": 26.05,
+  "off": 26.65,
+  "peak": true
+ },
+ {
+  "text": "Come On",
+  "on": 37.858,
+  "off": 38.358,
+  "peak": false
+ },
+ {
+  "text": "I Know Your",
+  "on": 38.818,
+  "off": 39.238,
+  "peak": false
+ },
+ {
+  "text": "Body Telling|You No",
+  "on": 39.238,
+  "off": 40.098,
+  "peak": true
+ },
+ {
+  "text": "I Got|Your Back",
+  "on": 40.758,
+  "off": 41.538,
+  "peak": true
+ },
+ {
+  "text": "Come On",
+  "on": 42.618,
+  "off": 43.138,
+  "peak": false
+ },
+ {
+  "text": "I Got You",
+  "on": 43.938,
+  "off": 44.818,
+  "peak": false
+ },
+ {
+  "text": "Come On",
+  "on": 45.798,
+  "off": 46.478,
+  "peak": false
+ },
+ {
+  "text": "No In-Between Steps",
+  "on": 58.774,
+  "off": 60.014,
+  "peak": false
+ },
+ {
+  "text": "We Don't|Cheat Ourselves",
+  "on": 60.234,
+  "off": 61.174,
+  "peak": true
+ },
+ {
+  "text": "Nah, I'm Saying",
+  "on": 62.834,
+  "off": 63.854,
+  "peak": false
+ },
+ {
+  "text": "I Got You",
+  "on": 63.854,
+  "off": 64.674,
+  "peak": false
+ },
+ {
+  "text": "Your Break|Is My Turn",
+  "on": 64.754,
+  "off": 66.414,
+  "peak": true
+ },
+ {
+  "text": "Your Break|Is My Turn",
+  "on": 67.534,
+  "off": 68.454,
+  "peak": true
+ },
+ {
+  "text": "That's How We",
+  "on": 68.574,
+  "off": 69.034,
+  "peak": false
+ },
+ {
+  "text": "Do It Over Here",
+  "on": 69.034,
+  "off": 69.574,
+  "peak": false
+ },
+ {
+  "text": "You Got|A Partner",
+  "on": 69.914,
+  "off": 70.854,
+  "peak": true
+ },
+ {
+  "text": "Your Break Is",
+  "on": 71.054,
+  "off": 71.674,
+  "peak": false
+ },
+ {
+  "text": "The Other|Person's Turn",
+  "on": 71.674,
+  "off": 72.714,
+  "peak": false
+ },
+ {
+  "text": "Come On",
+  "on": 73.494,
+  "off": 73.894,
+  "peak": false
+ },
+ {
+  "text": "You're Gonna",
+  "on": 87.404,
+  "off": 87.844,
+  "peak": false
+ },
+ {
+  "text": "Be All Right",
+  "on": 87.844,
+  "off": 88.384,
+  "peak": false
+ },
+ {
+  "text": "You're Gonna Feel",
+  "on": 88.584,
+  "off": 89.024,
+  "peak": false
+ },
+ {
+  "text": "A Lot Better Too",
+  "on": 89.024,
+  "off": 89.624,
+  "peak": false
+ },
+ {
+  "text": "You're Gonna Be Like",
+  "on": 90.124,
+  "off": 90.804,
+  "peak": false
+ },
+ {
+  "text": "Damn,|I Worked",
+  "on": 90.804,
+  "off": 91.804,
+  "peak": true
+ },
+ {
+  "text": "Out Today?",
+  "on": 91.804,
+  "off": 92.444,
+  "peak": true
+ }
+]
