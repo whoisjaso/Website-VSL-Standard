@@ -92,3 +92,12 @@ Reframed shot by shot with a moving crop that follows the person doing the rep. 
 - The gym montage folder on this branch has some real 4K camera chunks. They are used wherever they cover a shot: 1, 3, 4b, most of 6, 8, most of 10 and the first part of 12.
 - Everything else comes from the 1080p proxies and is scaled up in the 4K file. It is not true 4K.
 - Shot 4a, the start of 2, the end of 6 and the smile in 12 are 720p inside the proxy, so they will be the softest.
+
+## Changes made while building
+
+- 1:28 to 1:31: the camera was pointing at the floor in 0031 380.15–382.65, so that moment now shows a full spotted rep from 0030 171.50–174.00, under "That's how we do it over here. You got a partner."
+- The pistol squat line ends on "pistol squat". "One leg" ran into the next line, so it is out.
+- The smile starts at 0030 479.16 so his face is in the frame from the start.
+- True 4K covers about 50 of the 111 seconds: the gym opening, the New Year's Revolution rope talk, the hang clean reps, the first half of the spotted squats, the chain talk and the chains going on. The rest is 1080p or 720p scaled up.
+- Four stretches were 30 fps inside the 60 fps proxies (first half of the rope, the hang clean lesson, the later spotted reps, the smile). The missing in-between frames were rebuilt so the motion stays smooth.
+- The renders are not committed. This repository is public and the brief says to publish nothing before approval.
